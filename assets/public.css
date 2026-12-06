@@ -107,3 +107,96 @@
   .pub-heroi { grid-template-columns: 1fr; padding-top: 1.5rem; }
   .pub-heroi img { width: 84px; height: 84px; border-radius: 20px; }
 }
+
+/* O guia (a documentação pública, 06/12/2026): uma página por língua, com o índice ao lado numa
+   tela larga e em cima numa estreita. Segue o tema do sistema (sem data-theme no html). */
+
+.pub-largo { max-width: 1180px; }
+
+.guia {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  gap: 1.5rem 2.5rem;
+  padding-top: 1.5rem;
+}
+.guia-indice details {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  padding: 0.6rem 1rem;
+}
+.guia-indice summary { cursor: pointer; font-weight: 600; color: var(--text); }
+.guia-indice ol { margin: 0.6rem 0 0.2rem; padding-left: 1.3rem; }
+.guia-indice li { margin: 0.2rem 0; }
+.guia-indice a { color: var(--text-2); text-decoration: none; }
+.guia-indice a:hover { color: var(--text); text-decoration: underline; }
+.guia-referencia { margin: 0.6rem 0 0.2rem; font-size: var(--fs-small); }
+
+.guia-topo { padding-top: 1.5rem; max-width: 46rem; }
+.guia-topo h1 { margin: 0.5rem 0 0.5rem; }
+.guia-lead { color: var(--text-2); font-size: 1.1rem; margin-bottom: 0; }
+.guia-corpo { min-width: 0; max-width: 46rem; }
+.guia-corpo > section:first-child h2 { margin-top: 0.25rem; }
+.guia-corpo section { scroll-margin-top: 1rem; }
+.guia-corpo section + section { border-top: 1px solid var(--border); margin-top: 2.5rem; }
+.guia-corpo h2 { margin-top: 2rem; }
+
+.guia-print, .guia-mapa { margin: 1.25rem 0 1.5rem; }
+.guia-print img, .guia-mapa img {
+  display: block;
+  width: 100%;
+  height: auto;
+  border-radius: var(--radius);
+  border: 1px solid var(--shot-border);
+  background: var(--shot-frame);
+}
+.guia-print figcaption, .guia-mapa figcaption { font-size: var(--fs-small); color: var(--muted); margin-top: 0.4rem; }
+
+/* O mapa da tela: os números ficam por cima do print, em porcentagem (nunca pintados nele). */
+.guia-mapa-quadro { position: relative; }
+.guia-marca {
+  position: absolute;
+  transform: translate(-50%, -50%);
+  min-width: 1.35rem;
+  height: 1.35rem;
+  padding: 0 0.25rem;
+  border-radius: 0.7rem;
+  background: var(--marker-bg);
+  color: var(--marker-text);
+  box-shadow: var(--marker-shadow);
+  border: 2px solid #ffffff;
+  font-size: 0.72rem;
+  font-weight: 700;
+  line-height: calc(1.35rem - 4px);
+  text-align: center;
+  font-variant-numeric: tabular-nums;
+}
+.guia-legenda { padding-left: 1.6rem; }
+.guia-legenda li { margin: 0.3rem 0; }
+.guia-legenda li::marker { font-weight: 700; color: var(--accent-text); }
+
+.guia-dica {
+  padding: 0.75rem 1rem;
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-left: 3px solid var(--accent);
+  border-radius: var(--radius);
+}
+
+.guia-tabela { margin: 1rem 0 1.5rem; }
+.guia-tabela caption { text-align: left; font-weight: 600; margin-bottom: 0.4rem; color: var(--text); }
+.guia-tabela th { position: static; }
+.guia-tabela td:first-child { white-space: nowrap; }
+
+@media (min-width: 900px) {
+  .guia { grid-template-columns: 15rem minmax(0, 1fr); }
+  .guia-topo { margin-left: calc(15rem + 2.5rem); }
+  .guia-indice { position: sticky; top: 1rem; align-self: start; max-height: calc(100vh - 2rem); overflow-y: auto; }
+  .guia-indice summary { pointer-events: none; list-style: none; }
+  .guia-indice summary::-webkit-details-marker { display: none; }
+}
+
+@media (max-width: 560px) {
+  .guia-marca { min-width: 1.05rem; height: 1.05rem; padding: 0 0.15rem; font-size: 0.6rem; line-height: calc(1.05rem - 3px); border-width: 1.5px; }
+  .guia-tabela td:first-child { white-space: normal; }
+}

@@ -1,0 +1,229 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Guia do Bloco3d</title>
+<meta name="description" content="Um guia curto do Bloco3d, modelagem 3D no iPad: projetos, a tela, mover a vista, Object Mode, Edit Mode, modificadores, arquivos, gestos e teclas.">
+<link rel="canonical" href="https://douglasoliveira10.github.io/bloco3d-site/pt-br/docs/">
+<link rel="alternate" hreflang="pt-BR" href="https://douglasoliveira10.github.io/bloco3d-site/pt-br/docs/">
+<link rel="alternate" hreflang="en" href="https://douglasoliveira10.github.io/bloco3d-site/docs/">
+<link rel="icon" href="../../assets/icon-64.png">
+<link rel="apple-touch-icon" href="../../assets/icon-180.png">
+<link rel="stylesheet" href="../../assets/site.css">
+<link rel="stylesheet" href="../../assets/public.css">
+</head>
+<body>
+<div class="pub pub-largo">
+<header class="pub-topo">
+  <a class="pub-marca" href="../../pt-br/index.html"><picture><source media="(prefers-color-scheme: dark)" srcset="../../assets/icon-dark-128.png"><img src="../../assets/icon-128.png" alt="" width="36" height="36"></picture>Bloco3d</a>
+  <nav aria-label="Bloco3d"><ul class="pub-nav"><li><a href="../../pt-br/docs/index.html" aria-current="page">Documentação</a></li><li><a href="../../pt-br/suporte/index.html">Suporte</a></li><li><a href="../../pt-br/privacidade/index.html">Privacidade</a></li></ul></nav>
+  <a class="pub-lingua" href="../../docs/index.html" hreflang="en" lang="en">English</a>
+</header>
+<main>
+<header class="guia-topo">
+<h1 id="topo">Guia do Bloco3d</h1>
+<p class="guia-lead">O que você precisa para fazer o primeiro modelo: projetos, a tela, mover a vista, selecionar, modelar e salvar. Uns dez minutos de leitura.</p>
+</header>
+<div class="guia">
+<nav class="guia-indice" aria-labelledby="guia-indice-titulo">
+<details open><summary id="guia-indice-titulo">Conteúdo</summary>
+<ol><li><a href="#primeiros-passos">Primeiros passos</a></li><li><a href="#a-tela">A tela</a></li><li><a href="#mover-a-vista">Mover a vista</a></li><li><a href="#object-mode">Object Mode</a></li><li><a href="#edit-mode">Edit Mode</a></li><li><a href="#modificadores">Modificadores</a></li><li><a href="#shading">Shading e overlays</a></li><li><a href="#desfazer">Desfazer e Adjust Last Operation</a></li><li><a href="#menu-rapido">O Menu Rápido e a roda de modificadores</a></li><li><a href="#arquivos">Arquivos</a></li><li><a href="#gestos-e-teclas">Gestos e teclas</a></li><li><a href="#preferencias">Preferências e idioma</a></li></ol>
+</details>
+</nav>
+<div class="guia-corpo">
+<section id="primeiros-passos">
+<h2>Primeiros passos</h2>
+<p>O app abre nos seus projetos. Na primeira vez, três exemplos já estão lá: <strong>Casa</strong>, <strong>Prédio</strong> e <strong>Foguete</strong>. São projetos como os outros: abra um para olhar, mude o que quiser ou apague.</p>
+<ul>
+<li><strong>Novo projeto</strong> cria um projeto com um cubo. Toque num projeto para abri-lo.</li>
+<li>O botão <strong>⋯</strong> embaixo de um projeto (ou um toque longo nele) tem Renomear, Duplicar, Compartilhar…, Exportar OBJ… e Apagar.</li>
+<li><strong>Importar</strong> traz arquivos <code>.bloco3d</code> para os seus projetos. <strong>Ajuda</strong> abre este guia.</li>
+</ul>
+<p>Não existe botão de salvar: o app salva enquanto você trabalha. O ícone do app, no canto superior esquerdo de um projeto, salva e volta para os seus projetos (Arquivo › Fechar projeto faz o mesmo).</p>
+<figure class="guia-print"><img src="img/01-galeria.jpg" alt="O alto da tela de projetos: os exemplos Casa, Prédio e Foguete e os botões Ajuda, Importar e Novo projeto." width="1600" height="463" loading="lazy"><figcaption>Os seus projetos, com os três exemplos.</figcaption></figure>
+</section>
+
+<section id="a-tela">
+<h2>A tela</h2>
+<p>Tudo flutua sobre a vista 3D, que ocupa sempre a tela inteira.</p>
+<figure class="guia-mapa">
+<div class="guia-mapa-quadro">
+<img src="img/02-tela.jpg" alt="O exemplo Casa aberto no Object Mode, com o Menu Rápido à mostra e as peças da tela numeradas." width="1600" height="1200" loading="lazy">
+<span class="guia-marca" style="left:6.25%;top:7.7%" aria-hidden="true">1</span>
+<span class="guia-marca" style="left:12.5%;top:7.9%" aria-hidden="true">2</span>
+<span class="guia-marca" style="left:22.2%;top:7.9%" aria-hidden="true">3</span>
+<span class="guia-marca" style="left:6.25%;top:17.1%" aria-hidden="true">4</span>
+<span class="guia-marca" style="left:81.25%;top:7.9%" aria-hidden="true">5</span>
+<span class="guia-marca" style="left:94.7%;top:5.5%" aria-hidden="true">6</span>
+<span class="guia-marca" style="left:93.75%;top:25%" aria-hidden="true">7</span>
+<span class="guia-marca" style="left:86.25%;top:16.7%" aria-hidden="true">8</span>
+<span class="guia-marca" style="left:75.6%;top:51%" aria-hidden="true">9</span>
+<span class="guia-marca" style="left:12.5%;top:82.1%" aria-hidden="true">10</span>
+</div>
+<figcaption>A tela no Object Mode.</figcaption>
+</figure>
+<ol class="guia-legenda">
+<li><strong>Ícone do app:</strong> salva e volta para os seus projetos.</li>
+<li><strong>Object e Edit:</strong> o modo. O Object Mode trabalha os objetos inteiros; o Edit Mode, os vértices, as arestas e as faces deles.</li>
+<li><strong>Menus (☰):</strong> mostra a barra de menus: Arquivo, Editar, Vista, Selecionar, Adicionar, Objeto, Ferramentas e Ajuda (no Edit Mode, Malha, Vértice, Aresta e Face no lugar de Adicionar e Objeto). Todo comando do app está num menu.</li>
+<li><strong>Trilho de ferramentas:</strong> as ferramentas do modo atual. As opções da ferramenta ativa aparecem embaixo dele.</li>
+<li><strong>Shading:</strong> Solid, Wireframe e MatCap.</li>
+<li><strong>Overlays:</strong> o que a vista desenha por cima do modelo: grade, estatísticas, medidas e outros.</li>
+<li><strong>Trilho da vista:</strong> os painéis Outliner, Item e Modifiers, a troca entre Perspective e Orthographic e o botão de enquadrar.</li>
+<li><strong>Gizmo de navegação:</strong> gira a vista e olha ao longo de um eixo.</li>
+<li><strong>Menu Rápido:</strong> a sua lista de comandos.</li>
+<li><strong>Roda de modificadores:</strong> Shift, Ctrl e Alt para os dedos.</li>
+</ol>
+<p class="guia-dica">Botão com um triângulo pequeno num canto tem opções: um toque longo mostra. No trilho de ferramentas, tocar na ferramenta que já está ativa também mostra.</p>
+<p>Os painéis da direita abrem um de cada vez, no lugar do gizmo. Um painel fecha quando você toca na vista, a não ser que você toque no alfinete do título dele para deixá-lo aberto.</p>
+<figure class="guia-print"><img src="img/08-menus.jpg" alt="A barra de menus aberta no Object Mode, com o menu Adicionar e as formas dele." width="1600" height="1103" loading="lazy"><figcaption>O botão ☰ mostra a barra de menus; aqui, o menu Adicionar.</figcaption></figure>
+</section>
+
+<section id="mover-a-vista">
+<h2>Mover a vista</h2>
+<ul>
+<li><strong>Arraste um dedo</strong> para orbitar. A vista gira em volta do objeto que você tocou.</li>
+<li><strong>Arraste dois dedos</strong> para deslocar a vista, e <strong>faça pinça</strong> para aproximar ou afastar.</li>
+<li><strong>O gizmo de navegação:</strong> arraste para orbitar; toque num eixo para olhar ao longo dele.</li>
+<li><strong>O botão de enquadrar</strong>, no fim do trilho da vista, enquadra a cena inteira (Frame All) ou a seleção (Frame Selected): um toque faz o que ele mostra, um toque longo escolhe o outro. O botão acima dele troca entre Perspective e Orthographic.</li>
+<li><strong>Vista › Viewpoint</strong> tem Front, Back, Right, Left, Top e Bottom.</li>
+<li>Segurando <strong>Shift</strong>, um arrasto pula para a próxima dessas vistas; segurando <strong>Alt</strong>, um arrasto desloca a vista.</li>
+</ul>
+<h3>Apple Pencil</h3>
+<p>O dedo faz tudo até você ligar Arquivo › Preferências › <strong>Usar o Apple Pencil</strong>. Daí o Pencil seleciona e usa as ferramentas, e o dedo na vista só move a vista, e a mão pode descansar na tela.</p>
+<h3>Teclado e trackpad</h3>
+<p><kbd>Home</kbd> enquadra tudo e <kbd>.</kbd> enquadra a seleção. Num teclado numérico, <kbd>1</kbd>, <kbd>3</kbd> e <kbd>7</kbd> olham de frente, da direita e de cima (com <kbd>Ctrl</kbd>, do lado oposto) e <kbd>5</kbd> troca a projeção. Sem teclado numérico, ligue Arquivo › Preferências › Emular teclado numérico para usar os números da fileira de cima. No trackpad, role com dois dedos para orbitar, com Shift para deslocar, e faça pinça para aproximar.</p>
+</section>
+
+<section id="object-mode">
+<h2>Object Mode</h2>
+<h3>Selecionar</h3>
+<p>Toque num objeto para selecioná-lo; toque no vazio para não selecionar nada. <strong>Shift + toque</strong> põe um objeto na seleção, ou tira. <strong>Ctrl + arrasto</strong> desenha uma caixa em volta do que você quer selecionar; um toque longo no primeiro botão do trilho troca a caixa por um laço (Select Lasso).</p>
+<h3>Adicionar objetos</h3>
+<p>O menu Adicionar tem Plane, Cube, Circle, UV Sphere, Ico Sphere, Cylinder, Cone, Torus e Grid. O objeto novo aparece no cursor 3D, e o tamanho e o número de segmentos dele ficam no <a href="#desfazer">Adjust Last Operation</a>.</p>
+<h3>Mover, girar e escalar</h3>
+<p>Escolha Move, Rotate ou Scale no trilho e arraste uma alça do gizmo que aparece na seleção; cada alça colorida age num eixo (vermelho X, verde Y, azul Z). As opções embaixo do trilho ligam o snap e escolhem a orientação.</p>
+<p>Para números exatos, abra o painel <strong>Item</strong> (no trilho da vista): Location, Rotation, Scale e Dimensions do objeto ativo. Toque num campo para digitar no teclado numérico do app, arraste-o para os lados para mudar o valor, ou toque nas setas dele.</p>
+<figure class="guia-print"><img src="img/09-item.jpg" alt="O painel Item com Location, Rotation, Scale e Dimensions do telhado da Casa, e o teclado numérico do app aberto ao lado do campo Location Z." width="1600" height="1103" loading="lazy"><figcaption>O painel Item e o teclado numérico do app, aberto por um toque num campo.</figcaption></figure>
+<h3>O Outliner</h3>
+<p>O Outliner lista os objetos da cena. Toque num nome para selecionar, toque no olho para esconder ou mostrar. A barra dele adiciona, duplica e apaga objetos, cria pastas e seleciona vários de uma vez. O menu Objeto tem o resto: Duplicate Objects, Join, Parent, Apply, Set Origin, Shade Smooth, Delete e outros.</p>
+<figure class="guia-print"><img src="img/03-object-mode.jpg" alt="O exemplo Prédio com as janelas selecionadas, o gizmo da ferramenta Move nelas e o Outliner aberto à direita." width="1600" height="1200" loading="lazy"><figcaption>O exemplo Prédio: as janelas selecionadas com a ferramenta Move, e o Outliner.</figcaption></figure>
+</section>
+
+<section id="edit-mode">
+<h2>Edit Mode</h2>
+<p>Selecione um objeto e toque em <strong>Edit</strong> (ou aperte <kbd>Tab</kbd>). Aparecem três botões ao lado do modo: seleção de vértices, de arestas e de faces. Toque num para escolher o que você seleciona; um toque longo junta aquele aos outros.</p>
+<h3>Selecionar</h3>
+<p>Como no Object Mode: toque, Shift + toque, Ctrl + arrasto para a caixa ou o laço. <strong>Toque duas vezes numa aresta</strong> (ou Alt + toque nela) para selecionar o loop inteiro dela. Selecionar › All e Selecionar › None ficam no menu.</p>
+<h3>As ferramentas de modelagem</h3>
+<p>O trilho mostra as ferramentas do Edit Mode. A maioria põe uma alça redonda na seleção: arraste a alça e levante o dedo para terminar. Algumas só aparecem num modo de seleção: o Inset, por exemplo, só com faces.</p>
+<ul>
+<li><strong>Extrude:</strong> puxa as faces selecionadas para fora, criando lados novos. Um toque longo no botão tem Extrude Region, Extrude Manifold, Extrude Along Normals e Extrude Individual.</li>
+<li><strong>Inset:</strong> cria uma face menor dentro de cada face selecionada.</li>
+<li><strong>Bevel:</strong> corta as arestas selecionadas em ângulo, ou arredonda com mais segmentos (nas opções da ferramenta). O Bevel Vertices fica no mesmo botão.</li>
+<li><strong>Loop Cut:</strong> toque numa aresta e arraste para pôr um loop novo de arestas atravessando-a; levante o dedo para terminar. Um toque corta no meio.</li>
+<li><strong>Knife:</strong> toque ponto após ponto para desenhar um corte nas faces. ✓ aplica, ✕ cancela, e o outro botão da barra desfaz o último ponto.</li>
+</ul>
+<p>Move, Rotate e Scale também agem em vértices, arestas e faces. Os menus Malha, Vértice, Aresta e Face têm mais: Merge, Dissolve, Delete, Fill, Bridge Edge Loops, Subdivide, Separate e outros.</p>
+<figure class="guia-print"><img src="img/04-edit-mode.jpg" alt="O Edit Mode no exemplo Casa: uma face do telhado extrudada, a alça da ferramenta Extrude nela e o Adjust Last Operation aberto embaixo, à esquerda." width="1600" height="1200" loading="lazy"><figcaption>Uma face do telhado extrudada com a ferramenta Extrude. O Adjust Last Operation, embaixo à esquerda, tem os valores dela.</figcaption></figure>
+<figure class="guia-print"><img src="img/05-bevel.jpg" alt="A ferramenta Bevel ativa num cubo: as arestas arredondadas com seis segmentos, as opções da ferramenta embaixo do trilho e o Adjust Last Operation aberto." width="1600" height="1200" loading="lazy"><figcaption>Bevel em todas as arestas de um cubo, com seis segmentos: as opções da ferramenta embaixo do trilho e o Adjust Last Operation ao lado.</figcaption></figure>
+</section>
+
+<section id="modificadores">
+<h2>Modificadores</h2>
+<p>Um modificador muda o que você vê sem mudar a malha, até você aplicá-lo: dá para mudar ou desligar quando quiser. Abra o painel <strong>Modifiers</strong> (a chave inglesa no trilho da vista) e toque em <strong>Add Modifier</strong>: Array, Mirror, Solidify, Bevel, Subdivision, Boolean e Smooth by Angle. O menu Objeto também tem o Add Modifier.</p>
+<p>Cada modificador é um cartão com as opções dele. Os dois olhos mostram o modificador no Edit Mode e na vista; o botão <strong>⋯</strong> tem Apply, Move Up, Move Down, Pin to Last e Delete. Os cartões agem de cima para baixo.</p>
+<figure class="guia-print"><img src="img/06-modificadores.jpg" alt="O painel Modifiers com dois modificadores Array que repetem uma janela pela fachada de um prédio." width="1600" height="1200" loading="lazy"><figcaption>O exemplo Prédio: dois Array fazem de uma janela a fachada inteira.</figcaption></figure>
+</section>
+
+<section id="shading">
+<h2>Shading e overlays</h2>
+<p>A barra do canto superior direito escolhe como a vista desenha os modelos: <strong>Solid</strong>, <strong>Wireframe</strong> ou <strong>MatCap</strong>. Um toque longo no MatCap escolhe a aparência dele: Clay, Porcelain, Chrome, Graphite ou Normals. O shading só muda como você olha o modelo; não faz parte dele.</p>
+<p>O botão <strong>Overlays</strong>, no canto, abre as chaves do que a vista desenha por cima dos modelos: a grade do chão, o cursor 3D, as origens, as estatísticas, as medidas, o wireframe, a orientação das faces e o gizmo de navegação.</p>
+<figure class="guia-print"><img src="img/10-overlays.jpg" alt="O painel Viewport Overlays aberto: Grid, Cursor, Origins e Gizmo em Guides, Wireframe e Front/Back em Geometry, Statistics e Measure em Info." width="1600" height="1103" loading="lazy"><figcaption>O painel Overlays; os botões azuis estão ligados.</figcaption></figure>
+<figure class="guia-print"><img src="img/07-matcap.jpg" alt="O exemplo Foguete com o shading MatCap." width="1600" height="1200" loading="lazy"><figcaption>O exemplo Foguete no MatCap.</figcaption></figure>
+</section>
+
+<section id="desfazer">
+<h2>Desfazer e Adjust Last Operation</h2>
+<p><strong>Toque com dois dedos</strong> para desfazer e <strong>com três</strong> para refazer. O menu Editar tem Desfazer e Refazer com o nome do passo, e no teclado há <kbd>⌘Z</kbd> e <kbd>⇧⌘Z</kbd>.</p>
+<p>Depois de uma operação, o nome dela aparece embaixo, à esquerda: é o <strong>Adjust Last Operation</strong> (nas telas do <a href="#edit-mode">Edit Mode</a>). Toque no nome para ver as opções; cada mudança refaz a operação com o valor novo. Ele fica aberto ou fechado do jeito que você deixar.</p>
+<p>Para digitar um número, toque no campo: o teclado numérico do app abre ao lado. <strong>OK</strong> grava o número; um toque fora fecha o teclado sem mudar nada.</p>
+</section>
+
+<section id="menu-rapido">
+<h2>O Menu Rápido e a roda de modificadores</h2>
+<p>O <strong>Menu Rápido</strong> (na imagem de <a href="#a-tela">A tela</a>) deixa à mão os comandos que você mais usa, uma lista para o Object Mode e outra para o Edit Mode. Mostre ou esconda com Vista › Menu Rápido, a tecla <kbd>Q</kbd> ou o Espaço da roda de modificadores. Ele fecha depois de um comando, ou quando você toca na vista. Arraste o título para mudá-lo de lugar; o lápis edita a lista: toque em comandos dos menus para pôr, arraste para mudar a ordem, e Restaurar traz a lista original de volta.</p>
+<p>A <strong>roda de modificadores</strong>, embaixo à esquerda, é o Shift, o Ctrl e o Alt para o toque: segure um gomo com um dedo enquanto a outra mão trabalha, como se segurasse a tecla. O Espaço mostra ou esconde o Menu Rápido. Arraste o centro da roda para mudá-la de lugar, e esconda com Vista › Roda de modificadores.</p>
+</section>
+
+<section id="arquivos">
+<h2>Arquivos</h2>
+<p>Os seus projetos se salvam sozinhos. Eles são arquivos no app Arquivos, em No Meu iPad › Bloco3d; um arquivo <code>.bloco3d</code> aberto por lá abre no app.</p>
+<ul>
+<li><strong>Arquivo › Importar OBJ…</strong> e <strong>Importar USD…</strong> põem os objetos de um arquivo na sua cena.</li>
+<li><strong>Arquivo › Exportar OBJ…</strong> e <strong>Exportar USD…</strong> gravam a cena inteira; <strong>Exportar seleção como OBJ…</strong> e <strong>como USD…</strong>, só os objetos selecionados. O USD é gravado como <code>.usdz</code>.</li>
+<li>Nos seus projetos, o botão <strong>⋯</strong> de um projeto compartilha o arquivo <code>.bloco3d</code> ou o exporta como OBJ.</li>
+</ul>
+</section>
+
+<section id="gestos-e-teclas">
+<h2>Gestos e teclas</h2>
+<table class="guia-tabela">
+<caption>Toque</caption>
+<thead><tr><th scope="col">Gesto</th><th scope="col">O que faz</th></tr></thead>
+<tbody>
+<tr><td>Toque</td><td>Seleciona (no vazio: não seleciona nada)</td></tr>
+<tr><td>Shift + toque</td><td>Põe na seleção, ou tira</td></tr>
+<tr><td>Ctrl + arrasto</td><td>Seleciona com uma caixa ou um laço</td></tr>
+<tr><td>Dois toques numa aresta</td><td>Seleciona o loop dela (Edit Mode)</td></tr>
+<tr><td>Arrastar um dedo</td><td>Orbita</td></tr>
+<tr><td>Arrastar dois dedos</td><td>Desloca a vista</td></tr>
+<tr><td>Pinça</td><td>Aproxima e afasta</td></tr>
+<tr><td>Toque com dois dedos</td><td>Desfaz</td></tr>
+<tr><td>Toque com três dedos</td><td>Refaz</td></tr>
+<tr><td>Toque longo num botão com triângulo</td><td>As opções dele</td></tr>
+</tbody>
+</table>
+<table class="guia-tabela">
+<caption>Teclado</caption>
+<thead><tr><th scope="col">Tecla</th><th scope="col">O que faz</th></tr></thead>
+<tbody>
+<tr><td><kbd>Tab</kbd></td><td>Object Mode / Edit Mode</td></tr>
+<tr><td><kbd>G</kbd> <kbd>R</kbd> <kbd>S</kbd></td><td>Move, Rotate, Scale (depois <kbd>X</kbd>, <kbd>Y</kbd> ou <kbd>Z</kbd> para um eixo, um número, <kbd>Return</kbd> para confirmar, <kbd>Esc</kbd> para cancelar)</td></tr>
+<tr><td><kbd>A</kbd> / <kbd>⌥A</kbd></td><td>Seleciona tudo / nada</td></tr>
+<tr><td><kbd>⇧A</kbd></td><td>Adicionar (Object Mode)</td></tr>
+<tr><td><kbd>⇧D</kbd></td><td>Duplicate Objects</td></tr>
+<tr><td><kbd>X</kbd></td><td>Delete</td></tr>
+<tr><td><kbd>1</kbd> <kbd>2</kbd> <kbd>3</kbd></td><td>Seleção de vértices, arestas, faces (Edit Mode)</td></tr>
+<tr><td><kbd>E</kbd> <kbd>I</kbd> <kbd>⌃B</kbd></td><td>Extrude, Inset, Bevel (Edit Mode)</td></tr>
+<tr><td><kbd>⌃R</kbd> <kbd>K</kbd></td><td>Loop Cut, Knife (Edit Mode)</td></tr>
+<tr><td><kbd>N</kbd> <kbd>Q</kbd></td><td>Painel Item, Menu Rápido</td></tr>
+<tr><td><kbd>Home</kbd> <kbd>.</kbd></td><td>Frame All, Frame Selected</td></tr>
+<tr><td><kbd>⌘Z</kbd> <kbd>⇧⌘Z</kbd></td><td>Desfazer, Refazer</td></tr>
+</tbody>
+</table>
+<p>Os menus mostram a tecla de cada comando ao lado do nome.</p>
+</section>
+
+<section id="preferencias">
+<h2>Preferências e idioma</h2>
+<p>Arquivo › Preferências tem:</p>
+<ul>
+<li><strong>Idioma:</strong> Sistema, English ou Português (Brasil). O app muda na hora.</li>
+<li><strong>Usar o Apple Pencil:</strong> o Pencil trabalha e o dedo só move a vista (<a href="#mover-a-vista">Mover a vista</a>).</li>
+<li><strong>Emular teclado numérico:</strong> os números da fileira de cima fazem o papel do teclado numérico.</li>
+<li><strong>Método de órbita:</strong> o Turntable mantém o horizonte nivelado; o Trackball gira livre, e girar dois dedos inclina a vista.</li>
+<li><strong>Orbitar em:</strong> o objeto que você toca (Objeto), ou o ponto exato que você toca (Ponto tocado).</li>
+</ul>
+<p>A versão do app fica no fim do mesmo menu.</p>
+</section>
+<p class="pub-data">Este guia descreve o Bloco3d 1.0.0.</p>
+</div>
+</div>
+</main>
+<footer class="pub-rodape"><p>© 2026 Douglas Oliveira. O Bloco3d é feito por um desenvolvedor independente. <a href="../../pt-br/suporte/index.html">Suporte</a> · <a href="../../pt-br/privacidade/index.html">Privacidade</a></p></footer>
+</div>
+</body>
+</html>
