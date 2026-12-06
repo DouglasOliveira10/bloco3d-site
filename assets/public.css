@@ -1,0 +1,109 @@
+/* Páginas públicas do Bloco3d (Etapa 17.5): a página do app, suporte e privacidade. Vem depois do
+   site.css (os tokens e o texto da documentação) e usa só os tokens dele; as páginas abrem no
+   tema escuro (data-theme="dark" no html), como o app. */
+
+.pub {
+  max-width: var(--wide);
+  margin: 0 auto;
+  padding: 0 max(18px, env(safe-area-inset-right, 0px)) 3rem max(18px, env(safe-area-inset-left, 0px));
+}
+
+.pub-topo {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.5rem 1.25rem;
+  padding: 1rem 0;
+  border-bottom: 1px solid var(--border);
+}
+.pub-marca {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.6rem;
+  font-family: var(--font-head);
+  font-weight: 600;
+  font-size: 1.15rem;
+  color: var(--text);
+  text-decoration: none;
+  margin-right: auto;
+}
+.pub-marca img { width: 36px; height: 36px; border-radius: 9px; }
+.pub-nav { display: flex; flex-wrap: wrap; gap: 0.25rem 1rem; margin: 0; padding: 0; list-style: none; }
+.pub-nav li { margin: 0; }
+.pub-nav a { color: var(--text-2); text-decoration: none; }
+.pub-nav a:hover, .pub-nav a[aria-current="page"] { color: var(--text); text-decoration: underline; }
+.pub-lingua { font-size: var(--fs-small); }
+
+.pub-heroi {
+  display: grid;
+  grid-template-columns: auto minmax(0, 1fr);
+  gap: 1.5rem;
+  align-items: center;
+  padding: 2.5rem 0 1.5rem;
+}
+.pub-heroi img { width: 112px; height: 112px; border-radius: 26px; border: 1px solid var(--border); }
+.pub-heroi h1 { font-size: clamp(1.8rem, 4vw, 2.6rem); margin: 0 0 0.5rem; }
+.pub-heroi p { color: var(--text-2); font-size: 1.1rem; margin: 0; max-width: var(--measure); }
+
+.pub-loja { margin: 0.5rem 0 2rem; }
+.pub-botao {
+  display: inline-block;
+  padding: 0.65rem 1.1rem;
+  border-radius: var(--radius);
+  background: var(--accent);
+  color: var(--on-accent);
+  font-weight: 600;
+  text-decoration: none;
+}
+.pub-pendente {
+  display: inline-block;
+  padding: 0.6rem 1rem;
+  border-radius: var(--radius);
+  border: 1px solid var(--border);
+  background: var(--surface-2);
+  color: var(--text-2);
+}
+
+.pub-prints { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 280px), 1fr)); gap: 1rem; margin: 0 0 1rem; }
+.pub-prints figure { margin: 0; }
+.pub-prints figure:first-child { grid-column: 1 / -1; }
+.pub-prints img { width: 100%; height: auto; display: block; border-radius: var(--radius); border: 1px solid var(--shot-border); background: var(--shot-frame); }
+.pub-prints figcaption { font-size: var(--fs-small); color: var(--muted); margin-top: 0.4rem; }
+
+.pub-cartoes { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 260px), 1fr)); gap: 1rem; margin: 1rem 0 2rem; padding: 0; list-style: none; }
+.pub-cartoes li {
+  margin: 0;
+  padding: 1rem 1.1rem;
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+}
+.pub-cartoes h3 { margin: 0 0 0.35rem; font-size: 1.05rem; }
+.pub-cartoes p { margin: 0; color: var(--text-2); font-size: 0.95rem; }
+
+.pub-texto { max-width: var(--measure); }
+.pub-texto h1 { margin-top: 2rem; }
+.pub-data { color: var(--muted); font-size: var(--fs-small); }
+.pub-caixa {
+  padding: 1rem 1.1rem;
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-left: 3px solid var(--accent);
+  border-radius: var(--radius);
+  margin: 1rem 0 1.5rem;
+}
+.pub-caixa p:last-child { margin-bottom: 0; }
+
+.pub-rodape {
+  margin-top: 3rem;
+  padding-top: 1rem;
+  border-top: 1px solid var(--border);
+  color: var(--muted);
+  font-size: var(--fs-small);
+}
+.pub-rodape a { color: var(--text-2); }
+
+@media (max-width: 560px) {
+  .pub-heroi { grid-template-columns: 1fr; padding-top: 1.5rem; }
+  .pub-heroi img { width: 84px; height: 84px; border-radius: 20px; }
+}
