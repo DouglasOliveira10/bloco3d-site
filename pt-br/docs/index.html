@@ -28,20 +28,20 @@
 <div class="guia">
 <nav class="guia-indice" aria-labelledby="guia-indice-titulo">
 <details open><summary id="guia-indice-titulo">Conteúdo</summary>
-<ol><li><a href="#primeiros-passos">Primeiros passos</a></li><li><a href="#a-tela">A tela</a></li><li><a href="#mover-a-vista">Mover a vista</a></li><li><a href="#object-mode">Object Mode</a></li><li><a href="#edit-mode">Edit Mode</a></li><li><a href="#modificadores">Modificadores</a></li><li><a href="#shading">Shading e overlays</a></li><li><a href="#desfazer">Desfazer e Adjust Last Operation</a></li><li><a href="#menu-rapido">O Menu Rápido e a roda de modificadores</a></li><li><a href="#arquivos">Arquivos</a></li><li><a href="#gestos-e-teclas">Gestos e teclas</a></li><li><a href="#preferencias">Preferências e idioma</a></li></ol>
+<ol><li><a href="#primeiros-passos">Primeiros passos</a></li><li><a href="#a-tela">A tela</a></li><li><a href="#mover-a-vista">Mover a vista</a></li><li><a href="#object-mode">Object Mode</a></li><li><a href="#edit-mode">Edit Mode</a></li><li><a href="#modificadores">Modificadores</a></li><li><a href="#materials">Materiais</a></li><li><a href="#shading">Shading e overlays</a></li><li><a href="#desfazer">Desfazer e Adjust Last Operation</a></li><li><a href="#menu-rapido">O Menu Rápido, o menu de contexto e a roda de modificadores</a></li><li><a href="#arquivos">Arquivos</a></li><li><a href="#gestos-e-teclas">Gestos e teclas</a></li><li><a href="#preferencias">Preferências e idioma</a></li></ol>
 </details>
 </nav>
 <div class="guia-corpo">
 <section id="primeiros-passos">
 <h2>Primeiros passos</h2>
-<p>O app abre nos seus projetos. Na primeira vez, três exemplos já estão lá: <strong>Casa</strong>, <strong>Prédio</strong> e <strong>Foguete</strong>. São projetos como os outros: abra um para olhar, mude o que quiser ou apague.</p>
+<p>O app abre nos seus projetos. Na primeira vez, um exemplo já está lá: <strong>Casa na Ilha</strong>, uma casinha numa ilha, com materiais e luzes. É um projeto como os outros: abra para olhar, mude o que quiser ou apague. Ligue a <strong>Prévia do Render</strong> (o quarto símbolo da barra do canto superior direito) para ver os materiais e as luzes.</p>
 <ul>
 <li><strong>Novo projeto</strong> cria um projeto com um cubo. Toque num projeto para abri-lo.</li>
 <li>O botão <strong>⋯</strong> embaixo de um projeto (ou um toque longo nele) tem Renomear, Duplicar, Compartilhar…, Exportar OBJ… e Apagar.</li>
 <li><strong>Importar</strong> traz arquivos <code>.bloco3d</code> para os seus projetos. <strong>Ajuda</strong> abre este guia.</li>
 </ul>
 <p>Não existe botão de salvar: o app salva enquanto você trabalha. O ícone do app, no canto superior esquerdo de um projeto, salva e volta para os seus projetos (Arquivo › Fechar projeto faz o mesmo).</p>
-<figure class="guia-print"><img src="img/01-galeria.jpg" alt="O alto da tela de projetos: os exemplos Casa, Prédio e Foguete e os botões Ajuda, Importar e Novo projeto." width="1600" height="463" loading="lazy"><figcaption>Os seus projetos, com os três exemplos.</figcaption></figure>
+<figure class="guia-print"><img src="img/01-galeria.jpg" alt="O alto da tela de projetos: o exemplo Casa na Ilha e os botões Ajuda, Importar e Novo projeto." width="1600" height="463" loading="lazy"><figcaption>Os seus projetos, com o exemplo.</figcaption></figure>
 </section>
 
 <section id="a-tela">
@@ -68,9 +68,9 @@
 <li><strong>Object e Edit:</strong> o modo. O Object Mode trabalha os objetos inteiros; o Edit Mode, os vértices, as arestas e as faces deles.</li>
 <li><strong>Menus (☰):</strong> mostra a barra de menus: Arquivo, Editar, Vista, Selecionar, Adicionar, Objeto, Ferramentas e Ajuda (no Edit Mode, Malha, Vértice, Aresta e Face no lugar de Adicionar e Objeto). Todo comando do app está num menu.</li>
 <li><strong>Trilho de ferramentas:</strong> as ferramentas do modo atual. As opções da ferramenta ativa aparecem embaixo dele.</li>
-<li><strong>Shading:</strong> Solid, Wireframe e MatCap.</li>
-<li><strong>Overlays:</strong> o que a vista desenha por cima do modelo: grade, estatísticas, medidas e outros.</li>
-<li><strong>Trilho da vista:</strong> os painéis Outliner, Item e Modifiers, a troca entre Perspective e Orthographic e o botão de enquadrar.</li>
+<li><strong>Shading:</strong> Solid, Wireframe, MatCap e Prévia do Render, pelos símbolos; o botão <strong>⋯</strong> abre as opções do que está ligado, e o <strong>Render</strong> faz a imagem final.</li>
+<li><strong>Overlays:</strong> a cor de fundo do projeto (a do tema ou uma escolhida) e o que a vista desenha por cima do modelo: grade, estatísticas, medidas e outros.</li>
+<li><strong>Trilho da vista:</strong> os painéis Outliner, Item, Modifiers e Material, a troca entre Perspective e Orthographic e o botão de enquadrar.</li>
 <li><strong>Gizmo de navegação:</strong> gira a vista e olha ao longo de um eixo.</li>
 <li><strong>Menu Rápido:</strong> a sua lista de comandos.</li>
 <li><strong>Roda de modificadores:</strong> Shift, Ctrl e Alt para os dedos.</li>
@@ -101,10 +101,11 @@
 <h3>Selecionar</h3>
 <p>Toque num objeto para selecioná-lo; toque no vazio para não selecionar nada. <strong>Shift + toque</strong> põe um objeto na seleção, ou tira. <strong>Ctrl + arrasto</strong> desenha uma caixa em volta do que você quer selecionar; um toque longo no primeiro botão do trilho troca a caixa por um laço (Select Lasso).</p>
 <h3>Adicionar objetos</h3>
-<p>O menu Adicionar tem Plane, Cube, Circle, UV Sphere, Ico Sphere, Cylinder, Cone, Torus e Grid. O objeto novo aparece no cursor 3D, e o tamanho e o número de segmentos dele ficam no <a href="#desfazer">Adjust Last Operation</a>.</p>
+<p>O menu Adicionar tem Plane, Cube, Circle, UV Sphere, Ico Sphere, Cylinder, Cone, Torus e Grid, e Light › Point, Sun, Spot e Area (uma cena tem no máximo 4 luzes; no limite, os itens de Light ficam apagados). O objeto novo aparece no cursor 3D, e o tamanho e o número de segmentos dele ficam no <a href="#desfazer">Adjust Last Operation</a>.</p>
+<p>Para modelar por cima de uma imagem (uma planta, uma vista de frente, um esboço), use <strong>Adicionar › Image</strong>: <strong>Das Fotos…</strong> ou <strong>Dos Arquivos…</strong>. A imagem aparece no cursor 3D, de frente para a vista, e entra no Outliner como os outros objetos. Com a imagem ativa, o botão Material do trilho da vista vira <strong>Image</strong> e abre o painel dela: o tamanho, o deslocamento, se ela fica na frente, atrás ou entre os modelos (Depth), de que lado ela aparece (Side), em que vistas (Show In), a opacidade e o <strong>Selectable</strong> (desligado, o toque passa por ela e pega o que está atrás). Para um fundo, ponha Depth em Back e Side em Front; desligue Show In › Perspective para vê-la só nas vistas ortográficas (como as de frente, de lado e de cima). Um projeto guarda até 16 imagens; as grandes são reduzidas a 4096 pixels no lado maior. As imagens não entram no render nem na exportação.</p>
 <h3>Mover, girar e escalar</h3>
 <p>Escolha Move, Rotate ou Scale no trilho e arraste uma alça do gizmo que aparece na seleção; cada alça colorida age num eixo (vermelho X, verde Y, azul Z). As opções embaixo do trilho ligam o snap e escolhem a orientação.</p>
-<p>Para números exatos, abra o painel <strong>Item</strong> (no trilho da vista): Location, Rotation, Scale e Dimensions do objeto ativo. Toque num campo para digitar no teclado numérico do app, arraste-o para os lados para mudar o valor, ou toque nas setas dele.</p>
+<p>Para números exatos, abra o painel <strong>Item</strong> (no trilho da vista): Location, Rotation, Scale e Dimensions do objeto ativo. Toque num campo para digitar no teclado numérico do app, arraste-o para os lados para mudar o valor, ou toque nas setas dele. Embaixo deles, <strong>Color</strong> abre o seletor de cor do app: amostras, um quadrado de saturação e valor, uma faixa de matizes, os campos Hue, Saturation e Value e o código <strong>Hex</strong>, que você digita ali mesmo (Return grava). O botão do <strong>conta-gotas</strong> pega uma cor da tela: toque nele e depois no viewport, e a cor sob o dedo ou o Pencil entra no campo ao soltar. O seletor é o mesmo para todas as cores do app (o Material e as luzes também) e pode ser arrastado pela barra de cima para onde você preferir; ele abre ali da próxima vez. Um toque fora dele o fecha. A cor aparece no Solid com o Object Color em Object ou Random.</p>
 <figure class="guia-print"><img src="img/09-item.jpg" alt="O painel Item com Location, Rotation, Scale e Dimensions do telhado da Casa, e o teclado numérico do app aberto ao lado do campo Location Z." width="1600" height="1103" loading="lazy"><figcaption>O painel Item e o teclado numérico do app, aberto por um toque num campo.</figcaption></figure>
 <h3>O Outliner</h3>
 <p>O Outliner lista os objetos da cena. Toque num nome para selecionar, toque no olho para esconder ou mostrar. A barra dele adiciona, duplica e apaga objetos, cria pastas e seleciona vários de uma vez. O menu Objeto tem o resto: Duplicate Objects, Join, Parent, Apply, Set Origin, Shade Smooth, Delete e outros.</p>
@@ -137,12 +138,17 @@
 <figure class="guia-print"><img src="img/06-modificadores.jpg" alt="O painel Modifiers com dois modificadores Array que repetem uma janela pela fachada de um prédio." width="1600" height="1200" loading="lazy"><figcaption>O exemplo Prédio: dois Array fazem de uma janela a fachada inteira.</figcaption></figure>
 </section>
 
+<section id="materials">
+<h2>Materiais</h2>
+<p>O painel <strong>Material</strong> (a paleta no trilho da vista, embaixo do Modifiers) dá um material ao objeto ativo: um Principled BSDF, com Base Color, Metallic, Roughness, IOR, Alpha, Coat e Emission. Toque em <strong>New</strong> para criar um, ou escolha um material do projeto no menu: objetos com o mesmo material mudam juntos. As cores abrem o seletor de cor do app. No Solid, com o Object Color em Material, cada objeto mostra a Base Color do seu material. Um objeto pode ter vários materiais, um para cada parte: o <strong>+</strong> embaixo da lista de slots acrescenta um slot (o New ou o menu preenchem o escolhido) e, no Edit Mode, o <strong>Assign</strong> dá às faces selecionadas o material do slot escolhido, e o <strong>Select</strong> e o <strong>Deselect</strong> pegam as faces dele. O Exportar USD leva os materiais junto.</p>
+</section>
+
 <section id="shading">
 <h2>Shading e overlays</h2>
-<p>A barra do canto superior direito escolhe como a vista desenha os modelos: <strong>Solid</strong>, <strong>Wireframe</strong> ou <strong>MatCap</strong>. Um toque longo no MatCap escolhe a aparência dele: Clay, Porcelain, Chrome, Graphite ou Normals. O shading só muda como você olha o modelo; não faz parte dele.</p>
-<p>O botão <strong>Overlays</strong>, no canto, abre as chaves do que a vista desenha por cima dos modelos: a grade do chão, o cursor 3D, as origens, as estatísticas, as medidas, o wireframe, a orientação das faces e o gizmo de navegação.</p>
+<p>A barra do canto superior direito escolhe como a vista desenha os modelos, pelos símbolos: <strong>Solid</strong>, <strong>Wireframe</strong>, <strong>MatCap</strong> ou <strong>Prévia do Render</strong> (pare o Pencil ou o ponteiro sobre um símbolo para ver o nome). A Prévia do Render é uma prévia da imagem final, desenhada rápido para dar para mexer na vista; a imagem final sai do botão <strong>Render</strong> no fim da barra (abaixo). A Prévia do Render mostra cada objeto com o seu material (cor, metal, aspereza, verniz e emissão), iluminado por um ambiente e pelas luzes da cena; todas as luzes fazem sombra, com a borda mais suave quanto maior a luz. Um material com Alpha abaixo de 1 deixa o objeto transparente: através dele aparecem os outros objetos, a grade e o fundo, e a sombra dele fica mais clara; o <strong>Backface Culling</strong> (em Settings, no painel Material) esconde o verso das faces. Com uma luz ativa, o botão Material do trilho da vista vira <strong>Light</strong> e abre o painel dela: o tipo, a cor, a potência, o raio e, num Spot, a abertura e a suavidade do cone; numa Area, a forma (Square, Rectangle, Disk, Ellipse) e o tamanho; e o <strong>Shadow</strong>, que liga e desliga a sombra. A Area ilumina só de um lado, e uma superfície lisa ou de metal reflete a forma dela. O botão <strong>⋯</strong>, depois dos modos, abre as opções do que está ligado. Na Prévia do Render ele abre o painel <strong>Iluminação ambiente</strong> (também em Vista › Iluminação ambiente). O interruptor ao lado do nome liga e desliga o ambiente: desligado, só as luzes da cena (e a emissão dos materiais) iluminam os modelos, sem o sol do ambiente, o fundo é o do viewport, e o painel mostra só o Color Management. Ligado, no painel, escolha o ambiente (<strong>Estúdio</strong>, <strong>Céu</strong>, <strong>Pôr do sol</strong> ou <strong>Noite</strong>), gire-o em volta dos modelos (Rotation), deixe a luz dele mais forte ou mais fraca (Strength), mostre o ambiente atrás dos modelos (World Opacity), deixe o sol do Céu e do Pôr do sol, ou a lua da Noite, fazer sombra (<strong>Sun › Shadow</strong>, ligado por padrão), escolha como a luz vira a cor da tela (View Transform: <strong>AgX</strong>, o padrão de um projeto novo, que suaviza os claros e leva as cores muito fortes ao branco como um filme, ou <strong>Standard</strong>, em que o que passa do branco satura) e clareie ou escureça a imagem inteira (Exposure). Esses valores ficam salvos no projeto. Com o MatCap ligado, o ⋯ escolhe a aparência dele: Clay, Porcelain, Chrome, Graphite ou Normals. Com o Solid ligado, o ⋯ escolhe o <strong>Object Color</strong>: Padrão (todos os objetos no cinza do app, a escolha de uma instalação nova), Object (cada objeto na sua cor), Random (dá a todos os objetos da cena uma cor aleatória, que fica sendo a deles, num passo de undo; escolha de novo para outras cores, e cada objeto novo também ganha uma) ou Material (a cor do material de cada objeto; sem material, o cinza do material padrão). O shading só muda como você olha o modelo; não faz parte dele, e as cores dos objetos não são exportadas.</p>
+<p>O botão <strong>Overlays</strong>, no canto, abre um painel com dois títulos. Em <strong>Viewport</strong>, o fundo do projeto: <strong>Theme</strong> (o cinza do app) ou <strong>Custom</strong>, com uma cor escolhida no seletor de cor; a cor vai com o projeto e aparece também no render. Em <strong>Viewport Overlays</strong>, as chaves do que a vista desenha por cima dos modelos: a grade do chão, o cursor 3D, as origens, as luzes, as estatísticas, as medidas, o wireframe, a orientação das faces e o gizmo de navegação.</p>
 <figure class="guia-print"><img src="img/10-overlays.jpg" alt="O painel Viewport Overlays aberto: Grid, Cursor, Origins e Gizmo em Guides, Wireframe e Front/Back em Geometry, Statistics e Measure em Info." width="1600" height="1103" loading="lazy"><figcaption>O painel Overlays; os botões azuis estão ligados.</figcaption></figure>
-<figure class="guia-print"><img src="img/07-matcap.jpg" alt="O exemplo Foguete com o shading MatCap." width="1600" height="1200" loading="lazy"><figcaption>O exemplo Foguete no MatCap.</figcaption></figure>
+<figure class="guia-print"><img src="img/07-matcap.jpg" alt="O exemplo Casa na Ilha com o shading MatCap." width="1600" height="1200" loading="lazy"><figcaption>O exemplo Casa na Ilha no MatCap.</figcaption></figure>
 </section>
 
 <section id="desfazer">
@@ -153,8 +159,9 @@
 </section>
 
 <section id="menu-rapido">
-<h2>O Menu Rápido e a roda de modificadores</h2>
+<h2>O Menu Rápido, o menu de contexto e a roda de modificadores</h2>
 <p>O <strong>Menu Rápido</strong> (na imagem de <a href="#a-tela">A tela</a>) deixa à mão os comandos que você mais usa, uma lista para o Object Mode e outra para o Edit Mode. Mostre ou esconda com Vista › Menu Rápido, a tecla <kbd>Q</kbd> ou o Espaço da roda de modificadores. Ele fecha depois de um comando, ou quando você toca na vista. Arraste o título para mudá-lo de lugar; o lápis edita a lista: toque em comandos dos menus para pôr, arraste para mudar a ordem, e Restaurar traz a lista original de volta.</p>
+<p>O <strong>menu de contexto</strong> é curto e sempre o mesmo: segure um dedo ou o Pencil parado na vista por meio segundo (ou clique com o botão secundário do trackpad ou do mouse) e ele abre ali mesmo. No Object Mode ele tem Shade Smooth, Shade Flat, Shade Auto Smooth, Duplicate Objects, Rename, Join, Hide Selected e Delete; no Edit Mode, Shade Smooth, Shade Flat, Mark Sharp, Clear Sharp, Merge, Dissolve Selection, Hide e Delete. Ele age no que já está selecionado e não muda a seleção; as linhas que não têm em que agir ficam apagadas. Toque fora dele para fechar. Com Usar o Apple Pencil ligado, só o Pencil o abre.</p>
 <p>A <strong>roda de modificadores</strong>, embaixo à esquerda, é o Shift, o Ctrl e o Alt para o toque: segure um gomo com um dedo enquanto a outra mão trabalha, como se segurasse a tecla. O Espaço mostra ou esconde o Menu Rápido. Arraste o centro da roda para mudá-la de lugar, e esconda com Vista › Roda de modificadores.</p>
 </section>
 
@@ -162,8 +169,9 @@
 <h2>Arquivos</h2>
 <p>Os seus projetos se salvam sozinhos. Eles são arquivos no app Arquivos, em No Meu iPad › Bloco3d; um arquivo <code>.bloco3d</code> aberto por lá abre no app.</p>
 <ul>
-<li><strong>Arquivo › Importar OBJ…</strong> e <strong>Importar USD…</strong> põem os objetos de um arquivo na sua cena.</li>
-<li><strong>Arquivo › Exportar OBJ…</strong> e <strong>Exportar USD…</strong> gravam a cena inteira; <strong>Exportar seleção como OBJ…</strong> e <strong>como USD…</strong>, só os objetos selecionados. O USD é gravado como <code>.usdz</code>.</li>
+<li><strong>Arquivo › Importar OBJ…</strong> e <strong>Importar USD…</strong> põem os objetos de um arquivo na sua cena. O USD traz também os materiais, cada face com o seu (as texturas não vêm), e as luzes Point, Sun, Spot e Area (até as 4 da cena; o alerta diz quantas ficaram de fora). As normais do arquivo (USD, ou OBJ com <code>vn</code>) dão o sombreamento: todas as faces suaves, e as arestas onde as normais do arquivo se separam marcadas como vivas (sharp); um USD sem normais entra liso. As instâncias de um USD entram como cópias, cada uma no seu lugar, e um arquivo em centímetros entra no tamanho certo.</li>
+<li><strong>Arquivo › Exportar OBJ…</strong> e <strong>Exportar USD…</strong> gravam a cena inteira; <strong>Exportar seleção como OBJ…</strong> e <strong>como USD…</strong>, só os objetos selecionados. O USD é gravado como <code>.usdz</code>, com os materiais e as luzes; o OBJ não leva nenhum dos dois.</li>
+<li><strong>Arquivo › Render Image…</strong>, ou o botão <strong>Render</strong> no fim da barra de shading, faz uma imagem PNG da vista como a Prévia do Render a mostra, sem a grade e sem a seleção, com as bordas e as sombras lisas. Escolha o tamanho em pixels (ao abrir, o da vista), as amostras (<strong>Samples</strong>: mais amostras, imagem mais lisa e mais demorada), se os objetos tapam a luz do ambiente em volta deles (<strong>Ambient Occlusion</strong>, ligada: o chão em volta de um objeto e o fundo de uma caixa ficam mais escuros; sem efeito com a Iluminação ambiente desligada) e se o fundo sai transparente (<strong>Transparent</strong>); toque em <strong>Renderizar</strong>. Pronta, a imagem aparece na tela: <strong>Salvar…</strong> grava o PNG, <strong>Compartilhar…</strong> o envia ou o põe nas Fotos. <strong>Cancelar</strong> para o render no meio. Ao fechar, a vista fica como você deixou.</li>
 <li>Nos seus projetos, o botão <strong>⋯</strong> de um projeto compartilha o arquivo <code>.bloco3d</code> ou o exporta como OBJ.</li>
 </ul>
 </section>
@@ -183,6 +191,7 @@
 <tr><td>Pinça</td><td>Aproxima e afasta</td></tr>
 <tr><td>Toque com dois dedos</td><td>Desfaz</td></tr>
 <tr><td>Toque com três dedos</td><td>Refaz</td></tr>
+<tr><td>Toque longo na vista</td><td>O menu de contexto</td></tr>
 <tr><td>Toque longo num botão com triângulo</td><td>As opções dele</td></tr>
 </tbody>
 </table>
@@ -219,7 +228,7 @@
 </ul>
 <p>A versão do app fica no fim do mesmo menu.</p>
 </section>
-<p class="pub-data">Este guia descreve o Bloco3d 1.0.0.</p>
+<p class="pub-data">Este guia descreve o Bloco3d 1.1.0.</p>
 </div>
 </div>
 </main>
