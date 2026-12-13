@@ -116,7 +116,7 @@
 
 html { -webkit-text-size-adjust: 100%; }
 
-body, .raiz-artifact {
+body {
   margin: 0;
   background: var(--bg);
   color: var(--text);
