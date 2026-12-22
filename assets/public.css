@@ -126,6 +126,7 @@
 
 .pub-texto { max-width: var(--measure); }
 .pub-texto h1 { margin-top: 2rem; }
+.pub-texto a { overflow-wrap: anywhere; }
 .pub-data { color: var(--muted); font-size: var(--fs-small); }
 .pub-caixa {
   padding: 1rem 1.1rem;
@@ -136,6 +137,21 @@
   margin: 1rem 0 1.5rem;
 }
 .pub-caixa p:last-child { margin-bottom: 0; }
+/* O texto de uma licença, como foi publicado: as linhas dele, quebradas só numa tela estreita. */
+.pub-licenca {
+  margin: 1rem 0 1.5rem;
+  padding: 1rem 1.1rem;
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  color: var(--text-2);
+  font-family: var(--font-mono);
+  font-size: 0.75rem;
+  line-height: 1.5;
+  white-space: pre-wrap;
+  overflow-wrap: anywhere;
+  overflow-x: auto;
+}
 
 .pub-rodape {
   margin-top: 3rem;
@@ -173,7 +189,6 @@
 .guia-indice li { margin: 0.2rem 0; }
 .guia-indice a { color: var(--text-2); text-decoration: none; }
 .guia-indice a:hover { color: var(--text); text-decoration: underline; }
-.guia-referencia { margin: 0.6rem 0 0.2rem; font-size: var(--fs-small); }
 
 .guia-topo { padding-top: 1.5rem; max-width: 46rem; }
 .guia-topo h1 { margin: 0.5rem 0 0.5rem; }
