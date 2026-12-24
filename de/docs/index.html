@@ -1,0 +1,399 @@
+<!doctype html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Bloco3d-Anleitung</title>
+<meta name="description" content="Eine kurze Anleitung zu Bloco3d, 3D-Modellierung für das iPad: Projekte, der Bildschirm, die Ansicht bewegen, Object Mode, Edit Mode, Modifikatoren, Dateien, Gesten und Tasten.">
+<link rel="canonical" href="https://douglasoliveira10.github.io/bloco3d-site/de/docs/">
+<link rel="alternate" hreflang="en" href="https://douglasoliveira10.github.io/bloco3d-site/docs/">
+<link rel="alternate" hreflang="pt-BR" href="https://douglasoliveira10.github.io/bloco3d-site/pt-br/docs/">
+<link rel="alternate" hreflang="es" href="https://douglasoliveira10.github.io/bloco3d-site/es/docs/">
+<link rel="alternate" hreflang="zh-Hans" href="https://douglasoliveira10.github.io/bloco3d-site/zh-hans/docs/">
+<link rel="alternate" hreflang="ja" href="https://douglasoliveira10.github.io/bloco3d-site/ja/docs/">
+<link rel="alternate" hreflang="de" href="https://douglasoliveira10.github.io/bloco3d-site/de/docs/">
+<link rel="alternate" hreflang="fr" href="https://douglasoliveira10.github.io/bloco3d-site/fr/docs/">
+<link rel="alternate" hreflang="x-default" href="https://douglasoliveira10.github.io/bloco3d-site/docs/">
+<link rel="icon" href="../../assets/icon-64.png">
+<link rel="apple-touch-icon" href="../../assets/icon-180.png">
+<link rel="stylesheet" href="../../assets/site.css">
+<link rel="stylesheet" href="../../assets/public.css">
+</head>
+<body>
+<div class="pub pub-largo">
+<header class="pub-topo">
+  <a class="pub-marca" href="../../de/index.html"><picture><source media="(prefers-color-scheme: dark)" srcset="../../assets/icon-dark-128.png"><img src="../../assets/icon-128.png" alt="" width="36" height="36"></picture>Bloco3d</a>
+  <nav aria-label="Bloco3d"><ul class="pub-nav"><li><a href="../../de/index.html">Start</a></li><li><a href="../../de/docs/index.html" aria-current="page">Dokumentation</a></li><li><a href="../../de/support/index.html">Support</a></li><li><a href="../../privacy/index.html" hreflang="en">Datenschutz (EN)</a></li></ul></nav>
+  <details class="pub-lingua"><summary aria-label="Sprache: Deutsch">Deutsch</summary><ul><li><a href="../../docs/index.html" hreflang="en" lang="en">English</a></li><li><a href="../../pt-br/docs/index.html" hreflang="pt-BR" lang="pt-BR">Português</a></li><li><a href="../../es/docs/index.html" hreflang="es" lang="es">Español</a></li><li><a href="../../zh-hans/docs/index.html" hreflang="zh-Hans" lang="zh-Hans">简体中文</a></li><li><a href="../../ja/docs/index.html" hreflang="ja" lang="ja">日本語</a></li><li><a href="../../de/docs/index.html" hreflang="de" lang="de" aria-current="true">Deutsch</a></li><li><a href="../../fr/docs/index.html" hreflang="fr" lang="fr">Français</a></li></ul></details>
+</header>
+<main>
+<header class="guia-topo">
+<h1 id="topo">Bloco3d-Anleitung</h1>
+<p class="guia-lead">Was du für dein erstes Modell brauchst: Projekte, der Bildschirm, die Ansicht bewegen, auswählen, modellieren und sichern. Etwa zehn Minuten Lesezeit.</p>
+</header>
+<div class="guia">
+<nav class="guia-indice" aria-labelledby="guia-indice-titulo">
+<details open><summary id="guia-indice-titulo">Inhalt</summary>
+<ol><li><a href="#getting-started">Erste Schritte</a></li><li><a href="#the-screen">Der Bildschirm</a></li><li><a href="#moving-around">Die Ansicht bewegen</a></li><li><a href="#object-mode">Object Mode</a></li><li><a href="#edit-mode">Edit Mode</a></li><li><a href="#modifiers">Modifikatoren</a></li><li><a href="#materials">Materialien</a></li><li><a href="#quad-remesh">BlocoQuad</a></li><li><a href="#shading">Shading und Overlays</a></li><li><a href="#undo">Widerrufen und Adjust Last Operation</a></li><li><a href="#quick-menu">Schnellmenü, Kontextmenü und Tastenrad</a></li><li><a href="#finding-a-command">Einen Befehl finden</a></li><li><a href="#files">Dateien</a></li><li><a href="#compare">Bilder vergleichen</a></li><li><a href="#gestures-and-keys">Gesten und Tasten</a></li><li><a href="#preferences">Einstellungen und Sprache</a></li></ol>
+</details>
+</nav>
+<div class="guia-corpo">
+<section id="getting-started">
+<h2>Erste Schritte</h2>
+<p>Die App öffnet sich mit deinen Projekten. Beim ersten Mal wartet dort ein Beispiel: <strong>Inselhaus</strong>, ein kleines Haus auf einer Insel, mit Materialien und Lichtern. Es ist ein Projekt wie jedes andere: Öffne es, um dich umzusehen, ändere es oder lösche es. Schalte die <strong>Render-Vorschau</strong> ein (das vierte Symbol der Leiste oben rechts), um seine Materialien und Lichter zu sehen.</p>
+<ul>
+<li><strong>Neues Projekt</strong> erstellt ein Projekt mit einem Würfel, beleuchtet mit der Lichtvorgabe „Dreipunkt“. Tippe auf ein Projekt, um es zu öffnen.</li>
+<li>Die Taste <strong>⋯</strong> unter einem Projekt (oder Gedrückthalten des Projekts) bietet Umbenennen, Duplizieren, Teilen …, OBJ exportieren … und Löschen.</li>
+<li><strong>Importieren</strong> holt <code>.bloco3d</code>-Dateien in deine Projekte. <strong>Hilfe</strong> öffnet diese Anleitung. <strong>Neuigkeiten</strong> zeigt, was sich in der App geändert hat; nach einem Update öffnet sich die Übersicht einmal von selbst.</li>
+</ul>
+<p>Es gibt keine Taste zum Sichern: Die App sichert, während du arbeitest. Das App-Symbol oben links in einem Projekt sichert es und bringt dich zurück zu deinen Projekten (Ablage › Projekt schließen macht dasselbe).</p>
+<figure class="guia-print"><img src="../../docs/img/01-gallery.jpg" alt="Der obere Teil der Projektübersicht: das Beispiel „Inselhaus“ und die Tasten „Neuigkeiten“, „Hilfe“, „Importieren“ und „Neues Projekt“." width="1600" height="463" loading="lazy"><figcaption>Deine Projekte, mit dem Beispiel.</figcaption></figure>
+</section>
+
+<section id="the-screen">
+<h2>Der Bildschirm</h2>
+<p>Alles schwebt über der 3D-Ansicht, die immer den ganzen Bildschirm einnimmt.</p>
+<figure class="guia-mapa">
+<div class="guia-mapa-quadro">
+<img src="../../docs/img/02-screen.jpg" alt="Das Beispiel „Inselhaus“ im Object Mode, im Shading Solid, mit ausgewähltem Schornstein, eingeblendetem Schnellmenü und nummerierten Elementen des Bildschirms." width="1600" height="1200" loading="lazy">
+<span class="guia-marca" style="left:6.25%;top:7.7%" aria-hidden="true">1</span>
+<span class="guia-marca" style="left:12.5%;top:7.9%" aria-hidden="true">2</span>
+<span class="guia-marca" style="left:25.5%;top:7.9%" aria-hidden="true">3</span>
+<span class="guia-marca" style="left:6.25%;top:17.1%" aria-hidden="true">4</span>
+<span class="guia-marca" style="left:81.25%;top:7.9%" aria-hidden="true">5</span>
+<span class="guia-marca" style="left:94.6%;top:6.7%" aria-hidden="true">6</span>
+<span class="guia-marca" style="left:93.6%;top:26.1%" aria-hidden="true">7</span>
+<span class="guia-marca" style="left:86.2%;top:14.2%" aria-hidden="true">8</span>
+<span class="guia-marca" style="left:71.1%;top:51%" aria-hidden="true">9</span>
+<span class="guia-marca" style="left:12.5%;top:82.1%" aria-hidden="true">10</span>
+</div>
+<figcaption>Der Bildschirm im Object Mode.</figcaption>
+</figure>
+<ol class="guia-legenda">
+<li><strong>App-Symbol:</strong> sichert und kehrt zu deinen Projekten zurück.</li>
+<li><strong>Object und Edit:</strong> der Modus. Der Object Mode bearbeitet ganze Objekte, der Edit Mode ihre Vertices, Kanten und Flächen. Das <strong>⋯</strong> am Ende nimmt den <a href="#compare">Bildvergleich</a> in die Modusauswahl auf oder entfernt ihn; anfangs ist er ausgeschaltet.</li>
+<li><strong>Menüs (☰):</strong> zeigt die Menüleiste: Ablage, Bearbeiten, Ansicht, Auswählen, Hinzufügen, Objekt, Werkzeuge und Hilfe (im Edit Mode stehen Mesh, Vertex, Edge und Face anstelle von Hinzufügen und Objekt). Jeder Befehl der App steht in einem Menü. In einem schmalen Fenster öffnet sich ein Untermenü anstelle seines Menüs; die erste Zeile mit seinem Namen führt zurück.</li>
+<li><strong>Werkzeugleiste:</strong> die Werkzeuge des aktuellen Modus. Die Optionen des aktiven Werkzeugs erscheinen darunter.</li>
+<li><strong>Shading:</strong> Solid, Wireframe, MatCap und Render-Vorschau, als Symbole; die Taste <strong>⋯</strong> öffnet die Optionen des aktiven Shadings, und <strong>Render</strong> erzeugt das fertige Bild.</li>
+<li><strong>Overlays:</strong> die Hintergrundfarbe des Projekts (die des Themes oder eine eigene) und was die Ansicht über dem Modell zeigt: Raster, Statistik, Maße und mehr.</li>
+<li><strong>Ansichtsleiste:</strong> die Panels Outliner, Item, Modifiers, Auswahllisten, Material und BlocoQuad, der Wechsel zwischen Perspective und Orthographic (gedrückt halten für Isometrisch), die Taste „Einpassen“ und Isolate.</li>
+<li><strong>Navigations-Gizmo:</strong> dreht die Ansicht und blickt entlang einer Achse.</li>
+<li><strong>Schnellmenü:</strong> deine eigene Liste von Befehlen.</li>
+<li><strong>Tastenrad:</strong> Shift, Ctrl und Alt für deine Finger.</li>
+</ol>
+<p>In einem schmalen Fenster, etwa auf einem iPad mit 11 Zoll oder kleiner im Hochformat, wird die obere Leiste passend verkleinert: Object und Edit zeigen nur ihre Symbole, und bei Bedarf werden die Shadings zu einer Taste mit einem Pfeil, der die Liste öffnet. Auf einem 11-Zoll-iPad im Hochformat weicht das <strong>⋯</strong> der Modusauswahl den Shading-Tasten; dieselben Optionen stehen in jedem Fenster unter Ansicht › Modusauswahl. In einem noch schmaleren Fenster werden auch Object und Edit zu einer Taste mit Liste, und die Shading-Optionen und Render wandern in die Shading-Liste.</p>
+<p class="guia-dica">Eine Taste mit einem kleinen Dreieck in einer Ecke hat Optionen: Halte sie gedrückt, um sie zu sehen. In der Werkzeugleiste zeigt sie auch ein Tippen auf das bereits aktive Werkzeug.</p>
+<p>Die Panels rechts öffnen sich einzeln, anstelle des Gizmos. Ein Panel schließt sich, wenn du die Ansicht berührst, es sei denn, du tippst auf die Pinnadel in seinem Titel, um es offen zu halten.</p>
+<figure class="guia-print"><img src="../../docs/img/08-menus.jpg" alt="Die geöffnete Menüleiste im Object Mode mit dem Menü „Hinzufügen“: die Formen, Light und Image." width="1600" height="1103" loading="lazy"><figcaption>Die Taste ☰ zeigt die Menüleiste, hier das Menü „Hinzufügen“.</figcaption></figure>
+</section>
+
+<section id="moving-around">
+<h2>Die Ansicht bewegen</h2>
+<ul>
+<li><strong>Ziehe mit einem Finger</strong>, um die Ansicht zu drehen. Sie dreht sich um das Objekt, das du berührt hast.</li>
+<li><strong>Ziehe mit zwei Fingern</strong>, um sie zu verschieben, und <strong>ziehe zwei Finger auf oder zu</strong>, um zu zoomen.</li>
+<li><strong>Das Navigations-Gizmo:</strong> Ziehe daran, um die Ansicht zu drehen; tippe auf eine Achse, um entlang der Achse zu blicken.</li>
+<li><strong>Die Taste „Einpassen“</strong> in der Ansichtsleiste passt die Auswahl in die Ansicht ein (Frame Selected) oder, wenn nichts ausgewählt ist, die ganze Szene (Frame All). Die Taste darüber wechselt zwischen Perspective und Orthographic.</li>
+<li><strong>Isometrische Ansicht:</strong> Halte die Taste Perspective/Orthographic gedrückt und wähle <strong>Isometrisch</strong>, um das Modell von der nächsten Ecke aus zu sehen, mit X, Y und Z im selben Maßstab. Wähle es erneut, um zur nächsten Ecke zu wechseln. Drehen verlässt die Ansicht, in Orthographic.</li>
+<li><strong>Isolate</strong>, unter der Taste „Einpassen“, zeigt nur die ausgewählten Objekte und blendet den Rest aus (im Edit Mode wird ausgeblendet, was nicht ausgewählt ist). Solange etwas isoliert ist, leuchtet die Taste, und ein Tippen bringt zurück, was vorher zu sehen war. Halte sie gedrückt, um alles Ausgeblendete zu zeigen. Auch unter Ansicht › Isolate.</li>
+<li><strong>Ansicht › Viewpoint</strong> bietet Front, Back, Right, Left, Top und Bottom sowie Isometrisch mit seinen vier Ecken.</li>
+<li>Bei gehaltener Taste <strong>Shift</strong> springt Ziehen zur nächsten der ersten sechs Ansichten; bei gehaltener Taste <strong>Alt</strong> verschiebt Ziehen die Ansicht.</li>
+</ul>
+<h3>Apple Pencil</h3>
+<p>Dein Finger macht alles, bis du Ablage › Einstellungen … › Eingabe › <strong>Apple Pencil verwenden</strong> einschaltest. Dann wählt der Pencil aus und bedient die Werkzeuge, und ein Finger auf der Ansicht bewegt nur die Ansicht, sodass deine Hand auf dem Bildschirm ruhen kann.</p>
+<h3>Tastatur und Trackpad</h3>
+<p><kbd>Home</kbd> passt alles ein und <kbd>.</kbd> die Auswahl. Auf einem Ziffernblock blicken <kbd>1</kbd>, <kbd>3</kbd> und <kbd>7</kbd> von vorn, von rechts und von oben (mit <kbd>Ctrl</kbd> von der Gegenseite), und <kbd>5</kbd> wechselt die Projektion. Ohne Ziffernblock schaltest du Ablage › Einstellungen … › Eingabe › Ziffernblock emulieren ein, um stattdessen die Ziffern der oberen Reihe zu verwenden. Auf einem Trackpad scrollst du mit zwei Fingern, um die Ansicht zu drehen, mit Shift, um sie zu verschieben, und ziehst zwei Finger auf oder zu, um zu zoomen.</p>
+</section>
+
+<section id="object-mode">
+<h2>Object Mode</h2>
+<h3>Auswählen</h3>
+<p>Tippe auf ein Objekt, um es auszuwählen; tippe auf eine leere Stelle, um die Auswahl aufzuheben. <strong>Shift + tippen</strong> fügt ein Objekt der Auswahl hinzu oder entfernt es. <strong>Ctrl + ziehen</strong> zeichnet einen Rahmen um das, was du auswählen möchtest; halte die erste Taste der Leiste gedrückt, um stattdessen ein Lasso zu zeichnen (Select Lasso).</p>
+<h3>Objekte hinzufügen</h3>
+<p>Das Menü „Hinzufügen“ enthält Plane, Cube, Circle, UV Sphere, Ico Sphere, Cylinder, Cone, Torus und Grid sowie Light › Point, Sun, Spot und Area (eine Szene hat höchstens 3 Lichter; am Limit weist die App beim Tippen darauf hin). Die Lichter, die du hinzufügst, bilden die Beleuchtung <strong>Eigene</strong> im Panel <strong>Beleuchtung</strong> (siehe unten): Bei aktiver Lichtvorgabe oder aktivem HDRI fragt Hinzufügen › Light nach, bevor zu „Eigene“ gewechselt wird, was die aktuellen Lichter entfernt. Das neue Objekt erscheint am 3D-Cursor; seine Größe und die Anzahl der Segmente findest du in <a href="#undo">Adjust Last Operation</a>.</p>
+<p>Um über einem Bild zu modellieren (einem Grundriss, einer Frontansicht, einer Skizze), verwende <strong>Hinzufügen › Image</strong>: <strong>Aus „Fotos“ …</strong> oder <strong>Aus „Dateien“ …</strong>. Das Bild erscheint am 3D-Cursor, der Ansicht zugewandt, und steht wie jedes andere Objekt im Outliner. Ist das Bild aktiv, heißt die Taste „Material“ in der Ansichtsleiste <strong>Image</strong> und öffnet sein Panel: Größe, Versatz, ob es vor, hinter oder zwischen den Modellen gezeichnet wird (Depth), von welcher Seite es zu sehen ist (Side), in welchen Ansichten (Show In), Deckkraft und <strong>Selectable</strong> (ausgeschaltet geht ein Tippen hindurch auf das, was dahinter liegt). Für einen Hintergrund stelle Depth auf Back und Side auf Front; schalte Show In › Perspective aus, um es nur in orthografischen Ansichten zu sehen (wie von vorn, von der Seite und von oben). Ein Projekt fasst bis zu 16 Bilder; große Bilder werden auf 4096 Pixel an der längeren Seite verkleinert. Bilder werden weder gerendert noch exportiert.</p>
+<h3>Bewegen, drehen und skalieren</h3>
+<p>Wähle Move, Rotate oder Scale in der Leiste und ziehe einen Griff des Gizmos, das an der Auswahl erscheint; jeder farbige Griff wirkt entlang einer Achse (Rot X, Grün Y, Blau Z). Die Optionen unter der Leiste schalten den Snap ein und bestimmen die Ausrichtung und den Pivot Point (worum Rotate und Scale drehen und skalieren und wo das Gizmo steht). Bei gehaltener Taste <strong>Alt</strong> erzeugt Ziehen an einem Griff Kopien und bewegt, dreht oder skaliert die Kopien, im Object Mode und im Edit Mode.</p>
+<p>Für genaue Zahlen öffne das Panel <strong>Item</strong> (in der Ansichtsleiste): Location, Rotation, Scale und Dimensions des aktiven Objekts. Tippe auf ein Feld, um auf dem Ziffernblock der App einen Wert einzugeben, ziehe es seitwärts, um ihn zu ändern, oder tippe auf seine Pfeile. Darunter öffnet <strong>Color</strong> die Farbauswahl der App: Farbfelder, ein Quadrat für Sättigung und Helligkeit, ein Farbtonstreifen, die Felder „Farbton“, „Sättigung“ und „Helligkeit“ und der <strong>Hex</strong>-Code, den du direkt dort eingibst (Return übernimmt ihn). Die Taste <strong>Pipette</strong> nimmt eine Farbe vom Bildschirm auf: Tippe darauf und dann auf den Viewport, und beim Loslassen wird die Farbe unter deinem Finger oder dem Pencil in das Feld übernommen. Die Farbauswahl ist für alle Farben der App dieselbe (auch für Materialien und Lichter), und du kannst sie an ihrer oberen Leiste ziehen, wohin du möchtest; dort öffnet sie sich beim nächsten Mal. Ein Tippen außerhalb schließt sie. Die Farbe erscheint in Solid, wenn Object Color auf Object oder Random steht.</p>
+<figure class="guia-print"><img src="../../docs/img/09-item.jpg" alt="Das Panel „Item“ mit Location, Rotation, Scale, Dimensions, Display As und Color des Hausdachs und dem Ziffernblock der App, geöffnet neben dem Feld Location Z." width="1600" height="1103" loading="lazy"><figcaption>Das Panel „Item“ und der Ziffernblock der App, geöffnet durch Tippen auf ein Feld.</figcaption></figure>
+<h3>Der Outliner</h3>
+<p>Der Outliner listet die Objekte der Szene auf. Tippe auf einen Namen, um das Objekt auszuwählen, und auf sein Auge, um es aus- oder einzublenden. Halte ein Auge gedrückt, um nur dieses Objekt oder diesen Ordner zu sehen; halte es erneut gedrückt, um zurückzuholen, was vorher zu sehen war (war alles andere bereits ausgeblendet, wird alles eingeblendet). Streiche auf einem Namen nach rechts, um ihn der Auswahl hinzuzufügen oder zu entfernen. Die Reihenfolge bestimmst du: Neues kommt nach oben, und um die Reihenfolge zu ändern, halte einen Namen gedrückt und ziehe ihn zwischen zwei andere (um ihn in einen Ordner zu legen, lass ihn auf dem Ordner los; auf einem anderen Objekt wird er diesem untergeordnet). Die Leiste des Outliners fügt Objekte hinzu, dupliziert und löscht sie, erstellt Ordner und wählt mehrere auf einmal aus. Halte einen Namen gedrückt (oder klicke mit der Sekundärtaste darauf), um das Menü zu öffnen mit allem, was auf das Objekt und die mit ihm ausgewählten wirkt: Rename, Duplicate, Join, Delete, In Ordner bewegen, Parent, Hide und Auswahl als OBJ exportieren …. Join ist abgeblendet, bis neben dem aktiven ein weiteres Mesh ausgewählt ist. Die Taste ⋯ gilt für die ganze Liste: Select All, Select None, Invert Selection, Hide Unselected, Show All, Alle ausklappen und Alle einklappen. Das Menü „Objekt“ enthält den Rest: Apply, Set Origin, Shade Smooth und mehr.</p>
+<figure class="guia-print"><img src="../../docs/img/03-object-mode.jpg" alt="Das Inselhaus mit ausgewähltem Schornstein, darauf das Gizmo des Werkzeugs Move, und rechts der geöffnete Outliner mit dem Ordner House und seinen Objekten." width="1600" height="1200" loading="lazy"><figcaption>Der mit dem Werkzeug Move ausgewählte Schornstein und der Outliner.</figcaption></figure>
+</section>
+
+<section id="edit-mode">
+<h2>Edit Mode</h2>
+<p>Wähle ein Objekt aus und tippe auf <strong>Edit</strong> (oder drücke <kbd>Tab</kbd>). Neben dem Modus erscheinen drei Tasten: Auswahl von Vertices, Kanten und Flächen. Tippe auf eine, um festzulegen, was du auswählst; halte eine gedrückt, um sie zu den anderen hinzuzunehmen.</p>
+<h3>Auswählen</h3>
+<p>Wie im Object Mode: tippen, Shift + tippen, Ctrl + ziehen für Rahmen oder Lasso. <strong>Doppeltippe auf eine Kante</strong> (oder Alt + tippen), um ihren ganzen Loop auszuwählen. Auswählen › All und Auswählen › None stehen im Menü.</p>
+<h3>Auswahllisten</h3>
+<p>Um später zu einer Auswahl zurückzukehren, sichere sie in einer Liste. Öffne das Panel <strong>Auswahllisten</strong> (seine Taste ist in der Ansichtsleiste, über „Material“) und tippe auf <strong>+</strong>: Das Ausgewählte kommt in eine neue Liste, mit dem aktuellen Auswahlmodus. Jede Zeile zeigt das Symbol dieses Modus (Vertex, Kante oder Fläche) und wie viele Elemente die Liste enthält. Tippe auf eine Liste, um in ihren Modus zurückzukehren, wobei genau das ausgewählt ist, was du gesichert hast; mit Shift bleibt der Modus, und die Liste wird der Auswahl hinzugefügt. Tippe auf das Auge, um sie aus- oder einzublenden; halte das Auge gedrückt, um nur diese Liste zu sehen, und erneut, um zurückzuholen, was zu sehen war. Halte eine Liste gedrückt für Assign, Remove, Select, Deselect, Rename und Delete; Assign fügt die Auswahl der Liste hinzu und sichert den aktuellen Modus. Wenn du eine gesicherte Kante oder Fläche schneidest, bleiben ihre Teile in der Liste; die neuen Flächen eines Extrude oder Inset kommen nicht hinein. Dieselben Befehle stehen unter Auswählen › Auswahllisten. Im Object Mode wechselt ein Tippen auf eine Liste in den Edit Mode und wählt sie aus. Ein Objekt kann bis zu 32 Listen haben, und sie werden mit dem Projekt gesichert.</p>
+<h3>Die Modellierwerkzeuge</h3>
+<p>Die Leiste zeigt die Werkzeuge des Edit Mode. Die meisten zeigen einen runden Griff an der Auswahl: Ziehe ihn und lass los, um abzuschließen. Einige erscheinen nur in einem Auswahlmodus: Inset zum Beispiel nur bei Flächen.</p>
+<ul>
+<li><strong>Extrude:</strong> zieht die ausgewählten Flächen heraus und baut neue Seiten. Gedrückthalten der Taste bietet Extrude Region, Extrude Manifold, Extrude Along Normals und Extrude Individual.</li>
+<li><strong>Inset:</strong> erzeugt eine kleinere Fläche in jeder ausgewählten Fläche.</li>
+<li><strong>Bevel:</strong> schrägt die ausgewählten Kanten ab oder rundet sie mit mehr Segmenten (in den Optionen des Werkzeugs). Bevel Vertices liegt auf derselben Taste. In Adjust Last Operation bestimmen <strong>Miter Outer</strong> und <strong>Miter Inner</strong>, was an den Ecken zwischen zwei abgeschrägten Kanten geschieht: Sharp lässt sie spitz, Arc rundet sie, und Patch füllt die äußere Ecke mit einem flachen Stück. <strong>Spread</strong> legt fest, wie weit sich der innere Bogen öffnet.</li>
+<li><strong>Loop Cut:</strong> Berühre eine Kante und ziehe, um einen neuen Loop von Kanten quer dazu zu platzieren; lass los, um abzuschließen. Ein Tippen schneidet in der Mitte.</li>
+<li><strong>Knife:</strong> Tippe Punkt für Punkt, um einen Schnitt über die Flächen zu zeichnen. Mit dem Pencil kannst du auch aufsetzen, zum Ziel gleiten und abheben: Die Linie zeigt, wohin der Punkt kommt, und er wird dort gesetzt, wo du abhebst (ein Finger dreht die Ansicht). ✓ wendet an, ✕ bricht ab, und die andere Taste der Leiste nimmt den letzten Punkt zurück. Ein Punkt haftet an einem Vertex, an der Mitte einer Kante oder an einer Kante in der Nähe; die Snap-Taste unter der Leiste schaltet das aus. Halte <strong>Shift</strong>, um die Linie gerade zu halten, in Schritten von 15°, und <strong>Ctrl</strong>, um den Snap umzukehren.</li>
+<li><strong>Ebenenschnitt:</strong> liegt auf der Taste des Knife, wenn du sie gedrückt hältst. Ziehe die beiden Griffe, um die Linie zu platzieren: ✓ löscht alles auf der schraffierten Seite. Fill schließt das Loch, und Flip wechselt die Seite. Bei gehaltener Taste <strong>Shift</strong> dreht ein Griff die Linie in Schritten von 15°. Mit eingeschaltetem Snap haften die Griffe am Raster oder an einem Vertex oder einer Kante (zum Wählen die Snap-Taste gedrückt halten).</li>
+</ul>
+<p>Move, Rotate und Scale wirken auch auf Vertices, Kanten und Flächen. <strong>Mesh › Duplicate</strong> (<kbd>⇧D</kbd>) kopiert die Auswahl im selben Mesh und beginnt, die Kopie zu bewegen; <strong>Mesh › Separate › Als Objekt duplizieren</strong> macht aus einer Kopie der Auswahl ein neues Objekt und lässt das Original unverändert. Die Menüs Mesh, Vertex, Edge und Face bieten mehr: Merge, Dissolve, Delete, Fill, Bridge Edge Loops, Subdivide, Separate und andere; <strong>Edge › Loop Shape › Circle</strong> legt ausgewählte Loops (oder den Rand ausgewählter Flächen) auf einen Kreis, <strong>Relax</strong> im selben Untermenü glättet sie, <strong>Space</strong> verteilt ihre Vertices gleichmäßig, und <strong>Flatten</strong> drückt die ausgewählten Vertices auf eine Ebene.</p>
+<p>Mit <strong>Proportional Editing</strong> nehmen Move, Rotate und Scale im Edit Mode auch die Vertices in der Nähe der Auswahl mit, umso weniger, je weiter sie entfernt sind, für weiche Formen (ein Hügel aus einem Vertex eines Rasters). Schalte es mit der Taste unter dem Pivot Point ein (oder <kbd>O</kbd>); halte die Taste gedrückt, um die Abfallkurve zu wählen, <strong>Connected Only</strong> (<kbd>⌥O</kbd>: Abstände entlang der Kanten, sodass ein nahes, nicht verbundenes Teil stehen bleibt) und <strong>Projected from View</strong> (Abstände auf dem Bildschirm). Wie weit es reicht, bestimmt <strong>Proportional Size</strong> in <a href="#undo">Adjust Last Operation</a> nach der Bewegung, zusammen mit der Abfallkurve und den beiden Optionen; was du dort einstellst, gilt für die nächste Bewegung. Während du damit bewegst, drehst oder skalierst, zeigt ein Kreis, wie weit es reicht; mit einer Tastatur vergrößern und verkleinern <kbd>Page Up</kbd> und <kbd>Page Down</kbd> ihn dabei, ebenso das Scrollen auf einem Trackpad oder mit einer Maus. Auch unter Mesh › Transform › Proportional Editing.</p>
+<figure class="guia-print"><img src="../../docs/img/04-edit-mode.jpg" alt="Edit Mode am Schornstein des Hauses: seine obere Fläche extrudiert, darüber der Griff des Werkzeugs Extrude und unten links das geöffnete Adjust Last Operation." width="1600" height="1200" loading="lazy"><figcaption>Die obere Fläche des Schornsteins, extrudiert mit dem Werkzeug Extrude. Adjust Last Operation unten links zeigt seine Werte.</figcaption></figure>
+<figure class="guia-print"><img src="../../docs/img/05-bevel.jpg" alt="Das aktive Werkzeug Bevel an einem Würfel: seine Kanten mit sechs Segmenten gerundet, die Optionen des Werkzeugs unter der Leiste und das geöffnete Adjust Last Operation." width="1600" height="1200" loading="lazy"><figcaption>Bevel an allen Kanten eines Würfels, sechs Segmente: die Optionen des Werkzeugs unter der Leiste und daneben Adjust Last Operation.</figcaption></figure>
+</section>
+
+<section id="modifiers">
+<h2>Modifikatoren</h2>
+<p>Ein Modifikator ändert, was du siehst, ohne das Mesh zu ändern, bis du ihn anwendest: Du kannst ihn jederzeit ändern oder ausschalten. Öffne das Panel <strong>Modifiers</strong> (der Schraubenschlüssel in der Ansichtsleiste) und tippe auf <strong>Add Modifier</strong>: Array, Mirror, Solidify, Bevel, Subdivision, Boolean und Smooth by Angle. Auch das Menü „Objekt“ enthält es, unter <strong>Objekt › Modifiers › Add Modifier</strong>.</p>
+<p>Jeder Modifikator ist eine Karte mit seinen Optionen. Die beiden Augen zeigen ihn im Edit Mode und in der Ansicht; die Taste <strong>⋯</strong> bietet Apply, Move Up, Move Down, Pin to Last und Delete. Die Karten wirken von oben nach unten. Die Karte des Bevel hat dieselben Miters wie das Werkzeug, unter Geometry.</p>
+<figure class="guia-print"><img src="../../docs/img/06-modifiers.jpg" alt="Das Panel „Modifiers“ der Dachziegel des Hauses: zwei Array-Modifikatoren und ein Mirror, dessen Optionen geöffnet sind." width="1600" height="1200" loading="lazy"><figcaption>Zwei Arrays und ein Mirror wiederholen die Ziegel über das Dach.</figcaption></figure>
+</section>
+
+<section id="materials">
+<h2>Materialien</h2>
+<p>Das Panel <strong>Material</strong> (die Palette in der Ansichtsleiste, unter „Modifiers“) gibt dem aktiven Objekt ein Material: ein Principled BSDF mit Base Color, Metallic, Roughness, IOR, Alpha, Thin Wall und den Gruppen Specular, Transmission (Glas, das Licht durchlässt), Coat, Sheen (der weiche Rand eines Stoffs) und Emission. Tippe auf den Titel einer Gruppe, um sie aus- oder einzuklappen; ein blauer Punkt an einer eingeklappten Gruppe zeigt, dass darin etwas geändert ist. Tippe auf <strong>New</strong>, um eines zu erstellen, oder wähle im Menü ein Material des Projekts: Objekte, die sich ein Material teilen, ändern sich gemeinsam. Die Farben öffnen die Farbauswahl der App. In Solid, mit Object Color auf Material, zeigt jedes Objekt die Base Color seines Materials. Ein Objekt kann mehrere Materialien haben, eines für jeden Teil: Das <strong>+</strong> unter der Slot-Liste fügt einen Slot hinzu (New oder das Menü füllen den gewählten), und im Edit Mode gibt <strong>Assign</strong> den ausgewählten Flächen das Material des gewählten Slots, während <strong>Select</strong> und <strong>Deselect</strong> seine Flächen aus- und abwählen. Um mit einem fertigen Material zu beginnen, tippe auf <strong>Vorgaben</strong> und wähle eines (Gold, Silber, Kupfer, Plastik, Autolack, Keramik, Samt, Baumwolle, Glas, Milchglas, Wasser und mehr; auch unter Objekt › Materialvorgaben): Es wird ein neues Material des Projekts mit dem Namen der Vorgabe, im gewählten Slot, und du kannst es wie jedes andere ändern. „USD exportieren“ nimmt die Materialien mit.</p>
+<p>Für einen Cartoon-Look tippe im Panel auf <strong>Principled BSDF</strong> und wähle <strong>Toon BSDF</strong>: In der Render-Vorschau malt dann jedes Licht das Objekt in zwei flachen Tönen, mit einem hart begrenzten Schatten. <strong>Size</strong> bestimmt, wie weit der helle Ton reicht, <strong>Smooth</strong> macht den Übergang zwischen den Tönen weicher, <strong>Schattenton</strong> färbt den Ton des Schattens, und die Gruppe Specular fügt ein gezeichnetes Glanzlicht hinzu, wenn ihre Size über 0 liegt. Die Gruppe <strong>Kontur</strong> zeichnet eine Tuschelinie um das Objekt, wenn ihre <strong>Thickness</strong> über 0 liegt, nah und fern gleich breit; <strong>Color</strong> ist die Farbe der Linie. Die Linie folgt auch dem Rand einer offenen Oberfläche, etwa einer Ebene, und den inneren Kanten, an denen die Form stärker knickt als der <strong>Crease Angle</strong>: Bei 30° zeigt ein Würfel alle Kanten und ein Zylinder nur die seiner Deckflächen; bei 180° bleibt nur die Linie um das Objekt.</p>
+<figure class="guia-print"><img src="../../docs/img/11-material.jpg" alt="Das Inselhaus in der Render-Vorschau mit ausgewählten Wänden und geöffnetem Panel „Material“: das Material Plaster, die Taste „Vorgaben“, Base Color, Metallic, Roughness, IOR, Alpha und Thin Wall und die eingeklappten Gruppen Specular, Transmission, Coat, Sheen, Emission und Settings." width="1600" height="1200" loading="lazy"><figcaption>Das Panel „Material“ für die Wände des Beispiels, in der Render-Vorschau.</figcaption></figure>
+</section>
+
+<section id="quad-remesh">
+<h2>BlocoQuad</h2>
+<p><strong>BlocoQuad</strong> ist ein Remesh in Quads: Es baut das Mesh des aktiven Objekts mit etwa gleich großen Quads neu auf und behält seine harten Kanten: gut für ein Mesh aus langen, dünnen Dreiecken (eine importierte Datei, ein Boolean-Schnitt), an dem du weitermodellieren möchtest. Öffne es mit der Taste in der Ansichtsleiste unter „Material“ oder mit <strong>Objekt › BlocoQuad</strong>, im Object Mode. Es arbeitet am Mesh selbst, vor den Modifikatoren, die unverändert bleiben.</p>
+<ul>
+<li><strong>Target Quad Count</strong> (5 000; von 10 bis 50 000): ungefähr wie viele Quads du möchtest. Teile, die dünner als ein Quad sind (ein Brett, ein Rahmen, eine Platte), erhalten kleinere Quads, damit ihre beiden Seiten getrennt bleiben, und das Panel weist darauf hin, wenn die Anzahl dadurch über das Ziel gestiegen ist.</li>
+<li><strong>Detect Hard Edges by Angle</strong> (ein, 30°): Kanten, an denen die Flächen in mehr als diesem Winkel aufeinandertreffen, bleiben Kanten der Quads. <strong>Use Sharp Edges</strong> macht dasselbe für die Kanten, die du als scharf markiert hast, und <strong>Use Material Borders</strong> für die Kanten zwischen zwei Materialien.</li>
+<li><strong>Symmetry</strong> (X, Y, Z; alle aus): Schalte bei einem symmetrischen Objekt die Achsen ein, zu denen es symmetrisch ist. Die Ebenen verlaufen durch den Ursprung des Objekts, entlang seiner eigenen Achsen. Nur die positive Seite wird neu aufgebaut (die negative, wenn auf der positiven nichts ist) und dann gespiegelt; das Ergebnis ist also exakt symmetrisch, an der Ebene verbunden, und die Anzahl gilt weiterhin für das ganze Objekt. Was auf der anderen Seite war, wird durch die Spiegelung ersetzt, und ein Objekt, das die Ebene nicht erreicht, erhält eine gespiegelte Kopie daneben.</li>
+<li><strong>Dünne Teile schützen</strong> (ein): Teile, die dünner als etwa ein Quad sind, erhalten kleinere Quads, wie oben beschrieben. Schalte es aus, um die Quads überall gleich groß und die Anzahl nahe am Ziel zu halten; dünne Teile können dann gefaltet sein.</li>
+</ul>
+<p>Tippe auf <strong>Remesh</strong>. Es dauert von einem Augenblick bis zu einigen Sekunden (mehr Quads dauern länger); das Panel zeigt, was gerade geschieht, und <strong>Abbrechen</strong> stoppt es. Du kannst die Ansicht währenddessen weiter bewegen. Das neue Mesh kommt in einem Schritt, den „Widerrufen“ zurücknimmt; das Objekt behält Namen, Position, Farbe, Modifikatoren und Materialien (jedes Quad behält das Material der Fläche darunter), und die Kanten, die du als scharf markiert hast, bleiben scharf. Danach sagt das Panel, wie viele Quads entstanden sind, und offen auch, wenn das Ergebnis nicht sauber ist: Flächen, die keine Quads sind, oder offene Löcher. Wenn du das Objekt während der Arbeit änderst (bearbeitest, widerrufst, löschst oder in den Edit Mode wechselst), wird das Ergebnis verworfen, und das Panel weist darauf hin; starte es dann erneut.</p>
+<p>Bekannte Grenzen dieser Version: Sehr kleine Details (ein Türgriff, ein dünner Laternenpfahl) können gefaltete Quads bekommen; ein Kegel oder ein anderes Teil, das von einem scharfen Rand spitz zuläuft, kann Löcher und gefaltete Quads bekommen; eine adaptive Größe gibt es noch nicht; und bei einem Mesh, das bereits ganz aus Quads besteht, beginnt es von vorn und behält deine Kanten-Loops nicht.</p>
+</section>
+
+<section id="shading">
+<h2>Shading und Overlays</h2>
+<p>Die Leiste oben rechts bestimmt mit ihren Symbolen, wie die Ansicht die Modelle zeichnet: <strong>Solid</strong>, <strong>Wireframe</strong>, <strong>MatCap</strong> oder <strong>Render-Vorschau</strong> (halte den Pencil oder den Zeiger über ein Symbol, um seinen Namen zu sehen). Die Render-Vorschau ist eine Vorschau des fertigen Bilds, schnell genug gezeichnet, um sich darin zu bewegen; das fertige Bild kommt von der Taste <strong>Render</strong> am Ende der Leiste (siehe unten). Die Render-Vorschau zeigt jedes Objekt mit seinem Material (Farbe, Metall, Rauheit, Glanz, Klarlack, Stoffschimmer und Emission; Glas ist durchsichtig und bricht erst im fertigen Bild, was dahinter liegt), beleuchtet wie im Panel „Beleuchtung“ festgelegt (beleuchtet nichts die Szene, ist sie schwarz: Wähle eine Lichtvorgabe oder ein HDRI oder füge ein Licht hinzu); jedes Licht wirft Schatten, umso weicher, je größer das Licht. Ein Material mit einem Alpha unter 1 macht das Objekt durchsichtig: Die anderen Objekte, das Raster und der Hintergrund scheinen hindurch, und sein Schatten ist heller; <strong>Backface Culling</strong> (unter Settings, im Panel „Material“) blendet die Rückseite der Flächen aus. Ist ein Licht aktiv, wird die Taste „Material“ der Ansichtsleiste zu <strong>Light</strong> und öffnet das Panel des Lichts: Typ, Farbe, Leistung, Radius und bei einem Spot Größe und Weichheit des Kegels; bei einem Area die Form (Square, Rectangle, Disk, Ellipse) und Größe; und <strong>Shadow</strong>, das seinen Schatten ein- und ausschaltet. Ein Area leuchtet nur zu einer Seite, und eine glatte oder metallische Oberfläche spiegelt seine Form. Die Taste <strong>⋯</strong> hinter den Shadings öffnet die Optionen des aktiven. In der Render-Vorschau öffnet sie das Panel <strong>Beleuchtung</strong> (auch unter Ansicht › Beleuchtung). Oben wählst du, wie Licht zur Farbe auf dem Bildschirm wird (View Transform: <strong>AgX</strong>, der Standard eines neuen Projekts, der die Lichter weicher macht und sehr kräftige Farben wie ein Film ins Weiß laufen lässt, oder <strong>Standard</strong>, bei dem alles, was heller als Weiß ist, abgeschnitten wird), und machst das ganze Bild heller oder dunkler (Exposure). Darunter bestimmt <strong>Beleuchtung</strong>, was die Modelle beleuchtet, immer eine Art auf einmal: <strong>Lichtvorgaben</strong>, eine komplette Beleuchtung aus drei Lichtern (Dreipunkt, Studio weich, Dramatisch oder Im Freien, um die Modelle herum und zu deiner Ansicht gedreht, das Hauptlicht links von dir) mit ihren Reglern direkt dort: Preset, Farben, Rotation (dreht sie um die Modelle), Distance, Height und Strength; <strong>HDRI</strong>, siehe unten; oder <strong>Eigene</strong>, die Lichter, die du hinzufügst. Ein neues Projekt beginnt mit „Dreipunkt“. Die Lichter der Vorgabe sind gewöhnliche Objekte in einem Ordner: Du kannst sie auswählen und bewegen, und jede Änderung im Panel setzt sie wieder an ihren Platz. Wenn du die Art änderst, werden die aktuellen Lichter und das HDRI entfernt (die App fragt vorher; „Widerrufen“ bringt alles zurück). Bei <strong>HDRI</strong> beleuchtet ein Bild eines ganzen Himmels (eine <code>.hdr</code>- oder <code>.exr</code>-Datei von dir) die Modelle und erscheint in ihren Spiegelungen und hinter ihnen. <strong>HDRI hinzufügen …</strong> wählt eine Datei; sie kommt in die HDRI-Bibliothek der App (bis zu 12, in jedem Projekt), und ein Tippen auf eine Zeile wechselt zu ihr. Rotation dreht es, Strength macht es heller oder dunkler, und Background bestimmt, wie viel davon hinter den Modellen zu sehen ist. Das HDRI beleuchtet die Szene allein, ohne Lichter, bis auf seine zwei Helfer: Unter <strong>Hilfslichter</strong> setzen die Schalter <strong>Aufhellung</strong> und <strong>Kantenlicht</strong> ein gewöhnliches Licht in einen Ordner, von der Sonne des HDRI aus um die Modelle platziert, oder entfernen es, und Rotation dreht sie mit. Seine Sonne (der Teil, der heller als der <strong>Threshold</strong> ist, unter <strong>Sun</strong>) leuchtet wie ein Sonnenlicht und wirft einen Schatten; <strong>Shadow</strong> schaltet den Schatten aus, <strong>Angle</strong> macht ihn weicher, und Threshold 0 lässt das Bild ohne Sonne. Ist nichts im Bild heller als der Threshold, weist das Panel darauf hin. Beleuchtet nichts die Szene, weist das Panel ebenfalls darauf hin. Diese Werte werden mit dem Projekt gesichert. Bei Solid wählt ⋯ die <strong>Object Color</strong>: Standard (alle Objekte im Grau der App, die Wahl nach der Installation), Object (jedes Objekt in seiner eigenen Farbe), Random (gibt jedem Objekt der Szene eine eigene zufällige Farbe, die bleibt, in einem Widerrufschritt; wähle es erneut für andere Farben, und auch jedes neue Objekt bekommt eine) oder Material (die Materialfarbe jedes Objekts; ohne Material das Grau des Standardmaterials). Bei Wireframe bietet ⋯ dieselbe Wahl für die Wires der nicht ausgewählten Objekte (Standard ist das hellgraue Wire; Material verwendet das erste Material des Objekts) und <strong>Bearbeitetes Wire betonen</strong>, das im Edit Mode das Wire des bearbeiteten Objekts in einer auffallenden Farbe zeichnet, die du in den <a href="#preferences">Einstellungen</a> wählst. Bei MatCap wählt ⋯ den Look (Clay, Porcelain, Chrome, Graphite oder Normals) und unter Color noch einmal dieselbe Wahl: Die Farbe tönt den Look (Standard lässt ihn, wie er ist, und Normals nimmt keine Farbe an). Jedes Shading behält seine eigene Wahl. Das Shading ändert nur, wie du das Modell siehst; es gehört nicht zum Modell, und die Objektfarben werden nicht exportiert.</p>
+<figure class="guia-print"><img src="../../docs/img/12-lighting.jpg" alt="Das Inselhaus in der Render-Vorschau mit geöffnetem Panel „Beleuchtung“: View Transform und Exposure unter Color Management und die Lichtvorgabe „Im Freien“ mit den Farben „Abendrot“, Rotation, Distance, Height und Strength." width="1600" height="1200" loading="lazy"><figcaption>Die Render-Vorschau und das Panel „Beleuchtung“, geöffnet mit der Taste ⋯.</figcaption></figure>
+<p>Die Taste <strong>Overlays</strong> in der Ecke öffnet ein Panel mit zwei Titeln. Unter <strong>Viewport</strong> der Hintergrund des Projekts: <strong>Theme</strong> (das Grau der App) oder <strong>Custom</strong>, mit einer Farbe aus der Farbauswahl; die Farbe wird mit dem Projekt gesichert und erscheint auch beim Rendern. Darunter die <strong>Focal Length</strong> der Ansicht in Millimetern: 50 mm in einem neuen Projekt, weniger für eine weitere Ansicht, mehr für eine engere; schnelles Doppeltippen auf das Feld stellt 50 wieder her. Sie wird mit dem Projekt gesichert und gehört nicht zum Widerrufen. Unter <strong>Viewport Overlays</strong> die Schalter für das, was die Ansicht über den Modellen zeichnet: das Bodenraster, den 3D-Cursor, die Ursprünge, die Lichter, die Statistik, den Speicher (der App und der GPU, zweimal pro Sekunde aktualisiert), die Maße, das Wireframe, die Flächenausrichtung und das Navigations-Gizmo.</p>
+<figure class="guia-print"><img src="../../docs/img/10-overlays.jpg" alt="Das geöffnete Panel „Overlays“. Unter Viewport: Background, Color und Focal Length. Unter Viewport Overlays: Grid, Cursor, Origins, Lights und Gizmo in Guides, Wireframe und Front/Back in Geometry, Statistics, Speicher und Measure in Info." width="1600" height="1103" loading="lazy"><figcaption>Das Panel „Overlays“; die blauen Tasten sind eingeschaltet.</figcaption></figure>
+<figure class="guia-print"><img src="../../docs/img/07-matcap.jpg" alt="Das Beispiel „Inselhaus“ im Shading MatCap." width="1600" height="1200" loading="lazy"><figcaption>Das Beispiel „Inselhaus“ in MatCap.</figcaption></figure>
+</section>
+
+<section id="undo">
+<h2>Widerrufen und Adjust Last Operation</h2>
+<p><strong>Tippe mit zwei Fingern</strong>, um zu widerrufen, und <strong>mit drei</strong>, um zu wiederholen. Das Menü „Bearbeiten“ enthält „Widerrufen“ und „Wiederholen“ mit dem Namen des Schritts, und auf einer Tastatur gibt es <kbd>⌘Z</kbd> und <kbd>⇧⌘Z</kbd>. Jedes Mal zeigt ein Hinweis oben auf dem Bildschirm, was widerrufen oder wiederholt wurde.</p>
+<p>Nach einer Operation erscheint ihr Name unten links: Das ist <strong>Adjust Last Operation</strong> (in den Bildern zum <a href="#edit-mode">Edit Mode</a>). Tippe auf den Namen, um die Optionen zu sehen; jede Änderung führt die Operation mit dem neuen Wert erneut aus. Es bleibt geöffnet oder geschlossen, so wie du es verlässt.</p>
+<p>Um eine Zahl einzugeben, tippe auf das Feld: Der Ziffernblock der App öffnet sich daneben. <strong>OK</strong> übernimmt die Zahl; ein Tippen außerhalb schließt den Ziffernblock, ohne etwas zu ändern. <strong>Doppeltippen</strong> auf ein Feld stellt seinen Standardwert wieder her (Location 0, Scale 1, Size 2 m bei einem neuen Würfel), als ein Widerrufschritt; ein Feld, das der Form folgt, wie Dimensions, hat keinen Standardwert, und das zweite Tippen schließt nur den Ziffernblock.</p>
+</section>
+
+<section id="quick-menu">
+<h2>Schnellmenü, Kontextmenü und Tastenrad</h2>
+<p>Das <strong>Schnellmenü</strong> (im Bild unter <a href="#the-screen">Der Bildschirm</a>) hält die Befehle bereit, die du am häufigsten verwendest, eine Liste für den Object Mode und eine für den Edit Mode. Blende es mit Ansicht › Schnellmenü, der Taste <kbd>Q</kbd> oder dem Segment „Menü“ des Tastenrads ein oder aus. Es schließt sich nach einem Befehl oder wenn du die Ansicht berührst. Ziehe an seinem Titel, um es zu bewegen; mit dem Stift bearbeitest du die Liste: Tippe auf Befehle aus den Menüs, um sie hinzuzufügen, ziehe, um sie neu anzuordnen, und „Zurücksetzen“ stellt die ursprüngliche Liste wieder her.</p>
+<p>Das <strong>Kontextmenü</strong> ist kurz und immer gleich: Halte einen Finger oder den Pencil eine halbe Sekunde still auf der Ansicht (oder klicke mit der Sekundärtaste eines Trackpads oder einer Maus), und es öffnet sich genau dort. Im Object Mode enthält es Shade Smooth, Shade Flat, Shade Auto Smooth, Duplicate Objects, Rename, Join, Hide Selected und Delete; im Edit Mode Shade Smooth, Shade Flat, Mark Sharp, Clear Sharp, Merge, Dissolve Selection, Bridge Edge Loops, Loop Shape, Neue Liste aus Auswahl, Als Objekt duplizieren, Hide und Delete. Es wirkt auf das, was bereits ausgewählt ist, und ändert die Auswahl nicht; Zeilen, die nichts zu bearbeiten haben, sind abgeblendet. Tippe außerhalb, um es zu schließen. Ist „Apple Pencil verwenden“ eingeschaltet, öffnet es nur der Pencil.</p>
+<p>Das <strong>Tastenrad</strong> unten links ist Shift, Ctrl und Alt für die Bedienung per Touch: Halte ein Segment mit einem Finger, während die andere Hand arbeitet, so wie du die Taste halten würdest. Das Segment „Menü“ blendet das Schnellmenü ein oder aus. Ziehe die Mitte des Rads, um es zu bewegen, und blende es mit Ansicht › Tastenrad aus.</p>
+</section>
+
+<section id="finding-a-command">
+<h2>Einen Befehl finden</h2>
+<p>Du weißt nicht, welcher Befehl das tut, was du möchtest? Öffne <strong>Hilfe › Suchen …</strong> (auch <kbd>F3</kbd>), schreibe in deinen eigenen Worten, was du tun möchtest („ein rundes Loch machen“), und tippe auf <strong>Suchen</strong>. Die App listet bis zu acht Befehle aus den Menüs des aktuellen Modus auf, mit ihrem Ort und ihrer Taste; tippe auf einen, um ihn auszuführen. Ist Apple Intelligence eingeschaltet, liest das eigene Modell dieses iPad zuerst die Anfrage und liefert englische Wörter für die Suche; ohne Apple Intelligence werden die Menüs nach den Wörtern durchsucht, die du geschrieben hast, und der Dialog sagt, welcher Fall zutrifft. Die Suche läuft auf diesem iPad: Nichts verlässt es.</p>
+</section>
+
+<section id="files">
+<h2>Dateien</h2>
+<p>Deine Projekte werden von selbst gesichert. Sie sind Dateien in der App „Dateien“, unter „Auf meinem iPad“ › Bloco3d; eine <code>.bloco3d</code>-Datei, die du dort öffnest, wird in der App geöffnet.</p>
+<ul>
+<li><strong>Ablage › OBJ importieren …</strong> und <strong>USD importieren …</strong> fügen die Objekte einer Datei deiner Szene hinzu. Eine USD-Datei bringt auch ihre Materialien mit, jede Fläche mit ihrem eigenen (Texturen werden nicht importiert), und ihre Lichter der Typen Point, Sun, Spot und Area (nur mit der Beleuchtung „Eigene“, bis zu den 3 der Szene; der Hinweis sagt, wie viele ausgelassen wurden). Die Normalen einer Datei (USD oder OBJ mit <code>vn</code>) bestimmen die Schattierung: jede Fläche glatt, und die Kanten, an denen sich die Normalen der Datei teilen, als scharf markiert; ein USD ohne Normalen wird glatt importiert. Instanzen in einer USD-Datei kommen als Kopien an, jede an ihrem Platz, und eine Datei in Zentimetern kommt in ihrer Größe an.</li>
+<li><strong>Ablage › OBJ exportieren …</strong> und <strong>USD exportieren …</strong> sichern die ganze Szene; <strong>Auswahl als OBJ exportieren …</strong> und <strong>Auswahl als USD exportieren …</strong> nur die ausgewählten Objekte. USD wird als <code>.usdz</code> gesichert, mit den Materialien und den Lichtern; OBJ enthält beides nicht. Ein Toon BSDF kommt beim Import in Bloco3d als Toon zurück und erscheint in anderen Programmen als mattes Material.</li>
+<li><strong>Ablage › Render Image…</strong> oder die Taste <strong>Render</strong> am Ende der Shading-Leiste erzeugt ein PNG-Bild der Ansicht, wie die Render-Vorschau sie zeigt, ohne das Raster und die Auswahl, mit glatten Kanten und Schatten; eine Subdivision wird dort nach ihrer Stufe <strong>Render</strong> unterteilt (2 beim Hinzufügen), nicht nach Levels Viewport. Wähle die Größe in Pixeln (beim Öffnen die der Ansicht), die Anzahl der Samples (<strong>Samples</strong>: mehr Samples ergeben ein glatteres Bild, das länger dauert) und ob der Hintergrund transparent ist (<strong>Transparent</strong>); mit einem HDRI dunkelt <strong>Ambient Occlusion</strong> ab, wo die Objekte einander den Himmel verdecken. <strong>Stilisierte Okklusion</strong> (aus, bis du sie einschaltest) dunkelt die Ecken ab und die Stellen, an denen ein Objekt ein anderes berührt, unabhängig von der Beleuchtung; ihre <strong>Stärke</strong>, von 0 bis 1, bestimmt, wie sehr. Mit <strong>Ray Tracing</strong> (ein, auf einem Gerät, das es unterstützt) prallt Licht einmal von den Objekten ab: Eine rote Wand rötet den Boden daneben, ein Metall spiegelt die Objekte um sich herum, ein Glas bricht, was dahinter liegt (eine Glaskugel zeigt es auf dem Kopf stehend), und ein Objekt mit Emission beleuchtet die Szene wie ein Licht; mehr Samples nehmen das Rauschen aus diesem Abprall. Tippe auf <strong>Rendern</strong>. Das fertige Bild erscheint auf dem Bildschirm: Ziehe zwei Finger auf, um zu vergrößern, ziehe, um es zu bewegen, und doppeltippe, um zwischen dem ganzen Bild und 100% seiner Pixel zu wechseln (auch ein Tippen auf die Prozentzahl über dem Bild zeigt es ganz). <strong>Sichern …</strong> sichert das PNG, und <strong>Teilen …</strong> sendet es oder fügt es zu „Fotos“ hinzu. Um gesicherte Renderings nebeneinander zu sehen, verwende „Vergleichen“ in der Modusauswahl (<a href="#compare">Bilder vergleichen</a>). <strong>Abbrechen</strong> stoppt das Rendern mittendrin. Nach dem Schließen ist die Ansicht so, wie du sie verlassen hast.</li>
+<li>In deinen Projekten teilt die Taste <strong>⋯</strong> eines Projekts die <code>.bloco3d</code>-Datei oder exportiert es als OBJ.</li>
+</ul>
+</section>
+
+<section id="compare">
+<h2>Bilder vergleichen</h2>
+<p><strong>Vergleichen</strong> öffnet einen Bildschirm, um Renderings nebeneinander zu sehen. Es liegt in der Modusauswahl neben Object und Edit und ist anfangs ausgeschaltet: Tippe auf das <strong>⋯</strong> am Ende der Modusauswahl (oder auf Ansicht › Modusauswahl) und schalte <strong>Vergleichen</strong> ein. Die Taste bleibt in jedem Projekt dort.</p>
+<p>Tippe darauf und dann auf <strong>Ordner wählen …</strong>: Die App zeigt die PNG-, JPEG-, HEIC- und TIFF-Bilder direkt im Ordner, nach Name, und öffnet beim nächsten Mal denselben Ordner. Dein Projekt bleibt, wie es war.</p>
+<ul>
+<li><strong>Bis zu 8 Bilder gleichzeitig.</strong> Der Streifen unten zeigt die Bilder des Ordners (bis zu 200); ein Tippen auf eine Miniatur nimmt ein Bild in den Vergleich auf oder entfernt es.</li>
+<li><strong>Gemeinsam zoomen und bewegen.</strong> Auf- oder Zuziehen und Ziehen auf einem beliebigen Bild bewegt alle, im selben Bereich. Doppeltippen wechselt zu 100% der Pixel an dieser Stelle, und erneutes Doppeltippen kehrt zum ganzen Bild zurück. Auf einem Trackpad oder mit einer Maus zoomt Scrollen.</li>
+<li><strong>Schieber.</strong> Bei zwei Bildern legt <strong>Schieber</strong> eines über das andere, mit einer Linie, die du ziehst; <strong>Nebeneinander</strong> kehrt zurück.</li>
+</ul>
+<p>Ein Bild mit mehr als 4096 Pixeln an einer Seite wird auf dem Bildschirm auf diese Größe verkleinert. Die Datei ändert sich nicht.</p>
+</section>
+
+<section id="gestures-and-keys">
+<h2>Gesten und Tasten</h2>
+<p>Auch die App enthält diese Listen: <strong>Hilfe › Gesten</strong> mit denselben Abschnitten und <strong>Hilfe › Tastaturkurzbefehle</strong> mit allen Tasten. Shift, Ctrl und Alt sind die Tasten der Tastatur oder die Segmente des Tastenrads (Ansicht › Tastenrad). Ist <strong>Apple Pencil verwenden</strong> eingeschaltet, arbeitet der Pencil in der Ansicht und der Finger navigiert nur.</p>
+<table class="guia-tabela">
+<caption>Navigation</caption>
+<thead><tr><th scope="col">Geste</th><th scope="col">Funktion</th></tr></thead>
+<tbody>
+<tr><td>Mit einem Finger oder dem Pencil ziehen</td><td>Dreht die Ansicht</td></tr>
+<tr><td>Mit zwei Fingern ziehen</td><td>Verschiebt die Ansicht</td></tr>
+<tr><td>Zwei Finger auf- oder zuziehen</td><td>Zoom</td></tr>
+<tr><td>Zwei Finger drehen</td><td>Rollt die Ansicht (mit Drehmethode auf Trackball)</td></tr>
+<tr><td>Shift + ziehen</td><td>Springt zur nächsten Achsenansicht, orthografisch</td></tr>
+<tr><td>Alt + ziehen</td><td>Verschiebt die Ansicht mit einem Finger oder dem Pencil</td></tr>
+<tr><td>Auf dem Navigations-Gizmo ziehen</td><td>Dreht die Ansicht</td></tr>
+<tr><td>Auf eine Achse des Navigations-Gizmos tippen</td><td>Ansicht von dieser Achse; erneut: von der Gegenseite</td></tr>
+<tr><td>Auf die Projektionstaste tippen</td><td>Wechselt zwischen Perspective und Orthographic</td></tr>
+<tr><td>Projektionstaste gedrückt halten</td><td>Perspective, Orthographic oder Isometrisch</td></tr>
+<tr><td>Zwei Finger bei aktivem Werkzeug</td><td>Verschiebt und zoomt die Ansicht, ohne das Werkzeug zu verlassen</td></tr>
+</tbody>
+</table>
+<table class="guia-tabela">
+<caption>Widerrufen und Kontextmenü</caption>
+<thead><tr><th scope="col">Geste</th><th scope="col">Funktion</th></tr></thead>
+<tbody>
+<tr><td>Mit zwei Fingern tippen</td><td>Widerrufen</td></tr>
+<tr><td>Mit drei Fingern tippen</td><td>Wiederholen</td></tr>
+<tr><td>Mit zwei oder drei Fingern tippen, während du mit Move, Rotate, Scale oder einem anderen Werkzeug ziehst</td><td>Bricht ab</td></tr>
+<tr><td>Während eines Knife-Schnitts mit zwei Fingern tippen</td><td>Nimmt den letzten Punkt zurück</td></tr>
+<tr><td>Ansicht gedrückt halten</td><td>Das Kontextmenü</td></tr>
+</tbody>
+</table>
+<table class="guia-tabela">
+<caption>Auswahl</caption>
+<thead><tr><th scope="col">Geste</th><th scope="col">Funktion</th></tr></thead>
+<tbody>
+<tr><td>Tippen</td><td>Wählt aus; auf leerer Fläche: hebt die Auswahl auf</td></tr>
+<tr><td>Shift + tippen</td><td>Fügt der Auswahl hinzu oder entfernt daraus</td></tr>
+<tr><td>Ctrl + ziehen</td><td>Wählt mit Rahmen oder Lasso aus (nicht mit Knife)</td></tr>
+<tr><td>Ctrl + Shift + ziehen</td><td>Kehrt um, was Rahmen oder Lasso erfassen</td></tr>
+<tr><td>Doppeltippen oder Alt + tippen auf eine Kante</td><td>Wählt ihren Loop aus (Edit Mode)</td></tr>
+<tr><td>Shift + doppeltippen oder Shift + Alt + tippen auf eine Kante</td><td>Fügt ihren Loop zur Auswahl hinzu (Edit Mode)</td></tr>
+<tr><td>Vertex, Edge oder Face gedrückt halten</td><td>Schaltet diesen Auswahlmodus zusätzlich ein oder wieder aus (Edit Mode)</td></tr>
+</tbody>
+</table>
+<table class="guia-tabela">
+<caption>Move, Rotate und Scale</caption>
+<thead><tr><th scope="col">Geste</th><th scope="col">Funktion</th></tr></thead>
+<tbody>
+<tr><td>Einen Griff des Gizmos ziehen</td><td>Transformiert die Auswahl; Loslassen bestätigt</td></tr>
+<tr><td>Alt + einen Griff ziehen</td><td>Dupliziert und transformiert die Kopie</td></tr>
+<tr><td>Shift beim Ziehen gehalten</td><td>Präzision: ein Zehntel der Bewegung</td></tr>
+<tr><td>Ctrl beim Ziehen gehalten</td><td>Kehrt den Snap um</td></tr>
+<tr><td>Irgendwo ziehen, wenn das Werkzeug über ein Menü geöffnet wurde</td><td>Transformiert die Auswahl; ✓ bestätigt, ✕ bricht ab</td></tr>
+</tbody>
+</table>
+<table class="guia-tabela">
+<caption>Werkzeuge</caption>
+<thead><tr><th scope="col">Geste</th><th scope="col">Funktion</th></tr></thead>
+<tbody>
+<tr><td>Extrude, Inset, Bevel und Slides: die Scheibe des Indikators ziehen</td><td>Wendet das Werkzeug an; Loslassen bestätigt</td></tr>
+<tr><td>Loop Cut: auf eine Kante tippen</td><td>Schneidet durch die Mitte</td></tr>
+<tr><td>Loop Cut: auf einer Kante ziehen</td><td>Schneidet und verschiebt den Loop; Loslassen bestätigt</td></tr>
+<tr><td>Knife: tippen</td><td>Setzt einen Punkt des Schnitts; ✓ schneidet</td></tr>
+<tr><td>Knife: mit dem Pencil ziehen</td><td>Zielt; der Punkt wird dort gesetzt, wo der Pencil abhebt</td></tr>
+<tr><td>Ebenenschnitt: einen Griff oder die Linie dazwischen ziehen</td><td>Platziert den Schnitt; ✓ schneidet</td></tr>
+<tr><td>Punkt: auf eine Kante tippen</td><td>Setzt dort einen Vertex</td></tr>
+<tr><td>Punkt: auf einer Kante ziehen</td><td>Setzt einen Vertex und verschiebt ihn entlang der Kante</td></tr>
+<tr><td>Punkt: auf einen Vertex tippen, dann auf einen anderen Vertex oder eine Kante</td><td>Schneidet eine Linie dazwischen</td></tr>
+<tr><td>Shift gehalten bei Knife, Ebenenschnitt oder Punkt</td><td>Die Linie in Schritten von 15°</td></tr>
+<tr><td>Cursor: tippen oder ziehen</td><td>Setzt den 3D-Cursor dorthin</td></tr>
+<tr><td>Cursor: einen Pfeil oder ein Quadrat ziehen</td><td>Bewegt den 3D-Cursor entlang dieser Achse oder Ebene</td></tr>
+</tbody>
+</table>
+<table class="guia-tabela">
+<caption>Tastenrad</caption>
+<thead><tr><th scope="col">Geste</th><th scope="col">Funktion</th></tr></thead>
+<tbody>
+<tr><td>Ein Segment halten</td><td>Hält diese Taste: Shift, Ctrl oder Alt</td></tr>
+<tr><td>Von einem Segment zum anderen gleiten</td><td>Hält beide</td></tr>
+<tr><td>Auf „Menü“ tippen</td><td>Blendet das Schnellmenü ein oder aus</td></tr>
+<tr><td>Die Mitte ziehen</td><td>Bewegt das Rad</td></tr>
+</tbody>
+</table>
+<table class="guia-tabela">
+<caption>Outliner</caption>
+<thead><tr><th scope="col">Geste</th><th scope="col">Funktion</th></tr></thead>
+<tbody>
+<tr><td>Auf einen Namen tippen</td><td>Wählt nur ihn aus</td></tr>
+<tr><td>Auf einem Namen nach rechts streichen</td><td>Fügt ihn der Auswahl hinzu oder entfernt ihn</td></tr>
+<tr><td>Auf einen Namen doppeltippen</td><td>Benennt ihn um</td></tr>
+<tr><td>Einen Namen gedrückt halten</td><td>Sein Menü</td></tr>
+<tr><td>Einen Namen gedrückt halten, dann ziehen</td><td>Bewegt ihn in einen Ordner, auf sein übergeordnetes Objekt oder an eine andere Stelle der Liste (Object Mode)</td></tr>
+<tr><td>Auf das Auge tippen</td><td>Blendet aus oder ein</td></tr>
+<tr><td>Das Auge gedrückt halten</td><td>Isoliert; erneut: zurück</td></tr>
+</tbody>
+</table>
+<table class="guia-tabela">
+<caption>Felder und Panels</caption>
+<thead><tr><th scope="col">Geste</th><th scope="col">Funktion</th></tr></thead>
+<tbody>
+<tr><td>Auf einer Zahl seitwärts ziehen</td><td>Ändert den Wert</td></tr>
+<tr><td>Auf eine Zahl tippen</td><td>Öffnet den Ziffernblock der App</td></tr>
+<tr><td>Auf eine Zahl doppeltippen</td><td>Stellt den Standardwert wieder her</td></tr>
+<tr><td>Taste mit Dreieck gedrückt halten</td><td>Ihre Optionen</td></tr>
+<tr><td>Auf das aktive Werkzeug tippen</td><td>Ebenfalls seine Optionen, wenn es das Dreieck hat</td></tr>
+<tr><td>Titel des Schnellmenüs oder der Farbauswahl ziehen</td><td>Bewegt das Element</td></tr>
+<tr><td>Bei aktiver Pipette der Farbauswahl tippen oder ziehen</td><td>Nimmt die Farbe dort auf, wo du loslässt</td></tr>
+</tbody>
+</table>
+<table class="guia-tabela">
+<caption>Bilder (Render Image und Vergleichen)</caption>
+<thead><tr><th scope="col">Geste</th><th scope="col">Funktion</th></tr></thead>
+<tbody>
+<tr><td>Zwei Finger auf- oder zuziehen</td><td>Zoom</td></tr>
+<tr><td>Ziehen</td><td>Bewegt das Bild</td></tr>
+<tr><td>Doppeltippen</td><td>100% der Pixel; erneut: das ganze Bild</td></tr>
+</tbody>
+</table>
+<table class="guia-tabela">
+<caption>Trackpad und Maus</caption>
+<thead><tr><th scope="col">Geste</th><th scope="col">Funktion</th></tr></thead>
+<tbody>
+<tr><td>Mit zwei Fingern scrollen</td><td>Dreht die Ansicht</td></tr>
+<tr><td>Zwei Finger auf- oder zuziehen</td><td>Zoom</td></tr>
+<tr><td>Mausrad</td><td>Zoom am Zeiger</td></tr>
+<tr><td>Sekundärklick</td><td>Das Kontextmenü; während einer Transformation: Abbruch</td></tr>
+<tr><td>Shift + Sekundärklick</td><td>Setzt den 3D-Cursor unter den Zeiger</td></tr>
+</tbody>
+</table>
+<table class="guia-tabela">
+<caption>Tastatur</caption>
+<thead><tr><th scope="col">Taste</th><th scope="col">Funktion</th></tr></thead>
+<tbody>
+<tr><td><kbd>Tab</kbd></td><td>Object Mode / Edit Mode</td></tr>
+<tr><td><kbd>G</kbd> <kbd>R</kbd> <kbd>S</kbd></td><td>Move, Rotate, Scale (dann <kbd>X</kbd>, <kbd>Y</kbd> oder <kbd>Z</kbd> für eine Achse, eine Zahl, <kbd>Return</kbd> zum Bestätigen, <kbd>Esc</kbd> zum Abbrechen)</td></tr>
+<tr><td><kbd>Esc</kbd></td><td>Schließt das geöffnete Menü</td></tr>
+<tr><td><kbd>A</kbd> / <kbd>⌥A</kbd></td><td>Alles auswählen / Auswahl aufheben</td></tr>
+<tr><td><kbd>⇧A</kbd></td><td>Hinzufügen (Object Mode)</td></tr>
+<tr><td><kbd>⇧D</kbd></td><td>Duplicate Objects (im Edit Mode: Duplicate)</td></tr>
+<tr><td><kbd>X</kbd></td><td>Delete</td></tr>
+<tr><td><kbd>1</kbd> <kbd>2</kbd> <kbd>3</kbd></td><td>Auswahl von Vertices, Kanten, Flächen (Edit Mode)</td></tr>
+<tr><td><kbd>E</kbd> <kbd>I</kbd> <kbd>⌃B</kbd></td><td>Extrude, Inset, Bevel (Edit Mode)</td></tr>
+<tr><td><kbd>⌃R</kbd> <kbd>K</kbd></td><td>Loop Cut, Knife (Edit Mode)</td></tr>
+<tr><td><kbd>O</kbd> <kbd>⌥O</kbd></td><td>Proportional Editing, Connected Only (Edit Mode)</td></tr>
+<tr><td><kbd>Page Up</kbd> <kbd>Page Down</kbd></td><td>Proportional Size, beim Bewegen mit Proportional Editing</td></tr>
+<tr><td><kbd>N</kbd> <kbd>Q</kbd></td><td>Panel „Item“, Schnellmenü</td></tr>
+<tr><td><kbd>Home</kbd> <kbd>.</kbd></td><td>Frame All, Frame Selected</td></tr>
+<tr><td><kbd>F3</kbd></td><td>Suchen</td></tr>
+<tr><td><kbd>⌘Z</kbd> <kbd>⇧⌘Z</kbd></td><td>Widerrufen, Wiederholen</td></tr>
+</tbody>
+</table>
+<p>Das sind die meistgenutzten Tasten. Hilfe › Tastaturkurzbefehle listet alle auf, und die Menüs zeigen die Taste jedes Befehls neben seinem Namen.</p>
+</section>
+
+<section id="preferences">
+<h2>Einstellungen und Sprache</h2>
+<p>Ablage › Einstellungen … öffnet ein Fenster in der Mitte des Bildschirms, mit den Seiten links. Eine Änderung gilt sofort; tippe außerhalb des Fensters (oder drücke Esc), um es zu schließen.</p>
+<ul>
+<li><strong>Allgemein › Sprache:</strong> System oder eine der sieben Sprachen, jede mit ihrem eigenen Namen: English, Deutsch, Español, Français, 日本語, Português (Brasil) und 简体中文. Namen wie Edit Mode, Extrude und Bevel bleiben in allen Sprachen englisch. Die App wechselt sofort. Darunter steht die Version der App.</li>
+<li><strong>Eingabe › Apple Pencil verwenden:</strong> Der Pencil arbeitet, und ein Finger bewegt nur die Ansicht (<a href="#moving-around">Die Ansicht bewegen</a>).</li>
+<li><strong>Eingabe › Ziffernblock emulieren:</strong> Die Ziffern der oberen Reihe funktionieren wie ein Ziffernblock.</li>
+<li><strong>Eingabe › Doppeltippen setzt Wert zurück:</strong> Doppeltippen auf ein Zahlenfeld stellt seinen Standardwert wieder her. Standardmäßig eingeschaltet; ausgeschaltet schließt das zweite Tippen nur den Ziffernblock.</li>
+<li><strong>Viewport › Bearbeitetes Wire:</strong> die Farbe des Wire des bearbeiteten Objekts in Wireframe, wenn <strong>Bearbeitetes Wire betonen</strong> eingeschaltet ist (<a href="#shading">Shading und Overlays</a>); „Auf Standard setzen“ stellt das Violett der App wieder her.</li>
+<li><strong>Navigation › Drehmethode:</strong> Turntable hält den Horizont waagerecht; Trackball dreht frei, und das Drehen zweier Finger rollt die Ansicht.</li>
+<li><strong>Navigation › Drehen um:</strong> das Objekt, das du berührst, oder genau der Punkt, den du berührst.</li>
+</ul>
+</section>
+<p class="pub-data">Diese Anleitung beschreibt Bloco3d 1.59.0.</p>
+</div>
+</div>
+</main>
+<footer class="pub-rodape"><p>© 2026 Douglas Oliveira. Bloco3d wird von einem unabhängigen Entwickler gemacht. <a href="../../de/support/index.html">Support</a> · <a href="../../privacy/index.html" hreflang="en">Datenschutz (EN)</a> · <a href="../../licenses/index.html" hreflang="en">Lizenzen (EN)</a></p></footer>
+</div>
+</body>
+</html>

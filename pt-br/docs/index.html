@@ -6,8 +6,14 @@
 <title>Guia do Bloco3d</title>
 <meta name="description" content="Um guia curto do Bloco3d, modelagem 3D no iPad: projetos, a tela, mover a vista, Object Mode, Edit Mode, modificadores, arquivos, gestos e teclas.">
 <link rel="canonical" href="https://douglasoliveira10.github.io/bloco3d-site/pt-br/docs/">
-<link rel="alternate" hreflang="pt-BR" href="https://douglasoliveira10.github.io/bloco3d-site/pt-br/docs/">
 <link rel="alternate" hreflang="en" href="https://douglasoliveira10.github.io/bloco3d-site/docs/">
+<link rel="alternate" hreflang="pt-BR" href="https://douglasoliveira10.github.io/bloco3d-site/pt-br/docs/">
+<link rel="alternate" hreflang="es" href="https://douglasoliveira10.github.io/bloco3d-site/es/docs/">
+<link rel="alternate" hreflang="zh-Hans" href="https://douglasoliveira10.github.io/bloco3d-site/zh-hans/docs/">
+<link rel="alternate" hreflang="ja" href="https://douglasoliveira10.github.io/bloco3d-site/ja/docs/">
+<link rel="alternate" hreflang="de" href="https://douglasoliveira10.github.io/bloco3d-site/de/docs/">
+<link rel="alternate" hreflang="fr" href="https://douglasoliveira10.github.io/bloco3d-site/fr/docs/">
+<link rel="alternate" hreflang="x-default" href="https://douglasoliveira10.github.io/bloco3d-site/docs/">
 <link rel="icon" href="../../assets/icon-64.png">
 <link rel="apple-touch-icon" href="../../assets/icon-180.png">
 <link rel="stylesheet" href="../../assets/site.css">
@@ -17,8 +23,8 @@
 <div class="pub pub-largo">
 <header class="pub-topo">
   <a class="pub-marca" href="../../pt-br/index.html"><picture><source media="(prefers-color-scheme: dark)" srcset="../../assets/icon-dark-128.png"><img src="../../assets/icon-128.png" alt="" width="36" height="36"></picture>Bloco3d</a>
-  <nav aria-label="Bloco3d"><ul class="pub-nav"><li><a href="../../pt-br/docs/index.html" aria-current="page">Documentação</a></li><li><a href="../../pt-br/suporte/index.html">Suporte</a></li><li><a href="../../pt-br/privacidade/index.html">Privacidade</a></li></ul></nav>
-  <a class="pub-lingua" href="../../docs/index.html" hreflang="en" lang="en">English</a>
+  <nav aria-label="Bloco3d"><ul class="pub-nav"><li><a href="../../pt-br/index.html">Início</a></li><li><a href="../../pt-br/docs/index.html" aria-current="page">Documentação</a></li><li><a href="../../pt-br/suporte/index.html">Suporte</a></li><li><a href="../../pt-br/privacidade/index.html">Privacidade</a></li></ul></nav>
+  <details class="pub-lingua"><summary aria-label="Idioma: Português">Português</summary><ul><li><a href="../../docs/index.html" hreflang="en" lang="en">English</a></li><li><a href="../../pt-br/docs/index.html" hreflang="pt-BR" lang="pt-BR" aria-current="true">Português</a></li><li><a href="../../es/docs/index.html" hreflang="es" lang="es">Español</a></li><li><a href="../../zh-hans/docs/index.html" hreflang="zh-Hans" lang="zh-Hans">简体中文</a></li><li><a href="../../ja/docs/index.html" hreflang="ja" lang="ja">日本語</a></li><li><a href="../../de/docs/index.html" hreflang="de" lang="de">Deutsch</a></li><li><a href="../../fr/docs/index.html" hreflang="fr" lang="fr">Français</a></li></ul></details>
 </header>
 <main>
 <header class="guia-topo">
@@ -38,10 +44,10 @@
 <ul>
 <li><strong>Novo projeto</strong> cria um projeto com um cubo, iluminado pelo padrão de luzes Três pontos. Toque num projeto para abri-lo.</li>
 <li>O botão <strong>⋯</strong> embaixo de um projeto (ou um toque longo nele) tem Renomear, Duplicar, Compartilhar…, Exportar OBJ… e Apagar.</li>
-<li><strong>Importar</strong> traz arquivos <code>.bloco3d</code> para os seus projetos. <strong>Ajuda</strong> abre este guia.</li>
+<li><strong>Importar</strong> traz arquivos <code>.bloco3d</code> para os seus projetos. <strong>Ajuda</strong> abre este guia. <strong>Novidades</strong> mostra o que mudou no app; depois de uma atualização, aparece sozinha uma vez.</li>
 </ul>
 <p>Não existe botão de salvar: o app salva enquanto você trabalha. O ícone do app, no canto superior esquerdo de um projeto, salva e volta para os seus projetos (Arquivo › Fechar projeto faz o mesmo).</p>
-<figure class="guia-print"><img src="img/01-galeria.jpg" alt="O alto da tela de projetos: o exemplo Casa na Ilha e os botões Ajuda, Importar e Novo projeto." width="1600" height="463" loading="lazy"><figcaption>Os seus projetos, com o exemplo.</figcaption></figure>
+<figure class="guia-print"><img src="img/01-galeria.jpg" alt="O alto da tela de projetos: o exemplo Casa na Ilha e os botões Novidades, Ajuda, Importar e Novo projeto." width="1600" height="463" loading="lazy"><figcaption>Os seus projetos, com o exemplo.</figcaption></figure>
 </section>
 
 <section id="a-tela">
@@ -52,21 +58,21 @@
 <img src="img/02-tela.jpg" alt="O exemplo Casa na Ilha aberto no Object Mode, no shading Solid, com a chaminé selecionada, o Menu Rápido à mostra e as peças da tela numeradas." width="1600" height="1200" loading="lazy">
 <span class="guia-marca" style="left:6.25%;top:7.7%" aria-hidden="true">1</span>
 <span class="guia-marca" style="left:12.5%;top:7.9%" aria-hidden="true">2</span>
-<span class="guia-marca" style="left:22.2%;top:7.9%" aria-hidden="true">3</span>
+<span class="guia-marca" style="left:25.5%;top:7.9%" aria-hidden="true">3</span>
 <span class="guia-marca" style="left:6.25%;top:17.1%" aria-hidden="true">4</span>
 <span class="guia-marca" style="left:81.25%;top:7.9%" aria-hidden="true">5</span>
 <span class="guia-marca" style="left:94.6%;top:6.7%" aria-hidden="true">6</span>
 <span class="guia-marca" style="left:93.6%;top:26.1%" aria-hidden="true">7</span>
 <span class="guia-marca" style="left:86.2%;top:14.2%" aria-hidden="true">8</span>
-<span class="guia-marca" style="left:75.6%;top:51%" aria-hidden="true">9</span>
+<span class="guia-marca" style="left:71.1%;top:51%" aria-hidden="true">9</span>
 <span class="guia-marca" style="left:12.5%;top:82.1%" aria-hidden="true">10</span>
 </div>
 <figcaption>A tela no Object Mode.</figcaption>
 </figure>
 <ol class="guia-legenda">
 <li><strong>Ícone do app:</strong> salva e volta para os seus projetos.</li>
-<li><strong>Object e Edit:</strong> o modo. O Object Mode trabalha os objetos inteiros; o Edit Mode, os vértices, as arestas e as faces deles.</li>
-<li><strong>Menus (☰):</strong> mostra a barra de menus: Arquivo, Editar, Vista, Selecionar, Adicionar, Objeto, Ferramentas e Ajuda (no Edit Mode, Mesh, Vertex, Edge e Face no lugar de Adicionar e Objeto). Todo comando do app está num menu.</li>
+<li><strong>Object e Edit:</strong> o modo. O Object Mode trabalha os objetos inteiros; o Edit Mode, os vértices, as arestas e as faces deles. O <strong>⋯</strong> no fim põe ou tira do seletor a tela de <a href="#comparar">comparar imagens</a>, que vem desligada.</li>
+<li><strong>Menus (☰):</strong> mostra a barra de menus: Arquivo, Editar, Vista, Selecionar, Adicionar, Objeto, Ferramentas e Ajuda (no Edit Mode, Mesh, Vertex, Edge e Face no lugar de Adicionar e Objeto). Todo comando do app está num menu. Numa janela estreita, um submenu abre no lugar do menu; a primeira linha, com o nome dele, volta.</li>
 <li><strong>Trilho de ferramentas:</strong> as ferramentas do modo atual. As opções da ferramenta ativa aparecem embaixo dele.</li>
 <li><strong>Shading:</strong> Solid, Wireframe, MatCap e Prévia do Render, pelos símbolos; o botão <strong>⋯</strong> abre as opções do que está ligado, e o <strong>Render</strong> faz a imagem final.</li>
 <li><strong>Overlays:</strong> a cor de fundo do projeto (a do tema ou uma escolhida) e o que a vista desenha por cima do modelo: grade, estatísticas, medidas e outros.</li>
@@ -75,6 +81,7 @@
 <li><strong>Menu Rápido:</strong> a sua lista de comandos.</li>
 <li><strong>Roda de modificadores:</strong> Shift, Ctrl e Alt para os dedos.</li>
 </ol>
+<p>Numa janela estreita, como a de um iPad de 11" ou menor em pé, a barra de cima se recolhe para caber: Object e Edit mostram só o símbolo e, se for preciso, os shadings viram um botão só, com uma seta, que abre a lista. Num iPad de 11" em pé, o <strong>⋯</strong> do seletor de modo dá lugar aos botões de shading; as mesmas opções estão em Vista › Seletor de modo, em qualquer janela. Numa janela mais estreita ainda, Object e Edit também viram um botão com lista, e as opções do shading e o Render passam para a lista do shading.</p>
 <p class="guia-dica">Botão com um triângulo pequeno num canto tem opções: um toque longo mostra. No trilho de ferramentas, tocar na ferramenta que já está ativa também mostra.</p>
 <p>Os painéis da direita abrem um de cada vez, no lugar do gizmo. Um painel fecha quando você toca na vista, a não ser que você toque no alfinete do título dele para deixá-lo aberto.</p>
 <figure class="guia-print"><img src="img/08-menus.jpg" alt="A barra de menus aberta no Object Mode, com o menu Adicionar: as formas, Light e Image." width="1600" height="1103" loading="lazy"><figcaption>O botão ☰ mostra a barra de menus; aqui, o menu Adicionar.</figcaption></figure>
@@ -147,6 +154,7 @@
 <section id="materials">
 <h2>Materiais</h2>
 <p>O painel <strong>Material</strong> (a paleta no trilho da vista, embaixo do Modifiers) dá um material ao objeto ativo: um Principled BSDF, com Base Color, Metallic, Roughness, IOR, Alpha, Thin Wall e os grupos Specular, Transmission (vidro, que deixa a luz passar), Coat, Sheen (o brilho macio de um tecido, na borda) e Emission. Toque no título de um grupo para abri-lo ou recolhê-lo; um ponto azul num grupo recolhido avisa que ele tem algo mudado. Toque em <strong>New</strong> para criar um, ou escolha um material do projeto no menu: objetos com o mesmo material mudam juntos. As cores abrem o seletor de cor do app. No Solid, com o Object Color em Material, cada objeto mostra a Base Color do seu material. Um objeto pode ter vários materiais, um para cada parte: o <strong>+</strong> embaixo da lista de slots acrescenta um slot (o New ou o menu preenchem o escolhido) e, no Edit Mode, o <strong>Assign</strong> dá às faces selecionadas o material do slot escolhido, e o <strong>Select</strong> e o <strong>Deselect</strong> pegam as faces dele. Para começar de um material pronto, toque em <strong>Predefinições</strong> e escolha um (ouro, prata, cobre, plásticos, pintura automotiva, cerâmica, veludo, algodão, vidro, vidro fosco, água e outros; também em Objeto › Predefinições de material): ele vira um material novo do projeto, com o nome da predefinição, no slot escolhido, e se edita como qualquer outro. O Exportar USD leva os materiais junto.</p>
+<p>Para um visual de desenho, toque em <strong>Principled BSDF</strong> no painel e escolha <strong>Toon BSDF</strong>: na Prévia do Render, cada luz pinta o objeto em dois tons chapados, com a sombra de borda dura. O <strong>Size</strong> diz até onde vai o tom aceso, o <strong>Smooth</strong> amacia a borda entre os tons, o <strong>Tom da sombra</strong> dá a cor do tom de sombra, e o grupo Specular acrescenta um brilho de desenho quando o Size dele passa de 0. O grupo <strong>Contorno</strong> traça uma linha de tinta em volta do objeto quando a <strong>Thickness</strong> passa de 0, com a mesma largura de perto e de longe; a <strong>Color</strong> é a cor da linha. A linha também passa pela borda de uma superfície aberta, como um plano, e pelas arestas de dentro onde a forma dobra mais que o <strong>Crease Angle</strong>: em 30°, um cubo tem todas as arestas e um cilindro só as das tampas; em 180°, fica só a volta do objeto.</p>
 <figure class="guia-print"><img src="img/11-material.jpg" alt="A Casa na Ilha na Prévia do Render com as paredes selecionadas e o painel Material aberto: o material Plaster, o botão Predefinições, Base Color, Metallic, Roughness, IOR, Alpha e Thin Wall, e os grupos Specular, Transmission, Coat, Sheen, Emission e Settings recolhidos." width="1600" height="1200" loading="lazy"><figcaption>O painel Material nas paredes do exemplo, na Prévia do Render.</figcaption></figure>
 </section>
 
@@ -196,15 +204,16 @@
 <p>Os seus projetos se salvam sozinhos. Eles são arquivos no app Arquivos, em No Meu iPad › Bloco3d; um arquivo <code>.bloco3d</code> aberto por lá abre no app.</p>
 <ul>
 <li><strong>Arquivo › Importar OBJ…</strong> e <strong>Importar USD…</strong> põem os objetos de um arquivo na sua cena. O USD traz também os materiais, cada face com o seu (as texturas não vêm), e as luzes Point, Sun, Spot e Area (só com a iluminação Personalizada, até as 3 da cena; o alerta diz quantas ficaram de fora). As normais do arquivo (USD, ou OBJ com <code>vn</code>) dão o sombreamento: todas as faces suaves, e as arestas onde as normais do arquivo se separam marcadas como vivas (sharp); um USD sem normais entra liso. As instâncias de um USD entram como cópias, cada uma no seu lugar, e um arquivo em centímetros entra no tamanho certo.</li>
-<li><strong>Arquivo › Exportar OBJ…</strong> e <strong>Exportar USD…</strong> gravam a cena inteira; <strong>Exportar seleção como OBJ…</strong> e <strong>como USD…</strong>, só os objetos selecionados. O USD é gravado como <code>.usdz</code>, com os materiais e as luzes; o OBJ não leva nenhum dos dois.</li>
-<li><strong>Arquivo › Render Image…</strong>, ou o botão <strong>Render</strong> no fim da barra de shading, faz uma imagem PNG da vista como a Prévia do Render a mostra, sem a grade e sem a seleção, com as bordas e as sombras lisas; uma Subdivision é dividida ali pelo nível <strong>Render</strong> (2 ao ser acrescentada), não pelo Levels Viewport. Escolha o tamanho em pixels (ao abrir, o da vista), as amostras (<strong>Samples</strong>: mais amostras, imagem mais lisa e mais demorada), e se o fundo sai transparente (<strong>Transparent</strong>); com um HDRI ligado, a <strong>Ambient Occlusion</strong> escurece onde os objetos tapam o céu uns dos outros. A <strong>Oclusão de estilo</strong> (desligada até você ligar) escurece os cantos e onde um objeto encosta no outro seja qual for a iluminação; a <strong>Força</strong>, de 0 a 1, diz quanto. Com o <strong>Ray Tracing</strong> (ligado, num aparelho que traça raios), a luz rebate uma vez nos objetos: uma parede vermelha avermelha o chão ao lado, um metal reflete os objetos em volta, um vidro entorta o que está atrás dele (uma esfera de vidro o mostra de cabeça para baixo), e um objeto com Emission ilumina a cena como uma luz; mais amostras tiram o granulado desse rebote. Toque em <strong>Renderizar</strong>. Pronta, a imagem aparece na tela: faça pinça para aproximar, arraste para mover e dê dois toques para ir da imagem inteira a 100% dos pixels e voltar (um toque na porcentagem em cima da imagem também a mostra inteira). <strong>Salvar…</strong> grava o PNG, <strong>Compartilhar…</strong> o envia ou o põe nas Fotos, e <strong>Comparar</strong> põe renders lado a lado (<a href="#comparar">Comparar imagens</a>). <strong>Cancelar</strong> para o render no meio. Ao fechar, a vista fica como você deixou.</li>
+<li><strong>Arquivo › Exportar OBJ…</strong> e <strong>Exportar USD…</strong> gravam a cena inteira; <strong>Exportar seleção como OBJ…</strong> e <strong>como USD…</strong>, só os objetos selecionados. O USD é gravado como <code>.usdz</code>, com os materiais e as luzes; o OBJ não leva nenhum dos dois. Um Toon BSDF volta como toon ao ser importado no Bloco3d e aparece como um material fosco em outros programas.</li>
+<li><strong>Arquivo › Render Image…</strong>, ou o botão <strong>Render</strong> no fim da barra de shading, faz uma imagem PNG da vista como a Prévia do Render a mostra, sem a grade e sem a seleção, com as bordas e as sombras lisas; uma Subdivision é dividida ali pelo nível <strong>Render</strong> (2 ao ser acrescentada), não pelo Levels Viewport. Escolha o tamanho em pixels (ao abrir, o da vista), as amostras (<strong>Samples</strong>: mais amostras, imagem mais lisa e mais demorada), e se o fundo sai transparente (<strong>Transparent</strong>); com um HDRI ligado, a <strong>Ambient Occlusion</strong> escurece onde os objetos tapam o céu uns dos outros. A <strong>Oclusão de estilo</strong> (desligada até você ligar) escurece os cantos e onde um objeto encosta no outro seja qual for a iluminação; a <strong>Força</strong>, de 0 a 1, diz quanto. Com o <strong>Ray Tracing</strong> (ligado, num aparelho que traça raios), a luz rebate uma vez nos objetos: uma parede vermelha avermelha o chão ao lado, um metal reflete os objetos em volta, um vidro entorta o que está atrás dele (uma esfera de vidro o mostra de cabeça para baixo), e um objeto com Emission ilumina a cena como uma luz; mais amostras tiram o granulado desse rebote. Toque em <strong>Renderizar</strong>. Pronta, a imagem aparece na tela: faça pinça para aproximar, arraste para mover e dê dois toques para ir da imagem inteira a 100% dos pixels e voltar (um toque na porcentagem em cima da imagem também a mostra inteira). <strong>Salvar…</strong> grava o PNG, e <strong>Compartilhar…</strong> o envia ou o põe nas Fotos. Para ver renders salvos lado a lado, use o Comparar do seletor de modo (<a href="#comparar">Comparar imagens</a>). <strong>Cancelar</strong> para o render no meio. Ao fechar, a vista fica como você deixou.</li>
 <li>Nos seus projetos, o botão <strong>⋯</strong> de um projeto compartilha o arquivo <code>.bloco3d</code> ou o exporta como OBJ.</li>
 </ul>
 </section>
 
 <section id="comparar">
 <h2>Comparar imagens</h2>
-<p><strong>Arquivo › Comparar imagens</strong> abre uma tela para ver renders lado a lado. O botão <strong>Comparar</strong> do Render Image também, tanto nas opções como na imagem pronta, que continua lá quando você fecha a comparação. Toque em <strong>Escolher pasta…</strong>: o app mostra as imagens PNG, JPEG, HEIC e TIFF que estão direto na pasta, em ordem de nome, e abre a mesma pasta da próxima vez. O seu projeto fica como estava.</p>
+<p>O <strong>Comparar</strong> abre uma tela para ver renders lado a lado. Ele fica no seletor de modo, ao lado de Object e Edit, e vem desligado: toque no <strong>⋯</strong> no fim do seletor (ou em Vista › Seletor de modo) e ligue <strong>Comparar</strong>. O botão continua ali em todos os projetos.</p>
+<p>Toque nele e em <strong>Escolher pasta…</strong>: o app mostra as imagens PNG, JPEG, HEIC e TIFF que estão direto na pasta, em ordem de nome, e abre a mesma pasta da próxima vez. O seu projeto fica como estava.</p>
 <ul>
 <li><strong>Até 8 imagens de cada vez.</strong> A faixa de baixo mostra as da pasta (até 200); um toque numa miniatura põe a imagem na comparação ou a tira.</li>
 <li><strong>Zoom e movimento juntos.</strong> Pinça e arrasto em qualquer imagem movem todas, na mesma região. Um toque duplo vai a 100% dos pixels naquele ponto, e outro volta à imagem inteira. No trackpad ou no mouse, a rolagem dá zoom.</li>
@@ -215,22 +224,131 @@
 
 <section id="gestos-e-teclas">
 <h2>Gestos e teclas</h2>
+<p>O app também tem estas listas: <strong>Ajuda › Gestos</strong>, com as mesmas seções, e <strong>Ajuda › Atalhos de teclado</strong>, com todas as teclas. Shift, Ctrl e Alt são as teclas do teclado ou os gomos da roda de modificadores (Vista › Roda de modificadores). Com <strong>Usar o Apple Pencil</strong> ligado, o Pencil trabalha na vista e o dedo só navega.</p>
 <table class="guia-tabela">
-<caption>Toque</caption>
+<caption>Navegação</caption>
 <thead><tr><th scope="col">Gesto</th><th scope="col">O que faz</th></tr></thead>
 <tbody>
-<tr><td>Toque</td><td>Seleciona (no vazio: não seleciona nada)</td></tr>
-<tr><td>Shift + toque</td><td>Põe na seleção, ou tira</td></tr>
-<tr><td>Ctrl + arrasto</td><td>Seleciona com uma caixa ou um laço</td></tr>
-<tr><td>Dois toques numa aresta</td><td>Seleciona o loop dela (Edit Mode)</td></tr>
-<tr><td>Arrastar um dedo</td><td>Orbita</td></tr>
-<tr><td>Arrastar dois dedos</td><td>Desloca a vista</td></tr>
+<tr><td>Arrastar com um dedo ou o Pencil</td><td>Orbita</td></tr>
+<tr><td>Arrastar com dois dedos</td><td>Desloca a vista</td></tr>
 <tr><td>Pinça</td><td>Aproxima e afasta</td></tr>
+<tr><td>Girar dois dedos</td><td>Inclina a vista (com o Método de órbita em Trackball)</td></tr>
+<tr><td>Shift + arrasto</td><td>Pula para a vista dos eixos seguinte, em ortográfica</td></tr>
+<tr><td>Alt + arrasto</td><td>Desloca a vista com um dedo ou o Pencil</td></tr>
+<tr><td>Arrastar no gizmo de navegação</td><td>Orbita</td></tr>
+<tr><td>Toque num eixo do gizmo de navegação</td><td>A vista daquele eixo; de novo, a do lado oposto</td></tr>
+<tr><td>Toque no botão da projeção</td><td>Alterna entre Perspective e Orthographic</td></tr>
+<tr><td>Toque longo no botão da projeção</td><td>Perspective, Orthographic ou Isométrica</td></tr>
+<tr><td>Dois dedos durante uma ferramenta</td><td>Desloca e aproxima a vista, sem sair da ferramenta</td></tr>
+</tbody>
+</table>
+<table class="guia-tabela">
+<caption>Desfazer e menu de contexto</caption>
+<thead><tr><th scope="col">Gesto</th><th scope="col">O que faz</th></tr></thead>
+<tbody>
 <tr><td>Toque com dois dedos</td><td>Desfaz</td></tr>
 <tr><td>Toque com três dedos</td><td>Refaz</td></tr>
+<tr><td>Toque com dois ou três dedos durante um Move, um Rotate, um Scale ou o arrasto de outra ferramenta</td><td>Cancela</td></tr>
+<tr><td>Toque com dois dedos durante um corte da Knife</td><td>Tira o último ponto</td></tr>
 <tr><td>Toque longo na vista</td><td>O menu de contexto</td></tr>
+</tbody>
+</table>
+<table class="guia-tabela">
+<caption>Seleção</caption>
+<thead><tr><th scope="col">Gesto</th><th scope="col">O que faz</th></tr></thead>
+<tbody>
+<tr><td>Toque</td><td>Seleciona; no vazio, não seleciona nada</td></tr>
+<tr><td>Shift + toque</td><td>Põe na seleção, ou tira</td></tr>
+<tr><td>Ctrl + arrasto</td><td>Seleciona com uma caixa ou um laço (não com a Knife)</td></tr>
+<tr><td>Ctrl + Shift + arrasto</td><td>Inverte o que a caixa ou o laço pega</td></tr>
+<tr><td>Toque duplo ou Alt + toque numa aresta</td><td>Seleciona o loop dela (Edit Mode)</td></tr>
+<tr><td>Shift + toque duplo ou Shift + Alt + toque numa aresta</td><td>Soma o loop dela à seleção (Edit Mode)</td></tr>
+<tr><td>Toque longo em Vertex, Edge ou Face</td><td>Soma esse modo de seleção aos ligados, ou o tira (Edit Mode)</td></tr>
+</tbody>
+</table>
+<table class="guia-tabela">
+<caption>Move, Rotate e Scale</caption>
+<thead><tr><th scope="col">Gesto</th><th scope="col">O que faz</th></tr></thead>
+<tbody>
+<tr><td>Arrastar uma alça do gizmo</td><td>Transforma a seleção; soltar confirma</td></tr>
+<tr><td>Alt + arrastar uma alça</td><td>Duplica e transforma a cópia</td></tr>
+<tr><td>Shift segurado durante o arrasto</td><td>Precisão: um décimo do movimento</td></tr>
+<tr><td>Ctrl segurado durante o arrasto</td><td>Inverte o snap</td></tr>
+<tr><td>Arrastar em qualquer lugar, com a ferramenta aberta pelo menu</td><td>Transforma a seleção; ✓ confirma, ✕ cancela</td></tr>
+</tbody>
+</table>
+<table class="guia-tabela">
+<caption>Ferramentas</caption>
+<thead><tr><th scope="col">Gesto</th><th scope="col">O que faz</th></tr></thead>
+<tbody>
+<tr><td>Extrude, Inset, Bevel e slides: arrastar o disco do indicador</td><td>Aplica a ferramenta; soltar confirma</td></tr>
+<tr><td>Loop Cut: toque numa aresta</td><td>Corta pelo meio</td></tr>
+<tr><td>Loop Cut: arrastar numa aresta</td><td>Corta e desliza o loop; soltar confirma</td></tr>
+<tr><td>Knife: toque</td><td>Põe um ponto do corte; ✓ corta</td></tr>
+<tr><td>Knife: arrastar com o Pencil</td><td>Mira; o ponto entra onde o Pencil solta</td></tr>
+<tr><td>Corte Plano: arrastar uma alça, ou a linha entre as duas</td><td>Posiciona o corte; ✓ corta</td></tr>
+<tr><td>Ponto: toque numa aresta</td><td>Põe um vértice ali</td></tr>
+<tr><td>Ponto: arrastar numa aresta</td><td>Põe um vértice e o desliza pela aresta</td></tr>
+<tr><td>Ponto: toque num vértice, depois noutro vértice ou numa aresta</td><td>Corta uma linha entre eles</td></tr>
+<tr><td>Shift segurado na Knife, no Corte Plano ou no Ponto</td><td>A linha em passos de 15°</td></tr>
+<tr><td>Cursor: toque ou arrasto</td><td>Põe o cursor 3D ali</td></tr>
+<tr><td>Cursor: arrastar uma seta ou um quadrado</td><td>Move o cursor 3D naquele eixo ou plano</td></tr>
+</tbody>
+</table>
+<table class="guia-tabela">
+<caption>Roda de modificadores</caption>
+<thead><tr><th scope="col">Gesto</th><th scope="col">O que faz</th></tr></thead>
+<tbody>
+<tr><td>Segurar um gomo</td><td>Segura aquela tecla: Shift, Ctrl ou Alt</td></tr>
+<tr><td>Deslizar de um gomo a outro</td><td>Segura os dois</td></tr>
+<tr><td>Toque em Menu</td><td>Mostra ou esconde o Menu Rápido</td></tr>
+<tr><td>Arrastar o centro</td><td>Move a roda</td></tr>
+</tbody>
+</table>
+<table class="guia-tabela">
+<caption>Outliner</caption>
+<thead><tr><th scope="col">Gesto</th><th scope="col">O que faz</th></tr></thead>
+<tbody>
+<tr><td>Toque num nome</td><td>Seleciona só ele</td></tr>
+<tr><td>Deslizar para a direita num nome</td><td>Põe na seleção, ou tira</td></tr>
+<tr><td>Toque duplo num nome</td><td>Renomeia</td></tr>
+<tr><td>Toque longo num nome</td><td>O menu dele</td></tr>
+<tr><td>Toque longo num nome e arrastar</td><td>Move para uma pasta, para o objeto pai ou para outro lugar da lista (Object Mode)</td></tr>
+<tr><td>Toque no olho</td><td>Esconde ou mostra</td></tr>
+<tr><td>Toque longo no olho</td><td>Isola; de novo, volta</td></tr>
+</tbody>
+</table>
+<table class="guia-tabela">
+<caption>Campos e painéis</caption>
+<thead><tr><th scope="col">Gesto</th><th scope="col">O que faz</th></tr></thead>
+<tbody>
+<tr><td>Arrastar para os lados num número</td><td>Muda o valor</td></tr>
+<tr><td>Toque num número</td><td>Abre o teclado numérico do app</td></tr>
+<tr><td>Toque duplo num número</td><td>Repõe o valor padrão</td></tr>
 <tr><td>Toque longo num botão com triângulo</td><td>As opções dele</td></tr>
-<tr><td>Deslizar para a direita num nome do Outliner</td><td>Põe na seleção, ou tira</td></tr>
+<tr><td>Toque na ferramenta ligada</td><td>As opções dela também, se tiver o triângulo</td></tr>
+<tr><td>Arrastar o título do Menu Rápido ou do seletor de cor</td><td>Move a peça</td></tr>
+<tr><td>Toque ou arrasto com o conta-gotas do seletor de cor ligado</td><td>Pega a cor da tela onde soltar</td></tr>
+</tbody>
+</table>
+<table class="guia-tabela">
+<caption>Imagens (Render Image e Comparar)</caption>
+<thead><tr><th scope="col">Gesto</th><th scope="col">O que faz</th></tr></thead>
+<tbody>
+<tr><td>Pinça</td><td>Aproxima e afasta</td></tr>
+<tr><td>Arrastar</td><td>Move a imagem</td></tr>
+<tr><td>Toque duplo</td><td>100% dos pixels; de novo, a imagem inteira</td></tr>
+</tbody>
+</table>
+<table class="guia-tabela">
+<caption>Trackpad e mouse</caption>
+<thead><tr><th scope="col">Gesto</th><th scope="col">O que faz</th></tr></thead>
+<tbody>
+<tr><td>Rolar com dois dedos</td><td>Orbita</td></tr>
+<tr><td>Pinça</td><td>Aproxima e afasta</td></tr>
+<tr><td>Roda do mouse</td><td>Aproxima e afasta no ponteiro</td></tr>
+<tr><td>Clique secundário</td><td>O menu de contexto; durante uma transformação, cancela</td></tr>
+<tr><td>Shift + clique secundário</td><td>Põe o cursor 3D sob o ponteiro</td></tr>
 </tbody>
 </table>
 <table class="guia-tabela">
@@ -239,6 +357,7 @@
 <tbody>
 <tr><td><kbd>Tab</kbd></td><td>Object Mode / Edit Mode</td></tr>
 <tr><td><kbd>G</kbd> <kbd>R</kbd> <kbd>S</kbd></td><td>Move, Rotate, Scale (depois <kbd>X</kbd>, <kbd>Y</kbd> ou <kbd>Z</kbd> para um eixo, um número, <kbd>Return</kbd> para confirmar, <kbd>Esc</kbd> para cancelar)</td></tr>
+<tr><td><kbd>Esc</kbd></td><td>Fecha o menu aberto</td></tr>
 <tr><td><kbd>A</kbd> / <kbd>⌥A</kbd></td><td>Seleciona tudo / nada</td></tr>
 <tr><td><kbd>⇧A</kbd></td><td>Adicionar (Object Mode)</td></tr>
 <tr><td><kbd>⇧D</kbd></td><td>Duplicate Objects (no Edit Mode, Duplicate)</td></tr>
@@ -254,21 +373,20 @@
 <tr><td><kbd>⌘Z</kbd> <kbd>⇧⌘Z</kbd></td><td>Desfazer, Refazer</td></tr>
 </tbody>
 </table>
-<p>Os menus mostram a tecla de cada comando ao lado do nome.</p>
+<p>Estas são as teclas mais usadas. Ajuda › Atalhos de teclado lista todas, e os menus mostram a tecla de cada comando ao lado do nome.</p>
 </section>
 
 <section id="preferencias">
 <h2>Preferências e idioma</h2>
 <p>Arquivo › Preferências… abre uma janela no meio da tela, com as páginas à esquerda. Uma mudança vale na hora; toque fora da janela (ou aperte Esc) para fechá-la.</p>
 <ul>
-<li><strong>Geral › Idioma:</strong> Sistema, English ou Português (Brasil). O app muda na hora. A versão do app fica embaixo.</li>
+<li><strong>Geral › Idioma:</strong> Sistema, ou uma das sete línguas, cada uma no próprio nome: English, Deutsch, Español, Français, 日本語, Português (Brasil) e 简体中文. Nomes como Edit Mode, Extrude e Bevel ficam em inglês em todas. O app muda na hora. A versão do app fica embaixo.</li>
 <li><strong>Entrada › Usar o Apple Pencil:</strong> o Pencil trabalha e o dedo só move a vista (<a href="#mover-a-vista">Mover a vista</a>).</li>
 <li><strong>Entrada › Emular teclado numérico:</strong> os números da fileira de cima fazem o papel do teclado numérico.</li>
 <li><strong>Entrada › Toque duplo repõe o valor padrão:</strong> um toque duplo num campo de número repõe o valor padrão dele. Ligada por padrão; desligada, o segundo toque só fecha o teclado numérico.</li>
 <li><strong>Viewport › Destaque do fio em edição:</strong> a cor do fio do objeto em edição no Wireframe, com <strong>Destacar fio em edição</strong> ligado (<a href="#shading">Shading e overlays</a>); Repor o padrão traz de volta o violeta do app.</li>
 <li><strong>Navegação › Método de órbita:</strong> o Turntable mantém o horizonte nivelado; o Trackball gira livre, e girar dois dedos inclina a vista.</li>
 <li><strong>Navegação › Orbitar em:</strong> o objeto que você toca (Objeto), ou o ponto exato que você toca (Ponto tocado).</li>
-<li><strong>Atalhos:</strong> as teclas do teclado, por seção (geral, vista, cada modo, durante uma transformação, ferramentas e Shift, Ctrl e Alt com um toque), só para ler.</li>
 </ul>
 </section>
 <p class="pub-data">Este guia descreve o Bloco3d 1.59.0.</p>

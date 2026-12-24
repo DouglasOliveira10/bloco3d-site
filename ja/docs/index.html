@@ -1,0 +1,399 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Bloco3dガイド</title>
+<meta name="description" content="iPadのための3Dモデリングアプリ、Bloco3dの短いガイド: プロジェクト、画面、ビューの動かし方、Object Mode、Edit Mode、モディファイア、ファイル、ジェスチャとキー。">
+<link rel="canonical" href="https://douglasoliveira10.github.io/bloco3d-site/ja/docs/">
+<link rel="alternate" hreflang="en" href="https://douglasoliveira10.github.io/bloco3d-site/docs/">
+<link rel="alternate" hreflang="pt-BR" href="https://douglasoliveira10.github.io/bloco3d-site/pt-br/docs/">
+<link rel="alternate" hreflang="es" href="https://douglasoliveira10.github.io/bloco3d-site/es/docs/">
+<link rel="alternate" hreflang="zh-Hans" href="https://douglasoliveira10.github.io/bloco3d-site/zh-hans/docs/">
+<link rel="alternate" hreflang="ja" href="https://douglasoliveira10.github.io/bloco3d-site/ja/docs/">
+<link rel="alternate" hreflang="de" href="https://douglasoliveira10.github.io/bloco3d-site/de/docs/">
+<link rel="alternate" hreflang="fr" href="https://douglasoliveira10.github.io/bloco3d-site/fr/docs/">
+<link rel="alternate" hreflang="x-default" href="https://douglasoliveira10.github.io/bloco3d-site/docs/">
+<link rel="icon" href="../../assets/icon-64.png">
+<link rel="apple-touch-icon" href="../../assets/icon-180.png">
+<link rel="stylesheet" href="../../assets/site.css">
+<link rel="stylesheet" href="../../assets/public.css">
+</head>
+<body>
+<div class="pub pub-largo">
+<header class="pub-topo">
+  <a class="pub-marca" href="../../ja/index.html"><picture><source media="(prefers-color-scheme: dark)" srcset="../../assets/icon-dark-128.png"><img src="../../assets/icon-128.png" alt="" width="36" height="36"></picture>Bloco3d</a>
+  <nav aria-label="Bloco3d"><ul class="pub-nav"><li><a href="../../ja/index.html">ホーム</a></li><li><a href="../../ja/docs/index.html" aria-current="page">使い方ガイド</a></li><li><a href="../../ja/support/index.html">サポート</a></li><li><a href="../../privacy/index.html" hreflang="en">プライバシー (EN)</a></li></ul></nav>
+  <details class="pub-lingua"><summary aria-label="言語: 日本語">日本語</summary><ul><li><a href="../../docs/index.html" hreflang="en" lang="en">English</a></li><li><a href="../../pt-br/docs/index.html" hreflang="pt-BR" lang="pt-BR">Português</a></li><li><a href="../../es/docs/index.html" hreflang="es" lang="es">Español</a></li><li><a href="../../zh-hans/docs/index.html" hreflang="zh-Hans" lang="zh-Hans">简体中文</a></li><li><a href="../../ja/docs/index.html" hreflang="ja" lang="ja" aria-current="true">日本語</a></li><li><a href="../../de/docs/index.html" hreflang="de" lang="de">Deutsch</a></li><li><a href="../../fr/docs/index.html" hreflang="fr" lang="fr">Français</a></li></ul></details>
+</header>
+<main>
+<header class="guia-topo">
+<h1 id="topo">Bloco3dガイド</h1>
+<p class="guia-lead">最初のモデルを作るために必要なこと: プロジェクト、画面、ビューの動かし方、選択、モデリング、保存。10分ほどで読めます。</p>
+</header>
+<div class="guia">
+<nav class="guia-indice" aria-labelledby="guia-indice-titulo">
+<details open><summary id="guia-indice-titulo">目次</summary>
+<ol><li><a href="#getting-started">はじめに</a></li><li><a href="#the-screen">画面</a></li><li><a href="#moving-around">ビューを動かす</a></li><li><a href="#object-mode">Object Mode</a></li><li><a href="#edit-mode">Edit Mode</a></li><li><a href="#modifiers">モディファイア</a></li><li><a href="#materials">マテリアル</a></li><li><a href="#quad-remesh">BlocoQuad</a></li><li><a href="#shading">ShadingとOverlays</a></li><li><a href="#undo">取り消しとAdjust Last Operation</a></li><li><a href="#quick-menu">クイックメニュー、コンテクストメニュー、修飾キーホイール</a></li><li><a href="#finding-a-command">コマンドを探す</a></li><li><a href="#files">ファイル</a></li><li><a href="#compare">画像を比較</a></li><li><a href="#gestures-and-keys">ジェスチャとキー</a></li><li><a href="#preferences">設定と言語</a></li></ol>
+</details>
+</nav>
+<div class="guia-corpo">
+<section id="getting-started">
+<h2>はじめに</h2>
+<p>アプリを開くと、プロジェクトの一覧が表示されます。初回はサンプルが1つ用意されています。マテリアルとライトを備えた、島に建つ小さな家<strong>“島の家”</strong>です。ほかのプロジェクトと同じように、開いて見て回ったり、変更したり、削除したりできます。<strong>レンダープレビュー</strong>（右上のバーの4番目のアイコン）をオンにすると、マテリアルとライトを確認できます。</p>
+<ul>
+<li><strong>新規プロジェクト</strong>で、キューブが1つ入ったプロジェクトを作成します。ライトプリセット“3点照明”で照らされています。プロジェクトをタップすると開きます。</li>
+<li>プロジェクトの下の<strong>⋯</strong>ボタン（またはプロジェクトの長押し）には、名称変更、複製、共有…、OBJを書き出す…、削除があります。</li>
+<li><strong>読み込む</strong>で、<code>.bloco3d</code>ファイルをプロジェクトに追加します。<strong>ヘルプ</strong>でこのガイドが開きます。<strong>新機能</strong>には、アプリの変更点が表示されます。アップデート後に一度だけ自動で開きます。</li>
+</ul>
+<p>保存ボタンはありません。作業中に自動的に保存されます。プロジェクトの左上にあるアプリのアイコンをタップすると、保存してプロジェクトの一覧に戻ります（ファイル › プロジェクトを閉じる、でも同じです）。</p>
+<figure class="guia-print"><img src="../../docs/img/01-gallery.jpg" alt="プロジェクト画面の上部: サンプル“島の家”と、新機能、ヘルプ、読み込む、新規プロジェクトの各ボタン。" width="1600" height="463" loading="lazy"><figcaption>プロジェクトの一覧とサンプル。</figcaption></figure>
+</section>
+
+<section id="the-screen">
+<h2>画面</h2>
+<p>3Dビューは常に画面全体に表示され、ほかのものはすべてその上に浮かびます。</p>
+<figure class="guia-mapa">
+<div class="guia-mapa-quadro">
+<img src="../../docs/img/02-screen.jpg" alt="Object ModeのSolidで開いたサンプル“島の家”。煙突が選択され、クイックメニューが表示され、画面の各部に番号が付いています。" width="1600" height="1200" loading="lazy">
+<span class="guia-marca" style="left:6.25%;top:7.7%" aria-hidden="true">1</span>
+<span class="guia-marca" style="left:12.5%;top:7.9%" aria-hidden="true">2</span>
+<span class="guia-marca" style="left:25.5%;top:7.9%" aria-hidden="true">3</span>
+<span class="guia-marca" style="left:6.25%;top:17.1%" aria-hidden="true">4</span>
+<span class="guia-marca" style="left:81.25%;top:7.9%" aria-hidden="true">5</span>
+<span class="guia-marca" style="left:94.6%;top:6.7%" aria-hidden="true">6</span>
+<span class="guia-marca" style="left:93.6%;top:26.1%" aria-hidden="true">7</span>
+<span class="guia-marca" style="left:86.2%;top:14.2%" aria-hidden="true">8</span>
+<span class="guia-marca" style="left:71.1%;top:51%" aria-hidden="true">9</span>
+<span class="guia-marca" style="left:12.5%;top:82.1%" aria-hidden="true">10</span>
+</div>
+<figcaption>Object Modeの画面。</figcaption>
+</figure>
+<ol class="guia-legenda">
+<li><strong>アプリのアイコン:</strong> 保存してプロジェクトの一覧に戻ります。</li>
+<li><strong>ObjectとEdit:</strong> モードです。Object Modeではオブジェクト全体を、Edit Modeではその頂点、辺、面を操作します。端の<strong>⋯</strong>で、<a href="#compare">画像の比較</a>をセレクタに表示したり隠したりできます。最初はオフです。</li>
+<li><strong>メニュー（☰）:</strong> メニューバーを表示します: ファイル、編集、表示、選択、追加、オブジェクト、ツール、ヘルプ（Edit Modeでは、追加とオブジェクトの代わりにMesh、Vertex、Edge、Face）。アプリのすべてのコマンドがメニューにあります。幅の狭いウインドウでは、サブメニューが元のメニューの場所に開きます。名前の付いた最初の行をタップすると戻ります。</li>
+<li><strong>ツールレール:</strong> 現在のモードのツールです。使用中のツールのオプションがその下に表示されます。</li>
+<li><strong>Shading:</strong> Solid、Wireframe、MatCap、レンダープレビューをアイコンで選びます。<strong>⋯</strong>ボタンでオンになっているもののオプションを開き、<strong>Render</strong>で最終画像を作成します。</li>
+<li><strong>Overlays:</strong> プロジェクトの背景色（テーマの色または自分で選んだ色）と、ビューがモデルの上に表示するもの（グリッド、統計、計測など）です。</li>
+<li><strong>ビューレール:</strong> Outliner、Item、Modifiers、選択リスト、Material、BlocoQuadの各パネル、Perspective/Orthographicの切り替え（長押しでアイソメトリックも）、“画面に合わせる”ボタン、“単独表示”です。</li>
+<li><strong>ナビゲーションギズモ:</strong> ビューを回したり、軸に沿ったビューにしたりします。</li>
+<li><strong>クイックメニュー:</strong> 自分で作るコマンドのリストです。</li>
+<li><strong>修飾キーホイール:</strong> 指で使うShift、Ctrl、Altです。</li>
+</ol>
+<p>11インチ以下のiPadを縦向きにしたときなど、幅の狭いウインドウでは、上のバーが収まるように縮みます。ObjectとEditはアイコンだけになり、必要に応じてShadingは、リストを開く矢印の付いた1つのボタンになります。縦向きの11インチiPadでは、モードセレクタの<strong>⋯</strong>がShadingのボタンに場所を譲ります。同じオプションは、どのウインドウでも“表示 › モードセレクタ”にあります。さらに狭いウインドウでは、ObjectとEditもリスト付きの1つのボタンになり、ShadingのオプションとRenderはShadingのリストに移ります。</p>
+<p class="guia-dica">隅に小さな三角マークがあるボタンにはオプションがあり、長押しすると表示されます。ツールレールでは、使用中のツールをもう一度タップしても表示されます。</p>
+<p>右側のパネルは、ギズモの場所に1つずつ開きます。ビューにタッチするとパネルは閉じます。開いたままにするには、タイトルのピンをタップします。</p>
+<figure class="guia-print"><img src="../../docs/img/08-menus.jpg" alt="Object Modeで開いたメニューバーと“追加”メニュー: 各種の形状、Light、Image。" width="1600" height="1103" loading="lazy"><figcaption>☰ボタンでメニューバーが表示されます。ここでは“追加”メニューを開いています。</figcaption></figure>
+</section>
+
+<section id="moving-around">
+<h2>ビューを動かす</h2>
+<ul>
+<li><strong>1本指でドラッグ</strong>するとオービットします。タッチしたオブジェクトを中心にビューが回ります。</li>
+<li><strong>2本指でドラッグ</strong>するとパン、<strong>ピンチ</strong>するとズームします。</li>
+<li><strong>ナビゲーションギズモ:</strong> ドラッグするとオービットし、軸をタップするとその軸に沿ったビューになります。</li>
+<li>ビューレールの<strong>“画面に合わせる”ボタン</strong>は、選択項目をビューに収めます（Frame Selected）。何も選択していないときはシーン全体を収めます（Frame All）。その上のボタンでPerspectiveとOrthographicを切り替えます。</li>
+<li><strong>アイソメトリックビュー:</strong> Perspective/Orthographicのボタンを長押しして<strong>アイソメトリック</strong>を選択すると、X、Y、Zが同じ縮尺になり、最も近い角からモデルを見られます。もう一度選択すると次の角に移ります。オービットするとアイソメトリックは終了し、Orthographicになります。</li>
+<li>“画面に合わせる”ボタンの下の<strong>単独表示</strong>は、選択したオブジェクトだけを表示して残りを隠します（Edit Modeでは、選択していない部分を隠します）。単独表示中はボタンが点灯し、タップすると前の表示に戻ります。長押しすると、隠れているものがすべて表示されます。“表示 › Isolate”でも使えます。</li>
+<li><strong>表示 › Viewpoint</strong>には、Front、Back、Right、Left、Top、Bottomと、4つの角のアイソメトリックがあります。</li>
+<li><strong>Shift</strong>を押したままドラッグすると、最初の6つのうち次のビューにジャンプします。<strong>Alt</strong>を押したままドラッグするとパンします。</li>
+</ul>
+<h3>Apple Pencil</h3>
+<p>“ファイル › 設定… › 入力”の<strong>Apple Pencilを使用</strong>をオンにするまでは、すべて指で操作します。オンにすると、Pencilが選択とツールを担当し、ビュー上の指はビューを動かすだけになるので、手を画面に置いたまま作業できます。</p>
+<h3>キーボードとトラックパッド</h3>
+<p><kbd>Home</kbd>で全体を、<kbd>.</kbd>で選択項目を画面に収めます。テンキーでは、<kbd>1</kbd>、<kbd>3</kbd>、<kbd>7</kbd>で正面、右、上からのビューになり（<kbd>Ctrl</kbd>を押しながらで反対側から）、<kbd>5</kbd>で投影を切り替えます。テンキーがない場合は、“ファイル › 設定… › 入力 › テンキーをエミュレート”をオンにすると、代わりに上段の数字キーを使えます。トラックパッドでは、2本指のスクロールでオービット、Shiftを押しながらでパン、ピンチでズームします。</p>
+</section>
+
+<section id="object-mode">
+<h2>Object Mode</h2>
+<h3>選択</h3>
+<p>オブジェクトをタップすると選択され、何もない場所をタップすると選択が解除されます。<strong>Shift + タップ</strong>で、オブジェクトを選択に追加したり、選択から外したりします。<strong>Ctrl + ドラッグ</strong>で、選択したいものをボックスで囲みます。投げなわで囲むには、レールの最初のボタンを長押しします（Select Lasso）。</p>
+<h3>オブジェクトを追加</h3>
+<p>“追加”メニューには、Plane、Cube、Circle、UV Sphere、Ico Sphere、Cylinder、Cone、Torus、Gridと、Light › Point、Sun、Spot、Areaがあります（1つのシーンに置けるライトは3個までで、上限に達しているときはタップするとその旨が表示されます）。追加したライトは、<strong>ライティング</strong>パネル（後述）の<strong>カスタム</strong>ライティングになります。ライトプリセットやHDRIがオンのときに“追加 › Light”を選ぶと、“カスタム”に変更して現在のライトを削除する前に確認が表示されます。新しいオブジェクトは3Dカーソルの位置に表示され、サイズとセグメント数は<a href="#undo">Adjust Last Operation</a>で変更できます。</p>
+<p>図面、正面図、スケッチなどの画像に合わせてモデリングするには、<strong>追加 › Image</strong>の<strong>“写真”から…</strong>または<strong>“ファイル”から…</strong>を使います。画像は3Dカーソルの位置にビューの正面を向いて表示され、ほかのオブジェクトと同じようにOutlinerに加わります。画像がアクティブなときは、ビューレールのMaterialボタンが<strong>Image</strong>に変わり、画像のパネルを開きます。サイズ、オフセット、モデルの手前、奥、間のどこに描くか（Depth）、どちらの面から見えるか（Side）、どのビューで表示するか（Show In）、不透明度、<strong>Selectable</strong>（オフにすると、タップが画像を通り抜けて後ろのものに届きます）を設定できます。下絵にするには、DepthをBack、SideをFrontにします。“Show In › Perspective”をオフにすると、Orthographicのビュー（正面、横、上のビューなど）でだけ表示されます。1つのプロジェクトに保存できる画像は16枚までで、大きな画像は長辺4096ピクセルに縮小されます。画像はレンダリングも書き出しもされません。</p>
+<h3>移動、回転、スケール</h3>
+<p>レールでMove、Rotate、Scaleのいずれかを選び、選択項目に表示されるギズモのハンドルをドラッグします。色付きのハンドルは、それぞれ1つの軸に沿って働きます（赤がX、緑がY、青がZ）。レールの下のオプションで、スナップのオン/オフ、座標系、ピボットポイント（RotateとScaleの中心で、ギズモが置かれる場所）を選びます。<strong>Alt</strong>を押したままハンドルをドラッグすると、コピーを作成し、そのコピーを移動、回転、スケールします。Object ModeでもEdit Modeでも使えます。</p>
+<p>正確な数値を使うには、（ビューレールの）<strong>Item</strong>パネルを開きます。アクティブなオブジェクトのLocation、Rotation、Scale、Dimensionsがあります。フィールドをタップするとアプリの数字パッドで入力でき、横にドラッグするか矢印をタップしても変更できます。その下の<strong>Color</strong>で、アプリのカラーピッカーが開きます。色見本、彩度と明度の四角形、色相の帯、色相、彩度、明度のフィールドと、その場で入力できる<strong>Hex</strong>コード（Returnで確定）があります。<strong>スポイト</strong>ボタンは画面からカラーを取り込みます。ボタンをタップしてからビューポートにタッチすると、指またはPencilを離したときに、その下のカラーがフィールドに入ります。カラーピッカーはアプリのすべてのカラー（マテリアルやライトも）で共通です。上のバーをドラッグして好きな場所に動かせ、次回もその場所に開きます。外側をタップすると閉じます。このカラーは、SolidでObject ColorをObjectまたはRandomにしたときに表示されます。</p>
+<figure class="guia-print"><img src="../../docs/img/09-item.jpg" alt="家の屋根のLocation、Rotation、Scale、Dimensions、Display As、Colorを表示したItemパネルと、Location Zのフィールドの横に開いたアプリの数字パッド。" width="1600" height="1103" loading="lazy"><figcaption>Itemパネルと、フィールドをタップして開いたアプリの数字パッド。</figcaption></figure>
+<h3>Outliner</h3>
+<p>Outlinerにはシーンのオブジェクトが一覧で表示されます。名前をタップすると選択し、目のアイコンをタップすると表示/非表示を切り替えます。目のアイコンを長押しすると、そのオブジェクトまたはフォルダだけを表示し、もう一度長押しすると前の表示に戻ります（ほかのものがすべて隠れていた場合は、すべてを表示します）。名前を右にスワイプすると、選択に追加したり、選択から外したりできます。順番は自由です。新しいものは一番上に入り、名前を長押しして2つの名前の間にドラッグすると順番が変わります（フォルダに入れるにはフォルダの上にドロップします。別のオブジェクトの上にドロップすると、その子になります）。バーでは、オブジェクトの追加、複製、削除、フォルダの作成、複数の選択ができます。名前を長押しすると（または副ボタンでクリックすると）、そのオブジェクトと、一緒に選択しているオブジェクトに対するメニューが開きます: Rename、Duplicate、Join、Delete、フォルダに移動、Parent、Hide、選択項目をOBJで書き出す…。Joinは、アクティブなメッシュのほかにもう1つメッシュを選択するまで淡色表示になります。⋯ボタンはリスト全体に対するものです: Select All、Select None、Invert Selection、Hide Unselected、Show All、すべて展開、すべて折りたたむ。“オブジェクト”メニューには、Apply、Set Origin、Shade Smoothなど、残りのコマンドがあります。</p>
+<figure class="guia-print"><img src="../../docs/img/03-object-mode.jpg" alt="煙突を選択した“島の家”。Moveツールのギズモが表示され、右側に開いたOutlinerにはHouseフォルダとその中のオブジェクトが表示されています。" width="1600" height="1200" loading="lazy"><figcaption>Moveツールで選択した煙突と、Outliner。</figcaption></figure>
+</section>
+
+<section id="edit-mode">
+<h2>Edit Mode</h2>
+<p>オブジェクトを選択して<strong>Edit</strong>をタップします（または<kbd>Tab</kbd>を押します）。モードの横に、頂点、辺、面の選択を表す3つのボタンが表示されます。タップすると選択する対象を選び、長押しするとほかの対象に追加します。</p>
+<h3>選択</h3>
+<p>Object Modeと同じです: タップ、Shift + タップ、Ctrl + ドラッグでボックスまたは投げなわ。<strong>辺をダブルタップ</strong>（またはAlt + タップ）すると、ループ全体を選択します。メニューには“選択 › All”と“選択 › None”があります。</p>
+<h3>選択リスト</h3>
+<p>選択範囲を後でまた使うには、リストに保存します。<strong>選択リスト</strong>パネルを開き（ボタンはビューレールのMaterialの上）、<strong>+</strong>をタップすると、選択範囲が現在の選択モードとともに新規リストに入ります。各行には、そのモードのアイコン（頂点、辺、面）と、リストに入っている要素の数が表示されます。リストをタップすると、保存したモードに戻り、保存したとおりの選択になります。Shiftを使うと、モードは変わらず、リストの内容が現在の選択に追加されます。目のアイコンをタップすると表示/非表示を切り替え、長押しするとそのリストだけを表示し、もう一度長押しすると前の表示に戻ります。リストを長押しすると、Assign、Remove、Select、Deselect、Rename、Deleteがあります。Assignは、選択範囲をリストに追加し、現在のモードを保存します。保存した辺や面をカットしても、分かれた部分はリストに残ります。ExtrudeやInsetでできた新しい面は入りません。同じコマンドは“選択 › 選択リスト”にもあります。Object Modeでリストをタップすると、リストを選択した状態でEdit Modeに入ります。1つのオブジェクトに作れるリストは32個までで、プロジェクトとともに保存されます。</p>
+<h3>モデリングツール</h3>
+<p>レールにEdit Modeのツールが表示されます。ほとんどのツールは選択範囲の上に丸いハンドルを表示します。ドラッグして、指を離すと完了します。特定の選択モードでだけ表示されるツールもあります。たとえば、Insetは面のときだけです。</p>
+<ul>
+<li><strong>Extrude:</strong> 選択した面を引き出し、新しい側面を作ります。ボタンを長押しすると、Extrude Region、Extrude Manifold、Extrude Along Normals、Extrude Individualがあります。</li>
+<li><strong>Inset:</strong> 選択した各面の内側に、小さな面を作ります。</li>
+<li><strong>Bevel:</strong> 選択した辺を斜めにカットします。（ツールのオプションで）セグメントを増やすと丸くなります。Bevel Verticesも同じボタンにあります。Adjust Last Operationの<strong>Miter Outer</strong>と<strong>Miter Inner</strong>で、ベベルした2つの辺の間の角の形を選びます。Sharpは尖ったまま、Arcは丸く、Patchは外側の角を平らな面で埋めます。<strong>Spread</strong>は内側の円弧の広がりを決めます。</li>
+<li><strong>Loop Cut:</strong> 辺にタッチしてドラッグすると、その辺を横切る新しい辺のループを配置し、離すと完了します。タップすると中央でカットします。</li>
+<li><strong>Knife:</strong> 点を次々にタップして、面を横切るカットを描きます。Pencilでは、タッチして目標までスライドし、離すこともできます。線がポイントの入る場所を示し、離した場所にポイントが入ります（指はビューを回します）。✓で適用、✕でキャンセルし、バーのもう1つのボタンで最後のポイントを取り消します。ポイントは近くの頂点、辺の中央、辺に吸着します。レールの下のスナップボタンで吸着をオフにできます。<strong>Shift</strong>を押したままにすると線が15°刻みでまっすぐになり、<strong>Ctrl</strong>を押したままにするとスナップが反転します。</li>
+<li><strong>平面カット:</strong> Knifeのボタンの長押しにあります。2つのハンドルをドラッグして線の位置を決めます。✓で、斜線側にあるものがすべて削除されます。Fillは穴をふさぎ、Flipは側を入れ替えます。<strong>Shift</strong>を押したままハンドルを動かすと、線が15°刻みで回ります。スナップがオンのとき、ハンドルはグリッド、頂点、または辺に吸着します（スナップボタンを長押しして選択）。</li>
+</ul>
+<p>Move、Rotate、Scaleは、頂点、辺、面にも使えます。<strong>Mesh › Duplicate</strong>（<kbd>⇧D</kbd>）は、選択範囲を同じメッシュの中でコピーし、コピーの移動を始めます。<strong>Mesh › Separate › オブジェクトとして複製</strong>は、元をそのまま残して、選択範囲のコピーから新しいオブジェクトを作ります。Mesh、Vertex、Edge、Faceの各メニューには、Merge、Dissolve、Delete、Fill、Bridge Edge Loops、Subdivide、Separateなど、さらに多くのコマンドがあります。<strong>Edge › Loop Shape › Circle</strong>は、選択したループ（または選択した面の境界）を円に並べます。同じサブメニューの<strong>Relax</strong>はループを滑らかにし、<strong>Space</strong>は頂点を等間隔に並べ、<strong>Flatten</strong>は選択した頂点を平面に押しつけます。</p>
+<p><strong>Proportional Editing</strong>を使うと、Edit ModeのMove、Rotate、Scaleが選択範囲の近くの頂点も一緒に動かします。遠いほど動きは小さくなり、柔らかい形（グリッドの1つの頂点から作る丘など）を作れます。ピボットポイントの下のボタン（または<kbd>O</kbd>）でオンにします。ボタンを長押しすると、減衰カーブ、<strong>Connected Only</strong>（<kbd>⌥O</kbd>: 辺に沿って距離を測るので、近くにあってもつながっていない部分は動きません）、<strong>Projected from View</strong>（画面上の距離）を選べます。届く範囲は<strong>Proportional Size</strong>で、移動した後に<a href="#undo">Adjust Last Operation</a>で、減衰や2つのオプションとともに変更できます。ここで設定した値が、次の移動の初期値になります。オンにして移動、回転、スケールしている間は、届く範囲が円で表示されます。キーボードでは<kbd>Page Up</kbd>と<kbd>Page Down</kbd>で操作中に範囲を広げたり狭めたりでき、トラックパッドやマウスのスクロールでも同じことができます。“Mesh › Transform › Proportional Editing”にもあります。</p>
+<figure class="guia-print"><img src="../../docs/img/04-edit-mode.jpg" alt="Edit Modeの家の煙突: 上の面を押し出し、その上にExtrudeツールのハンドル、左下に開いたAdjust Last Operation。" width="1600" height="1200" loading="lazy"><figcaption>Extrudeツールで押し出した煙突の上の面。値は左下のAdjust Last Operationにあります。</figcaption></figure>
+<figure class="guia-print"><img src="../../docs/img/05-bevel.jpg" alt="キューブで使用中のBevelツール: 辺は6セグメントで丸くなり、レールの下にツールのオプション、Adjust Last Operationも開いています。" width="1600" height="1200" loading="lazy"><figcaption>キューブのすべての辺に6セグメントのBevel。レールの下にツールのオプション、その横にAdjust Last Operation。</figcaption></figure>
+</section>
+
+<section id="modifiers">
+<h2>モディファイア</h2>
+<p>モディファイアは、適用するまでメッシュを変えずに見た目だけを変えます。いつでも変更したり、オフにしたりできます。<strong>Modifiers</strong>パネル（ビューレールのレンチ）を開いて<strong>Add Modifier</strong>をタップします: Array、Mirror、Solidify、Bevel、Subdivision、Boolean、Smooth by Angle。“オブジェクト”メニューの<strong>オブジェクト › Modifiers › Add Modifier</strong>にもあります。</p>
+<p>モディファイアはそれぞれ、オプションを備えたカードになっています。2つの目のアイコンで、Edit Modeでの表示とビューでの表示を切り替えます。<strong>⋯</strong>ボタンには、Apply、Move Up、Move Down、Pin to Last、Deleteがあります。カードは上から下の順に働きます。Bevelのカードには、Geometryの中にツールと同じMiterの設定があります。</p>
+<figure class="guia-print"><img src="../../docs/img/06-modifiers.jpg" alt="家の屋根瓦のModifiersパネル: 2つのArrayモディファイアと1つのMirror。Mirrorのオプションが開いています。" width="1600" height="1200" loading="lazy"><figcaption>2つのArrayと1つのMirrorで、瓦を屋根全体に並べています。</figcaption></figure>
+</section>
+
+<section id="materials">
+<h2>マテリアル</h2>
+<p><strong>Material</strong>パネル（ビューレールのパレット、Modifiersの下）で、アクティブなオブジェクトにマテリアルを設定します。Principled BSDFで、Base Color、Metallic、Roughness、IOR、Alpha、Thin Wallと、Specular、Transmission（光を通すガラス）、Coat、Sheen（布の柔らかい縁の光）、Emissionの各グループがあります。グループのタイトルをタップすると開閉します。折りたたんだグループの青い点は、中の値が変更されていることを示します。<strong>New</strong>をタップして新しく作るか、メニューでプロジェクトのマテリアルを選択します。マテリアルを共有するオブジェクトは一緒に変わります。カラーをタップすると、アプリのカラーピッカーが開きます。Solidでは、Object ColorをMaterialにすると、各オブジェクトがマテリアルのBase Colorで表示されます。1つのオブジェクトには、パーツごとに複数のマテリアルを設定できます。スロットのリストの下の<strong>+</strong>でスロットを追加します（Newまたはメニューで、選択したスロットに設定します）。Edit Modeでは、<strong>Assign</strong>で選択した面に、選択中のスロットのマテリアルを割り当て、<strong>Select</strong>と<strong>Deselect</strong>でそのスロットの面を選択したり、選択を解除したりします。できあいのマテリアルから始めるには、<strong>プリセット</strong>をタップして選択します（金、銀、銅、プラスチック、車の塗装、セラミック、ベルベット、コットン、ガラス、すりガラス、水など。“オブジェクト › マテリアルプリセット”にもあります）。選択したスロットに、プリセットの名前の付いたプロジェクトの新しいマテリアルが入り、ほかのマテリアルと同じように変更できます。USDを書き出すと、マテリアルも含まれます。</p>
+<p>アニメ調の見た目にするには、パネルの<strong>Principled BSDF</strong>をタップして<strong>Toon BSDF</strong>を選択します。レンダープレビューで、各ライトがオブジェクトを平坦な2つの色調に塗り分け、輪郭のはっきりした影が付きます。<strong>Size</strong>は明るい色調の届く範囲、<strong>Smooth</strong>は色調の境目の柔らかさ、<strong>影の色合い</strong>は影の色調のカラーを決めます。SpecularグループのSizeを0より大きくすると、描いたようなハイライトが付きます。<strong>輪郭線</strong>グループは、<strong>Thickness</strong>を0より大きくすると、オブジェクトの周りにインクの線を描きます。線の太さは近くても遠くても同じで、<strong>Color</strong>が線のカラーです。線は、平面のように開いたサーフェスの縁や、<strong>Crease Angle</strong>より大きく曲がる内側の辺にも沿って描かれます。30°では、キューブはすべての辺に、円柱は上下の円の縁にだけ線が付きます。180°では、オブジェクトの周りの線だけが残ります。</p>
+<figure class="guia-print"><img src="../../docs/img/11-material.jpg" alt="壁を選択し、Materialパネルを開いたレンダープレビューの“島の家”: マテリアルPlaster、プリセットボタン、Base Color、Metallic、Roughness、IOR、Alpha、Thin Wallと、折りたたまれたSpecular、Transmission、Coat、Sheen、Emission、Settingsの各グループ。" width="1600" height="1200" loading="lazy"><figcaption>レンダープレビューで、サンプルの壁のMaterialパネルを開いたところ。</figcaption></figure>
+</section>
+
+<section id="quad-remesh">
+<h2>BlocoQuad</h2>
+<p><strong>BlocoQuad</strong>は四角形によるリメッシュです。アクティブなオブジェクトのメッシュを、ハードエッジを保ったまま、ほぼ同じ大きさの四角形で作り直します。細長い三角形でできたメッシュ（読み込んだファイルやBooleanのカット）で、モデリングを続けたいときに便利です。Object Modeで、ビューレールのMaterialの下のボタンか、<strong>オブジェクト › BlocoQuad</strong>で開きます。モディファイアを適用する前のメッシュ自体に働き、モディファイアはそのまま残ります。</p>
+<ul>
+<li><strong>Target Quad Count</strong>（5 000。10から50 000まで）: 四角形のおよその数です。四角形より薄い部分（板、枠、スラブ）では、両面が離れたままになるように四角形が小さくなり、そのために数が目標を超えたときは、パネルに表示されます。</li>
+<li><strong>Detect Hard Edges by Angle</strong>（オン、30°）: 面と面がこの角度より大きく曲がる辺を、四角形の辺として残します。<strong>Use Sharp Edges</strong>はシャープに設定した辺について、<strong>Use Material Borders</strong>は2つのマテリアルの境目の辺について、同じことをします。</li>
+<li><strong>Symmetry</strong>（X、Y、Z。すべてオフ）: 対称なオブジェクトでは、対称になっている軸をオンにします。対称面は、オブジェクト自身の軸に沿って原点を通ります。正の側だけをリメッシュし（正の側に何もなければ負の側）、それを反転コピーするので、結果は面に沿ってつながった完全な対称になります。四角形の数は、オブジェクト全体の数のままです。反対側にあったものは反転コピーに置き換わり、面に届かないオブジェクトは、横に反転コピーができます。</li>
+<li><strong>薄い部分を保護</strong>（オン）: 四角形およそ1個分より薄い部分では、上で説明したように四角形が小さくなります。オフにすると、四角形の大きさがどこでも同じになり、数が目標に近くなりますが、薄い部分が折れ重なることがあります。</li>
+</ul>
+<p><strong>Remesh</strong>をタップします。一瞬から数秒かかります（四角形が多いほど長くかかります）。パネルに処理の内容が表示され、<strong>キャンセル</strong>で中止できます。その間もビューは動かせます。新しいメッシュは1回の操作として反映され、“取り消す”で元に戻せます。オブジェクトの名前、位置、カラー、モディファイア、マテリアルは変わらず（各四角形は、その下にあった面のマテリアルを引き継ぎます）、シャープに設定した辺もシャープなままです。完了すると、できた四角形の数がパネルに表示されます。四角形でない面や開いたままの穴など、きれいに仕上がらなかったところがあれば、それもはっきり表示されます。処理中にオブジェクトを変更すると（編集、取り消し、削除、Edit Modeへの切り替え）、結果は破棄され、パネルにその旨が表示されます。もう一度実行してください。</p>
+<p>このバージョンの既知の制限: とても小さな細部（ドアの取っ手や細い街灯の柱）では、四角形が折れ重なることがあります。円錐など、シャープな縁から1点に向かって細くなる部分では、穴や折れ重なった四角形ができることがあります。四角形の大きさを場所に合わせて変える機能はまだありません。すでにすべて四角形でできたメッシュでも最初から作り直し、辺のループは保たれません。</p>
+</section>
+
+<section id="shading">
+<h2>ShadingとOverlays</h2>
+<p>右上のバーのアイコンで、ビューでのモデルの描き方を選びます: <strong>Solid</strong>、<strong>Wireframe</strong>、<strong>MatCap</strong>、<strong>レンダープレビュー</strong>（アイコンの上にPencilまたはポインタを重ねると名前が表示されます）。レンダープレビューは最終画像のプレビューで、ビューを動かせる速さで描かれます。最終画像は、バーの端の<strong>Render</strong>ボタンで作成します（後述）。レンダープレビューでは、各オブジェクトがマテリアル（カラー、金属、粗さ、スペキュラ、コート、布の光沢、発光。ガラスは向こう側が透けて見え、屈折は最終画像でだけ表現されます）とともに、“ライティング”パネルの設定どおりに照らされて表示されます（シーンを照らすものがないと真っ黒になります。ライトプリセットかHDRIを選択するか、ライトを追加してください）。すべてのライトが影を落とし、ライトが大きいほど影は柔らかくなります。マテリアルのAlphaを1より小さくすると、オブジェクトが透明になります。ほかのオブジェクト、グリッド、背景が透けて見え、影も薄くなります。<strong>Backface Culling</strong>（MaterialパネルのSettingsの中）は、面の裏側を隠します。ライトがアクティブなときは、ビューレールのMaterialボタンが<strong>Light</strong>に変わり、ライトのパネルを開きます。種類、カラー、パワー、半径のほか、Spotでは円錐のサイズとブレンド、Areaでは形状（Square、Rectangle、Disk、Ellipse）とサイズがあり、<strong>Shadow</strong>で影のオン/オフを切り替えます。Areaは片側だけを照らし、滑らかな面や金属の面にはその形が映り込みます。モードの後の<strong>⋯</strong>ボタンで、オンになっているモードのオプションが開きます。レンダープレビューでは<strong>ライティング</strong>パネルが開きます（“表示 › ライティング”でも開けます）。上部では、光を画面のカラーに変換する方法（View Transform: 新規プロジェクトのデフォルトの<strong>AgX</strong>は、フィルムのようにハイライトを和らげ、とても強いカラーを白に近づけます。<strong>Standard</strong>では、白より明るい部分が白飛びします）を選び、画像全体の明るさ（Exposure）を調整します。その下の<strong>ライティング</strong>では、モデルを照らすものを1種類選びます。<strong>ライトプリセット</strong>は、3個のライトによるライティング一式です（3点照明、スタジオソフト、ドラマチック、屋外。モデルの周りに、ビューの向きに合わせて置かれ、メインのライトは左側です）。その場で調整できます: Preset、カラー、Rotation（モデルの周りを回します）、Distance、Height、Strength。ほかに、後述の<strong>HDRI</strong>と、自分で追加したライトを使う<strong>カスタム</strong>があります。新規プロジェクトは“3点照明”で始まります。プリセットのライトは、フォルダに入った普通のオブジェクトです。選択して移動できますが、パネルで変更するたびに元の配置に戻ります。種類を変えると、現在のライトとHDRIは削除されます（先に確認が表示され、取り消すとすべて元に戻ります）。<strong>HDRI</strong>では、空全体の画像（手持ちの<code>.hdr</code>または<code>.exr</code>ファイル）がモデルを照らし、映り込みと背景に表示されます。<strong>HDRIを追加…</strong>でファイルを選択すると、アプリのHDRIライブラリに入ります（12個まで、すべてのプロジェクトで使えます）。行をタップすると切り替わります。Rotationで回転、Strengthで明るさ、Backgroundでモデルの後ろに見える度合いを調整します。HDRIはライトなしで単独でシーンを照らしますが、2つの補助ライトだけは使えます。<strong>補助ライト</strong>の<strong>フィル</strong>と<strong>リム</strong>のスイッチで、HDRIの太陽を基準にモデルの周りに置かれる普通のライトを、フォルダに追加したり、取り除いたりします。Rotationで一緒に回ります。HDRIの太陽（<strong>Threshold</strong>より明るい部分。<strong>Sun</strong>の中）は、太陽のライトのように照らして影を落とします。<strong>Shadow</strong>で影をオフにし、<strong>Angle</strong>で影を柔らかくできます。Thresholdを0にすると太陽はなくなります。画像にThresholdより明るい部分がない場合は、パネルに表示されます。シーンを照らすものがない場合も表示されます。これらの設定はプロジェクトとともに保存されます。Solidでは、⋯で<strong>Object Color</strong>を選びます: デフォルト（すべてのオブジェクトがアプリのグレイ。インストール直後の設定）、Object（オブジェクトごとのカラー）、Random（シーンのすべてのオブジェクトにランダムなカラーを付けます。1回の操作で付いたカラーはそのまま残り、もう一度選択すると別のカラーになります。新しいオブジェクトにも付きます）、Material（各オブジェクトのマテリアルのカラー。マテリアルがなければデフォルトのマテリアルのグレイ）。Wireframeでは、⋯で、選択していないオブジェクトのワイヤーについて同じものを選べます（“デフォルト”は明るいグレイのワイヤー、Materialはオブジェクトの最初のマテリアルを使います）。<strong>編集中のワイヤーを強調</strong>は、Edit Modeで編集中のオブジェクトのワイヤーを目立つカラーで描きます。カラーは<a href="#preferences">設定</a>で選択します。MatCapでは、⋯で見た目（Clay、Porcelain、Chrome、Graphite、Normals）と、Colorで同じ選択肢を選べます。カラーは見た目に色合いを加えます（“デフォルト”はそのまま、Normalsにはカラーが付きません）。選択はモードごとに保存されます。Shadingはモデルの見え方を変えるだけで、モデルの一部ではなく、オブジェクトのカラーは書き出されません。</p>
+<figure class="guia-print"><img src="../../docs/img/12-lighting.jpg" alt="“ライティング”パネルを開いたレンダープレビューの“島の家”: Color ManagementのView TransformとExposure、ライトプリセット“屋外”、カラー“夕焼け”、Rotation、Distance、Height、Strength。" width="1600" height="1200" loading="lazy"><figcaption>レンダープレビューと、⋯ボタンで開いた“ライティング”パネル。</figcaption></figure>
+<p>隅にある<strong>Overlays</strong>ボタンで、2つのタイトルに分かれたパネルが開きます。<strong>Viewport</strong>には、プロジェクトの背景があります: <strong>Theme</strong>（アプリのグレイ）、またはカラーピッカーで選んだカラーを使う<strong>Custom</strong>。カラーはプロジェクトとともに保存され、レンダリングにも表示されます。その下は、ビューの<strong>Focal Length</strong>（ミリメートル）です。新規プロジェクトは50 mmで、小さくすると広い範囲が、大きくすると狭い範囲が見えます。フィールドをすばやくダブルタップすると50に戻ります。プロジェクトとともに保存され、取り消しの対象にはなりません。<strong>Viewport Overlays</strong>には、ビューがモデルの上に描くもののスイッチがあります: 床のグリッド、3Dカーソル、原点、ライト、統計、メモリ（アプリとGPUのメモリ。1秒に2回更新）、計測、ワイヤーフレーム、面の向き、ナビゲーションギズモ。</p>
+<figure class="guia-print"><img src="../../docs/img/10-overlays.jpg" alt="開いたOverlaysパネル。Viewportには、Background、Color、Focal Length。Viewport Overlaysには、GuidesのGrid、Cursor、Origins、Lights、Gizmo、GeometryのWireframeとFront/Back、InfoのStatistics、メモリ、Measure。" width="1600" height="1103" loading="lazy"><figcaption>Overlaysパネル。青いボタンがオンです。</figcaption></figure>
+<figure class="guia-print"><img src="../../docs/img/07-matcap.jpg" alt="MatCapで表示したサンプル“島の家”。" width="1600" height="1200" loading="lazy"><figcaption>MatCapで表示したサンプル“島の家”。</figcaption></figure>
+</section>
+
+<section id="undo">
+<h2>取り消しとAdjust Last Operation</h2>
+<p><strong>2本指でタップ</strong>すると取り消し、<strong>3本指</strong>でタップするとやり直します。“編集”メニューには、操作の名前の付いた“取り消す”と“やり直す”があり、キーボードでは<kbd>⌘Z</kbd>と<kbd>⇧⌘Z</kbd>を使えます。そのたびに、画面の上部に何を取り消したか、やり直したかが表示されます。</p>
+<p>操作の後、左下にその名前が表示されます。これが<strong>Adjust Last Operation</strong>です（<a href="#edit-mode">Edit Mode</a>の画像にあります）。名前をタップするとオプションが表示され、変更するたびに新しい値で操作がやり直されます。開いた状態と閉じた状態は、そのまま保たれます。</p>
+<p>数値を入力するには、フィールドをタップします。横にアプリの数字パッドが開きます。<strong>OK</strong>で数値を確定し、外側をタップすると何も変えずに閉じます。フィールドを<strong>ダブルタップ</strong>すると、1回の操作としてデフォルト値に戻ります（Locationは0、Scaleは1、新しいキューブのSizeは2 m）。Dimensionsのように形に従うフィールドにはデフォルト値がなく、2回目のタップは数字パッドを閉じるだけです。</p>
+</section>
+
+<section id="quick-menu">
+<h2>クイックメニュー、コンテクストメニュー、修飾キーホイール</h2>
+<p><strong>クイックメニュー</strong>（<a href="#the-screen">画面</a>の画像にあります）は、よく使うコマンドを手元に置くためのもので、Object Mode用とEdit Mode用の2つのリストがあります。“表示 › クイックメニュー”、<kbd>Q</kbd>キー、または修飾キーホイールの“メニュー”で表示/非表示を切り替えます。コマンドを実行するか、ビューにタッチすると閉じます。タイトルをドラッグすると移動します。鉛筆でリストを編集します。メニューのコマンドをタップすると追加され、ドラッグすると順番が変わり、“リセット”で最初のリストに戻ります。</p>
+<p><strong>コンテクストメニュー</strong>は短く、いつも同じ内容です。ビュー上で指またはPencilを0.5秒間動かさずに押さえる（またはトラックパッドやマウスの副ボタンでクリックする）と、その場に開きます。Object Modeでは、Shade Smooth、Shade Flat、Shade Auto Smooth、Duplicate Objects、Rename、Join、Hide Selected、Delete。Edit Modeでは、Shade Smooth、Shade Flat、Mark Sharp、Clear Sharp、Merge、Dissolve Selection、Bridge Edge Loops、Loop Shape、選択範囲から新規リスト、オブジェクトとして複製、Hide、Deleteがあります。すでに選択しているものに働き、選択は変わりません。対象がない行は淡色表示になります。外側にタッチすると閉じます。“Apple Pencilを使用”がオンのときは、Pencilでだけ開きます。</p>
+<p>左下の<strong>修飾キーホイール</strong>は、タッチで使うShift、Ctrl、Altです。キーを押さえるのと同じように、1本の指でセグメントを押さえ、もう一方の手で作業します。“メニュー”のセグメントは、クイックメニューの表示/非表示を切り替えます。ホイールの中央をドラッグすると移動し、“表示 › 修飾キーホイール”で隠せます。</p>
+</section>
+
+<section id="finding-a-command">
+<h2>コマンドを探す</h2>
+<p>やりたいことに合うコマンドがわからないときは、<strong>ヘルプ › 検索…</strong>（または<kbd>F3</kbd>）を開き、やりたいことを自分の言葉で書いて（“丸い穴を開ける”など）、<strong>検索</strong>をタップします。現在のモードのメニューから最大8個のコマンドが、場所とキーとともに表示され、タップすると実行されます。Apple Intelligenceがオンのときは、まずこのiPadのモデルがリクエストを読み、検索に使う英語の言葉を出します。オフのときは、書いた言葉でメニューを検索します。どちらを使ったかはダイアログに表示されます。検索はこのiPad上で行われ、外部には何も送信されません。</p>
+</section>
+
+<section id="files">
+<h2>ファイル</h2>
+<p>プロジェクトは自動的に保存されます。“ファイル”アプリの“このiPad内 › Bloco3d”にあるファイルで、そこから<code>.bloco3d</code>ファイルを開くと、このアプリで開きます。</p>
+<ul>
+<li><strong>ファイル › OBJを読み込む…</strong>と<strong>USDを読み込む…</strong>は、ファイルのオブジェクトをシーンに追加します。USDファイルからは、面ごとのマテリアル（テクスチャは読み込まれません）と、Point、Sun、Spot、Areaのライトも読み込まれます（ライトはライティングが“カスタム”のときだけで、シーンの上限の3個まで。除外された数は通知に表示されます）。ファイルの法線（USD、または<code>vn</code>のあるOBJ）が陰影を決めます。すべての面が滑らかになり、ファイルの法線が分かれている辺はシャープに設定されます。法線のないUSDは滑らかな状態で読み込まれます。USDファイルのインスタンスは、それぞれの位置にコピーとして読み込まれ、センチメートル単位のファイルは正しいサイズで読み込まれます。</li>
+<li><strong>ファイル › OBJを書き出す…</strong>と<strong>USDを書き出す…</strong>はシーン全体を保存し、<strong>選択項目をOBJで書き出す…</strong>と<strong>選択項目をUSDで書き出す…</strong>は選択したオブジェクトだけを保存します。USDは<code>.usdz</code>として、マテリアルとライトを含めて保存されます。OBJにはどちらも含まれません。Toon BSDFは、Bloco3dに読み込むとトゥーンに戻り、ほかのアプリではつや消しのマテリアルとして表示されます。</li>
+<li><strong>ファイル › Render Image…</strong>、またはShadingのバーの端の<strong>Render</strong>ボタンは、レンダープレビューで見えるとおりのビューを、グリッドと選択の表示なしで、滑らかな輪郭と影のPNG画像にします。Subdivisionは、Levels Viewportではなく<strong>Render</strong>のレベル（追加時は2）で分割されます。画像のサイズ（ピクセル。開いたときはビューのサイズ）、サンプル数（<strong>Samples</strong>: 多いほど画像が滑らかになり、時間がかかります）、背景を透明にするか（<strong>Transparent</strong>）を選びます。HDRIがオンのとき、<strong>Ambient Occlusion</strong>は、オブジェクト同士が空をさえぎる部分を暗くします。<strong>スタイル化オクルージョン</strong>（最初はオフ）は、ライティングに関係なく、角やオブジェクト同士が接する部分を暗くします。<strong>強さ</strong>（0から1）で度合いを決めます。<strong>Ray Tracing</strong>（レイトレーシングに対応するデバイスではオン）では、光がオブジェクトで1回反射します。赤い壁は横の床を赤く染め、金属は周りのオブジェクトを映し、ガラスは向こう側を屈折させ（ガラスの球では上下逆さまに見えます）、Emissionのあるオブジェクトはライトのようにシーンを照らします。サンプル数を増やすと、この反射のざらつきが消えます。<strong>レンダリング</strong>をタップします。完成した画像が画面に表示されます。ピンチで拡大、ドラッグで移動、ダブルタップで画像全体とピクセル等倍（100%）を切り替えます（画像の上のパーセント表示をタップしても全体が表示されます）。<strong>保存…</strong>でPNGを保存し、<strong>共有…</strong>で送信したり“写真”に追加したりします。保存したレンダリング画像を並べて見るには、モードセレクタの“比較”を使います（<a href="#compare">画像を比較</a>）。<strong>キャンセル</strong>でレンダリングを途中で止めます。閉じると、ビューは元のままです。</li>
+<li>プロジェクトの一覧では、プロジェクトの<strong>⋯</strong>ボタンで<code>.bloco3d</code>ファイルを共有したり、OBJとして書き出したりできます。</li>
+</ul>
+</section>
+
+<section id="compare">
+<h2>画像を比較</h2>
+<p><strong>比較</strong>は、レンダリング画像を並べて見る画面を開きます。モードセレクタのObjectとEditの横にあり、最初はオフです。セレクタの端の<strong>⋯</strong>（または“表示 › モードセレクタ”）をタップして<strong>比較</strong>をオンにします。ボタンはすべてのプロジェクトに表示されます。</p>
+<p>ボタンをタップしてから<strong>フォルダを選択…</strong>をタップします。フォルダ直下のPNG、JPEG、HEIC、TIFFの画像が名前順に表示され、次回も同じフォルダが開きます。プロジェクトは元のままです。</p>
+<ul>
+<li><strong>一度に8枚まで。</strong> 下の帯にフォルダの画像が表示されます（200枚まで）。サムネールをタップすると、比較に追加したり、外したりします。</li>
+<li><strong>ズームと移動は連動。</strong> どれかの画像でピンチまたはドラッグすると、すべての画像が同じ場所に動きます。ダブルタップすると、その点を中心にピクセル等倍（100%）になり、もう一度で画像全体に戻ります。トラックパッドやマウスでは、スクロールでズームします。</li>
+<li><strong>スライダー。</strong> 画像が2枚のときは、<strong>スライダー</strong>で一方をもう一方に重ね、線をドラッグして比べられます。<strong>並べて表示</strong>で元に戻ります。</li>
+</ul>
+<p>一辺が4096ピクセルを超える画像は、画面上ではそのサイズに縮小されます。ファイルは変わりません。</p>
+</section>
+
+<section id="gestures-and-keys">
+<h2>ジェスチャとキー</h2>
+<p>同じ一覧はアプリにもあります。<strong>ヘルプ › ジェスチャ</strong>は同じ項目に分かれ、<strong>ヘルプ › キーボードショートカット</strong>にはすべてのキーがあります。Shift、Ctrl、Altは、キーボードのキーまたは修飾キーホイールのセグメントです（表示 › 修飾キーホイール）。<strong>Apple Pencilを使用</strong>がオンのときは、Pencilがビューで作業し、指はナビゲーションだけを行います。</p>
+<table class="guia-tabela">
+<caption>ナビゲーション</caption>
+<thead><tr><th scope="col">ジェスチャ</th><th scope="col">動作</th></tr></thead>
+<tbody>
+<tr><td>1本指またはPencilでドラッグ</td><td>オービット</td></tr>
+<tr><td>2本指でドラッグ</td><td>パン</td></tr>
+<tr><td>ピンチ</td><td>ズーム</td></tr>
+<tr><td>2本指でひねる</td><td>ビューを傾ける（“オービットの方式”がTrackballのとき）</td></tr>
+<tr><td>Shift + ドラッグ</td><td>次の軸のビューにOrthographicでジャンプ</td></tr>
+<tr><td>Alt + ドラッグ</td><td>1本指またはPencilでパン</td></tr>
+<tr><td>ナビゲーションギズモの上をドラッグ</td><td>オービット</td></tr>
+<tr><td>ナビゲーションギズモの軸をタップ</td><td>その軸からのビュー。もう一度で反対側から</td></tr>
+<tr><td>投影ボタンをタップ</td><td>PerspectiveとOrthographicを切り替え</td></tr>
+<tr><td>投影ボタンを長押し</td><td>Perspective、Orthographic、アイソメトリック</td></tr>
+<tr><td>ツールの使用中に2本指</td><td>ツールを終了せずにパンとズーム</td></tr>
+</tbody>
+</table>
+<table class="guia-tabela">
+<caption>取り消しとコンテクストメニュー</caption>
+<thead><tr><th scope="col">ジェスチャ</th><th scope="col">動作</th></tr></thead>
+<tbody>
+<tr><td>2本指でタップ</td><td>取り消す</td></tr>
+<tr><td>3本指でタップ</td><td>やり直す</td></tr>
+<tr><td>Move、Rotate、Scaleや、ほかのツールのドラッグ中に2本指または3本指でタップ</td><td>キャンセル</td></tr>
+<tr><td>Knifeのカット中に2本指でタップ</td><td>最後のポイントを取り消す</td></tr>
+<tr><td>ビューを長押し</td><td>コンテクストメニュー</td></tr>
+</tbody>
+</table>
+<table class="guia-tabela">
+<caption>選択</caption>
+<thead><tr><th scope="col">ジェスチャ</th><th scope="col">動作</th></tr></thead>
+<tbody>
+<tr><td>タップ</td><td>選択。何もない場所では選択を解除</td></tr>
+<tr><td>Shift + タップ</td><td>選択に追加、または選択から外す</td></tr>
+<tr><td>Ctrl + ドラッグ</td><td>ボックスまたは投げなわで選択（Knifeを除く）</td></tr>
+<tr><td>Ctrl + Shift + ドラッグ</td><td>ボックスまたは投げなわの範囲の選択を反転</td></tr>
+<tr><td>辺をダブルタップ、またはAlt + タップ</td><td>そのループを選択（Edit Mode）</td></tr>
+<tr><td>辺をShift + ダブルタップ、またはShift + Alt + タップ</td><td>そのループを選択に追加（Edit Mode）</td></tr>
+<tr><td>Vertex、Edge、Faceを長押し</td><td>その選択モードを追加、または外す（Edit Mode）</td></tr>
+</tbody>
+</table>
+<table class="guia-tabela">
+<caption>Move、Rotate、Scale</caption>
+<thead><tr><th scope="col">ジェスチャ</th><th scope="col">動作</th></tr></thead>
+<tbody>
+<tr><td>ギズモのハンドルをドラッグ</td><td>選択項目を変形。離すと確定</td></tr>
+<tr><td>Alt + ハンドルをドラッグ</td><td>複製して、コピーを変形</td></tr>
+<tr><td>ドラッグ中にShiftを押したまま</td><td>精密モード: 動きが10分の1になる</td></tr>
+<tr><td>ドラッグ中にCtrlを押したまま</td><td>スナップを反転</td></tr>
+<tr><td>メニューから開いたツールで、任意の場所をドラッグ</td><td>選択項目を変形。✓で確定、✕でキャンセル</td></tr>
+</tbody>
+</table>
+<table class="guia-tabela">
+<caption>ツール</caption>
+<thead><tr><th scope="col">ジェスチャ</th><th scope="col">動作</th></tr></thead>
+<tbody>
+<tr><td>Extrude、Inset、Bevel、スライド系: インジケータの円をドラッグ</td><td>ツールを適用。離すと確定</td></tr>
+<tr><td>Loop Cut: 辺をタップ</td><td>中央でカット</td></tr>
+<tr><td>Loop Cut: 辺の上をドラッグ</td><td>ループをカットしてスライド。離すと確定</td></tr>
+<tr><td>Knife: タップ</td><td>カットのポイントを置く。✓でカット</td></tr>
+<tr><td>Knife: Pencilでドラッグ</td><td>狙いを定め、Pencilを離した場所にポイントを置く</td></tr>
+<tr><td>平面カット: ハンドル、または2つのハンドルを結ぶ線をドラッグ</td><td>カットの位置を決める。✓でカット</td></tr>
+<tr><td>ポイント: 辺をタップ</td><td>そこに頂点を置く</td></tr>
+<tr><td>ポイント: 辺の上をドラッグ</td><td>頂点を置き、辺に沿ってスライド</td></tr>
+<tr><td>ポイント: 頂点をタップしてから、別の頂点または辺をタップ</td><td>その間を線でカット</td></tr>
+<tr><td>Knife、平面カット、ポイントでShiftを押したまま</td><td>線を15°刻みにする</td></tr>
+<tr><td>Cursor: タップまたはドラッグ</td><td>3Dカーソルをそこに置く</td></tr>
+<tr><td>Cursor: 矢印または四角をドラッグ</td><td>その軸または平面に沿って3Dカーソルを移動</td></tr>
+</tbody>
+</table>
+<table class="guia-tabela">
+<caption>修飾キーホイール</caption>
+<thead><tr><th scope="col">ジェスチャ</th><th scope="col">動作</th></tr></thead>
+<tbody>
+<tr><td>セグメントを押さえたままにする</td><td>そのキー（Shift、Ctrl、Alt）を押したままの状態にする</td></tr>
+<tr><td>セグメントから別のセグメントへスライド</td><td>両方のキーを押したままの状態にする</td></tr>
+<tr><td>“メニュー”をタップ</td><td>クイックメニューの表示/非表示</td></tr>
+<tr><td>中央をドラッグ</td><td>ホイールを移動</td></tr>
+</tbody>
+</table>
+<table class="guia-tabela">
+<caption>Outliner</caption>
+<thead><tr><th scope="col">ジェスチャ</th><th scope="col">動作</th></tr></thead>
+<tbody>
+<tr><td>名前をタップ</td><td>それだけを選択</td></tr>
+<tr><td>名前を右にスワイプ</td><td>選択に追加、または選択から外す</td></tr>
+<tr><td>名前をダブルタップ</td><td>名称変更</td></tr>
+<tr><td>名前を長押し</td><td>その項目のメニュー</td></tr>
+<tr><td>名前を長押ししてドラッグ</td><td>フォルダの中、親オブジェクト、またはリスト内の別の場所に移動（Object Mode）</td></tr>
+<tr><td>目のアイコンをタップ</td><td>表示/非表示</td></tr>
+<tr><td>目のアイコンを長押し</td><td>単独表示。もう一度で元に戻す</td></tr>
+</tbody>
+</table>
+<table class="guia-tabela">
+<caption>フィールドとパネル</caption>
+<thead><tr><th scope="col">ジェスチャ</th><th scope="col">動作</th></tr></thead>
+<tbody>
+<tr><td>数値の上を横にドラッグ</td><td>値を変更</td></tr>
+<tr><td>数値をタップ</td><td>数字パッドを開く</td></tr>
+<tr><td>数値をダブルタップ</td><td>デフォルト値に戻す</td></tr>
+<tr><td>三角マーク付きのボタンを長押し</td><td>そのボタンのオプション</td></tr>
+<tr><td>オンのツールをタップ</td><td>三角マークがあれば、そのオプションも表示</td></tr>
+<tr><td>クイックメニューまたはカラーピッカーのタイトルをドラッグ</td><td>移動</td></tr>
+<tr><td>カラーピッカーのスポイトをオンにしてタップまたはドラッグ</td><td>指を離した場所の画面のカラーを取り込む</td></tr>
+</tbody>
+</table>
+<table class="guia-tabela">
+<caption>画像（Render Imageと比較）</caption>
+<thead><tr><th scope="col">ジェスチャ</th><th scope="col">動作</th></tr></thead>
+<tbody>
+<tr><td>ピンチ</td><td>ズーム</td></tr>
+<tr><td>ドラッグ</td><td>画像を移動</td></tr>
+<tr><td>ダブルタップ</td><td>ピクセル等倍（100%）。もう一度で画像全体</td></tr>
+</tbody>
+</table>
+<table class="guia-tabela">
+<caption>トラックパッドとマウス</caption>
+<thead><tr><th scope="col">ジェスチャ</th><th scope="col">動作</th></tr></thead>
+<tbody>
+<tr><td>2本指でスクロール</td><td>オービット</td></tr>
+<tr><td>ピンチ</td><td>ズーム</td></tr>
+<tr><td>マウスホイール</td><td>ポインタの位置を中心にズーム</td></tr>
+<tr><td>副ボタンクリック</td><td>コンテクストメニュー。変形中はキャンセル</td></tr>
+<tr><td>Shift + 副ボタンクリック</td><td>ポインタの位置に3Dカーソルを置く</td></tr>
+</tbody>
+</table>
+<table class="guia-tabela">
+<caption>キーボード</caption>
+<thead><tr><th scope="col">キー</th><th scope="col">動作</th></tr></thead>
+<tbody>
+<tr><td><kbd>Tab</kbd></td><td>Object Mode / Edit Mode</td></tr>
+<tr><td><kbd>G</kbd> <kbd>R</kbd> <kbd>S</kbd></td><td>Move、Rotate、Scale（続けて<kbd>X</kbd>、<kbd>Y</kbd>、<kbd>Z</kbd>で軸を指定、数値を入力、<kbd>Return</kbd>で確定、<kbd>Esc</kbd>でキャンセル）</td></tr>
+<tr><td><kbd>Esc</kbd></td><td>開いているメニューを閉じる</td></tr>
+<tr><td><kbd>A</kbd> / <kbd>⌥A</kbd></td><td>すべてを選択 / 選択を解除</td></tr>
+<tr><td><kbd>⇧A</kbd></td><td>追加（Object Mode）</td></tr>
+<tr><td><kbd>⇧D</kbd></td><td>Duplicate Objects（Edit ModeではDuplicate）</td></tr>
+<tr><td><kbd>X</kbd></td><td>Delete</td></tr>
+<tr><td><kbd>1</kbd> <kbd>2</kbd> <kbd>3</kbd></td><td>頂点、辺、面の選択（Edit Mode）</td></tr>
+<tr><td><kbd>E</kbd> <kbd>I</kbd> <kbd>⌃B</kbd></td><td>Extrude、Inset、Bevel（Edit Mode）</td></tr>
+<tr><td><kbd>⌃R</kbd> <kbd>K</kbd></td><td>Loop Cut、Knife（Edit Mode）</td></tr>
+<tr><td><kbd>O</kbd> <kbd>⌥O</kbd></td><td>Proportional Editing、Connected Only（Edit Mode）</td></tr>
+<tr><td><kbd>Page Up</kbd> <kbd>Page Down</kbd></td><td>Proportional Editingで移動中のProportional Size</td></tr>
+<tr><td><kbd>N</kbd> <kbd>Q</kbd></td><td>Itemパネル、クイックメニュー</td></tr>
+<tr><td><kbd>Home</kbd> <kbd>.</kbd></td><td>Frame All、Frame Selected</td></tr>
+<tr><td><kbd>F3</kbd></td><td>検索</td></tr>
+<tr><td><kbd>⌘Z</kbd> <kbd>⇧⌘Z</kbd></td><td>取り消す、やり直す</td></tr>
+</tbody>
+</table>
+<p>これらは最もよく使うキーです。“ヘルプ › キーボードショートカット”にはすべてのキーがあり、メニューでも各コマンドの名前の横にキーが表示されます。</p>
+</section>
+
+<section id="preferences">
+<h2>設定と言語</h2>
+<p>“ファイル › 設定…”で、画面の中央にウインドウが開きます。ページは左側にあります。変更はすぐに反映されます。閉じるには、ウインドウの外側をタップします（またはEscを押します）。</p>
+<ul>
+<li><strong>一般 › 言語:</strong> システム、または7つの言語のいずれか。各言語はその言語での名前で表示されます: English、Deutsch、Español、Français、日本語、Português (Brasil)、简体中文。Edit Mode、Extrude、Bevelなどの名前は、どの言語でも英語のままです。アプリはすぐに切り替わります。その下にアプリのバージョンがあります。</li>
+<li><strong>入力 › Apple Pencilを使用:</strong> Pencilが作業し、指はビューを動かすだけになります（<a href="#moving-around">ビューを動かす</a>）。</li>
+<li><strong>入力 › テンキーをエミュレート:</strong> 上段の数字キーがテンキーとして働きます。</li>
+<li><strong>入力 › ダブルタップで値をリセット:</strong> 数値フィールドをダブルタップすると、デフォルト値に戻ります。最初はオンです。オフのときは、2回目のタップは数字パッドを閉じるだけです。</li>
+<li><strong>Viewport › 編集中のワイヤーの強調色:</strong> <strong>編集中のワイヤーを強調</strong>がオンのとき、Wireframeで編集中のオブジェクトのワイヤーに使うカラーです（<a href="#shading">ShadingとOverlays</a>）。“デフォルトに戻す”でアプリの紫色に戻ります。</li>
+<li><strong>ナビゲーション › オービットの方式:</strong> Turntableは水平を保ちます。Trackballは自由に回り、2本指をひねるとビューが傾きます。</li>
+<li><strong>ナビゲーション › オービットの中心:</strong> タッチしたオブジェクト、またはタッチした点そのものです。</li>
+</ul>
+</section>
+<p class="pub-data">このガイドはBloco3d 1.59.0について説明しています。</p>
+</div>
+</div>
+</main>
+<footer class="pub-rodape"><p>© 2026 Douglas Oliveira. Bloco3dは個人の開発者が制作しています。 <a href="../../ja/support/index.html">サポート</a> · <a href="../../privacy/index.html" hreflang="en">プライバシー (EN)</a> · <a href="../../licenses/index.html" hreflang="en">ライセンス (EN)</a></p></footer>
+</div>
+</body>
+</html>
